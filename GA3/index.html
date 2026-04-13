@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sports Quiz App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="quiz-header">
+        <h1>🏆 Sports Quiz Challenge</h1>
+        <div class="score-board">
+          <span
+            >Question <span id="current-question">1</span> of
+            <span id="total-questions">10</span></span
+          >
+          <span>Score: <span id="score">0</span></span>
+        </div>
+      </div>
+
+      <div id="quiz-container">
+        <div class="question-card">
+          <h2 id="question-text"></h2>
+          <div id="options-container" class="options"></div>
+          <button id="next-btn" class="btn btn-next" style="display: none">
+            Next Question
+          </button>
+        </div>
+      </div>
+
+      <div id="result-container" class="result-card" style="display: none">
+        <h2>Quiz Complete!</h2>
+        <p class="final-score">
+          Your Score: <span id="final-score">0</span> out of
+          <span id="final-total">10</span>
+        </p>
+        <p class="percentage">Percentage: <span id="percentage">0</span>%</p>
+        <button id="restart-btn" class="btn btn-restart">Restart Quiz</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

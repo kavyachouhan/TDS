@@ -1,0 +1,1439 @@
+INC-639331 ::  team=Gateway  ::  severity=  Low  / low::status= OPEN ::tags  =[deploy ment  / timed out   /Partner Integrations  / deploy ment ]  :: owner =  lina.kihn  :: opened =  2024-04-25 04:16:46::  note:follow-up action pending RCA; impact 2935 sessions
+
+INC-495253::  team=Site Reliability::  severity =Critical::  status  =CLOSED  ::  tags  =[ Timeout   , AUTH   ,billing dispute]::  owner =  verda.champlin::  opened=  2024-09-20 16:31:00:: note: escalated via pager; impact 223 sessions
+
+INC-605737:: team=Payments Squad  :: severity=  Critical  ::  status = REOPENED:: tags=[ api-error/   billing dispute /   Deployment]:: owner  =ellis.smith::  opened= 2024-08-29 21:08:52::  note:  follow-up action pending RCA; impact 840 sessions
+
+INC-381274::team=DataPlatform::severity  =Critical/ critical::status= CLOSED ::tags=[ Integration ;  infra;  release-task]  :: owner  = rosalee_huel ::opened  =  2024-09-16 14:23:42::note:triaged during daily standup; impact 720 sessions
+
+INC-193496 :: team=commerce  ::severity = Critical ::  status  =CLOSED ::tags=[ infra-fault  |api err  | TIMEOUT] ::owner =mallie_harris68:: opened=  2024-03-08 03:53:57  ::note: follow-up action pending RCA; impact 3601 sessions
+
+INC-832718:: team=Payments Squad ::severity =  Critical/ critical  :: status= MONITORING  :: tags =[billing dispute  ;  response lag ]  :: owner  =arlie_mertz4 ::opened=2024-01-28 08:38:39  ::  note:validated against observability dashboard; impact 113 sessions
+
+INC-804379 ::  team=Site Reliability  ::  severity  =Low  /  low  ::  status = CLOSED ::tags  =[Timeout ,API Error, API Error ]::  owner  =  naomie15::opened  =  2024-01-06 16:43:43::  note:  mitigated by automated rollback; impact 4616 sessions
+
+INC-343207::team=S.R.E. ::  severity  = Low ::status  =MONITORING :: tags=[deploy ment  /slow-response]:: owner =reagan6:: opened=  2024-10-09 23:16:01 ::  note: follow-up action pending RCA; impact 4580 sessions
+
+INC-941261 ::team=ml-enablement::  severity= Medium::  status =CLOSED ::  tags=[ Deployment,DataQuality ,response lag ]  :: owner=  mackenzie8 :: opened  =2024-10-12 01:44:09:: note: follow-up action pending RCA; impact 3248 sessions
+
+INC-340358  ::team=commerce :: severity = Critical::status=  REOPENED  ::tags=[ Deployment;api-error ; Deployment]  ::owner =lauren32  :: opened= 2024-08-06 04:17:13:: note:requires partner communication; impact 3439 sessions
+
+INC-946657  ::  team=S.R.E. ::  severity =  Critical:: status=  REOPENED  ::  tags=[bad data • release-task  •  AUTH •  billing dispute •  bad data]::owner  =  lyric.rau44:: opened = 2024-10-12 23:29:38:: note:requires partner communication; impact 807 sessions
+
+INC-587394:: team=Site Reliability:: severity  = Critical ::status  = REOPENED  ::  tags=[INTG   • deploy ment   • slow-response]  ::  owner = vince86::  opened  =  2024-07-29 23:25:55  ::  note:validated against observability dashboard; impact 4796 sessions
+
+INC-142932  ::team=Gateway  ::severity = High  / high:: status  =OPEN  :: tags  =[ quality issue ,  Infrastructure issue  ,  api failure  ,   timed out]:: owner= harmony.kub91  :: opened  =2024-03-25 18:54:28 :: note: requires partner communication; impact 3159 sessions
+
+INC-612592  ::team=ML Enablement  :: severity  =Low ::  status  =MONITORING ::  tags  =[ Billing  /Integration ]::owner=martine32  ::  opened =2024-05-22 09:59:53  ::  note:mitigated by automated rollback; impact 2031 sessions
+
+INC-100358::  team=SRE::severity  =Medium  /medium::status =CLOSED  :: tags =[integration issue  | Latency |  api failure |  Auth failure ]::owner  = monica_cruickshank14::opened =  2024-05-17 08:28:49:: note:validated against observability dashboard; impact 1860 sessions
+
+INC-312245:: team=Data Platform  ::  severity  =  Medium ::  status =CLOSED  ::  tags  =[INTG ;  Release ;  billing dispute  ;  billing dispute]::  owner  =  jaquan_hauck  :: opened  =2024-02-24 03:56:11:: note:  validated against observability dashboard; impact 4122 sessions
+
+INC-665942  :: team=Payments-OPS ::severity  =  Critical :: status  = MONITORING::tags  =[ billing-error•  Authentication ]  ::  owner =  daniela_spencer  ::opened=2024-05-15 11:18:05 :: note: validated against observability dashboard; impact 3046 sessions
+
+INC-195089  ::team=ml-enablement  ::severity =Medium::status  =REOPENED ::  tags=[API Error  /TIMEOUT   / Infrastructure] ::  owner  =  eileen.corwin  :: opened =  2024-01-02 10:38:37 :: note:triaged during daily standup; impact 2582 sessions
+
+INC-468412  ::team=Commerce Ops::  severity= High:: status = OPEN  ::  tags  =[ Infrastructure  /  Deployment   /  timed out   /  timed out]  :: owner= eliseo.leuschke63::  opened  =  2024-07-06 18:01:26  :: note:  validated against observability dashboard; impact 1818 sessions
+
+INC-630637 ::  team=S.R.E.  ::severity=  Critical  :: status  =  OPEN  ::tags =[AUTH,   ApiError ]  :: owner =  elisabeth.wolff ::opened = 2024-08-04 10:26:49:: note:  mitigated by automated rollback; impact 2670 sessions
+
+INC-274167  ::  team=Platform (Data) :: severity  = Low ::status  = OPEN :: tags  =[ Partner Integrations   ;bad data  ; deploy ] ::  owner=yadira_rutherford  ::opened  =2024-04-18 18:11:12  :: note: requires partner communication; impact 2509 sessions
+
+INC-102693  ::team=Retail-IT  ::  severity=  Low ::status  =CLOSED :: tags =[ bad data ,Timeout ]  ::owner  =kellen68::  opened= 2024-03-26 20:20:19 ::  note:requires partner communication; impact 833 sessions
+
+INC-718352:: team=commerce ::  severity=Medium  ::status =  CLOSED::  tags=[ TIMEOUT  ;  infra-fault ] ::  owner= ryann.ankunding99  :: opened=  2024-04-10 08:41:57  ::  note: validated against observability dashboard; impact 4921 sessions
+
+INC-156426 ::  team=SRE :: severity  =  Critical/ critical  :: status = CLOSED  ::tags =[Release  ,   API Error  ,  DataQuality   ,  timed out  ,  API Error]  ::  owner = anya70::opened  = 2024-01-26 23:04:21  ::  note:  escalated via pager; impact 1881 sessions
+
+INC-402032  ::team=CommerceIT ::  severity= Medium :: status=  CLOSED ::  tags=[Deployment   • ApiError  •  invoice issue]:: owner  =  marlee88:: opened =2024-08-18 11:40:51 ::  note:  requires partner communication; impact 1119 sessions
+
+INC-356124 ::  team=Commerce Ops::severity  =High ::  status =OPEN ::  tags  =[ api err| INFRASTRUCTURE |  timed out| Billing]  :: owner = dayna_price-lang22 ::opened = 2024-07-08 04:00:48 ::  note:  requires partner communication; impact 4244 sessions
+
+INC-654822::team=Site Reliability  :: severity= Critical:: status =OPEN:: tags  =[ deploy ment •Billing  • Infrastructure issue] ::  owner = bobbie7 ::  opened = 2024-02-10 03:39:48  ::  note: triaged during daily standup; impact 1009 sessions
+
+INC-788124 ::  team=ml-enablement::severity= High::status=CLOSED ::tags =[ infra-fault•  bad data•  api-error • release-task] ::owner=leo.metz53  ::opened =  2024-04-05 03:37:17  :: note:mitigated by automated rollback; impact 1194 sessions
+
+INC-108032 :: team=Platform (Data):: severity =  Low :: status=CLOSED::tags=[ api failure• Data Quality • deploy ment ] :: owner = shaniya_rice73 ::opened=  2024-03-07 12:49:05 ::  note: validated against observability dashboard; impact 3097 sessions
+
+INC-915645 ::team=ML Enablement:: severity  =High :: status =MONITORING  :: tags =[integration issue   /bad data   / TIMEOUT   / ApiError]::  owner  =alysson_wolf93 ::  opened =2024-01-24 03:23:12::note:validated against observability dashboard; impact 1407 sessions
+
+INC-597086 ::  team=DataPlatform :: severity = Low ::status= MONITORING:: tags=[api failure ;  Data Quality ]  ::owner=  lisa62 ::  opened = 2024-07-13 10:28:16 ::note: validated against observability dashboard; impact 2504 sessions
+
+INC-986257::team=sre  ::  severity = High  ::status =CLOSED:: tags=[ integration-failure , Billing ]::owner = marge.west79 :: opened =2024-07-27 05:41:08::note:validated against observability dashboard; impact 3930 sessions
+
+INC-256210 ::  team=Data-Platform::severity =  Low  ::  status =CLOSED::tags  =[ api err /  auth-error/  response lag]  ::  owner  = frankie.walsh53 ::opened  =2024-06-28 12:56:59 ::  note:mitigated by automated rollback; impact 4554 sessions
+
+INC-836628::team=SRE Team ::severity  =  High/  high:: status=  CLOSED:: tags  =[timed out,   Billing,   deploy ment ,  Integration ,  Billing]::owner  =  robert87 :: opened  =  2024-03-24 07:16:30 ::note: triaged during daily standup; impact 3988 sessions
+
+INC-467967 :: team=Data Platform::  severity = Low :: status =  MONITORING ::  tags=[ Timeout   •   INTG] ::owner=joaquin27::opened = 2024-04-07 04:18:36 :: note: triaged during daily standup; impact 3661 sessions
+
+INC-656616  :: team=commerce  :: severity= Low  ::  status  =  OPEN::  tags =[timed out • Infrastructure issue•  api-error ] ::  owner  =  judson.reilly  ::  opened  =  2024-02-03 19:07:04 ::  note: escalated via pager; impact 2752 sessions
+
+INC-836555 :: team=Site Reliability::severity=  Low / low::status=OPEN  ::tags=[ LATENCY;Infrastructure issue ]::owner  =  greta.mann73 :: opened  = 2024-04-14 22:56:41::note: requires partner communication; impact 1844 sessions
+
+INC-953063::team=sre  :: severity  = Medium :: status  =  OPEN:: tags=[ TIMEOUT•   integration issue •   release-task ]::  owner =  veda61 ::opened  =  2024-03-16 14:42:07 ::note:mitigated by automated rollback; impact 2222 sessions
+
+INC-195476::team=data platform  ::severity  =Critical::status  =  CLOSED  :: tags =[api-error; data-quality ;  Infrastructure issue] :: owner=mittie62 :: opened=2024-04-28 17:52:00  ::note:  requires partner communication; impact 3740 sessions
+
+INC-545630 :: team=sre::severity = High  ::status =  REOPENED  ::  tags  =[ infra   ;   release-task   ;  release-task ]::  owner =  roger.kirlin::  opened  =2024-06-19 05:56:27  :: note:  escalated via pager; impact 569 sessions
+
+INC-269697::  team=Payments-OPS::  severity=Medium  ::status =  CLOSED ::tags  =[billing-error ; infra ; Data Quality  ;api err]  ::owner  =emory.kovacek10  :: opened = 2024-08-09 14:57:06 ::  note:  escalated via pager; impact 586 sessions
+
+INC-697511::  team=ML Enablement ::severity=High  ::status  =  OPEN::  tags=[ Data Quality;   slow response ;  integration-failure;   slow response]  ::owner=  casimer.brekke86 ::  opened = 2024-01-05 20:59:07::note:mitigated by automated rollback; impact 1598 sessions
+
+INC-899064  ::  team=SRE Team  :: severity=  Medium ::status= OPEN ::tags  =[data-quality ;  Billing;   API Error] ::  owner  =  americo_padberg::  opened  =  2024-10-23 09:10:18  ::note:  triaged during daily standup; impact 2182 sessions
+
+INC-141429 :: team=Commerce  ::severity =  Medium:: status =MONITORING  ::  tags  =[ Timeout •   Infrastructure ]  :: owner =  carter_dare::opened=  2024-10-26 20:38:51 ::note:mitigated by automated rollback; impact 3100 sessions
+
+INC-890192:: team=DataPlatform ::severity= Low:: status  =CLOSED  ::tags =[api-error /sign-in issue/time out ] ::owner=kelly_wunsch26  :: opened=  2024-09-04 19:23:16 ::  note:validated against observability dashboard; impact 4993 sessions
+
+INC-925461  :: team=sre  :: severity =Critical::status  =  MONITORING :: tags =[ Release,   Integration ,  DataQuality,   AUTH ] :: owner = katrine.nikolaus25  :: opened  = 2024-04-05 15:12:55 ::  note:requires partner communication; impact 3326 sessions
+
+INC-161287:: team=Payments  ::  severity= Critical ::  status =  CLOSED  :: tags =[ BILLING  ;  TIMEOUT  ; bad data ]::owner  =letitia99::  opened  =  2024-01-09 18:37:52  ::  note:escalated via pager; impact 3377 sessions
+
+INC-951548 ::  team=data platform ::severity  =  Critical ::status  =REOPENED  :: tags  =[ Latency ,  quality issue ,   api err] :: owner=tressie.hudson::opened  =  2024-08-01 20:50:27::  note:validated against observability dashboard; impact 3299 sessions
+
+INC-843364::team=Commerce ::  severity  =  High  ::status =  CLOSED  ::  tags =[ TIMEOUT ; Integration ;Integration]:: owner  =kameron31::opened  = 2024-09-15 15:33:12  :: note:mitigated by automated rollback; impact 651 sessions
+
+INC-781343  :: team=Payments-OPS  ::severity=Critical  :: status  =OPEN ::  tags =[API Error  •billing-error   •API Error ] :: owner =  erick_bednar67:: opened =  2024-04-26 16:12:24 ::  note:triaged during daily standup; impact 3554 sessions
+
+INC-294583  :: team=Payments  :: severity=Critical /critical:: status =  OPEN  ::  tags =[ billing dispute ,  API Error  ,   timed out ]  :: owner =  rhiannon_upton  ::  opened =2024-07-20 13:01:53  ::  note: validated against observability dashboard; impact 1823 sessions
+
+INC-404216:: team=Site Reliability :: severity=High :: status  =MONITORING ::tags =[api err   ; invoice issue  ;deploy ] ::owner= tamia.wehner4 ::opened  = 2024-08-12 02:45:34::note:  escalated via pager; impact 2393 sessions
+
+INC-744121::team=payments ::severity=  Critical ::status  = CLOSED::  tags =[ integration-failure  ;api err]::owner  =milton90::  opened=  2024-04-22 02:51:48  ::  note: follow-up action pending RCA; impact 3919 sessions
+
+INC-554809  ::team=Data-Platform  ::  severity= Medium::  status  = MONITORING :: tags =[ Billing   •   ApiError   •   LATENCY ] ::owner=nasir.littel62::opened=  2024-04-20 07:42:55 :: note: requires partner communication; impact 402 sessions
+
+INC-135071  ::team=Site Reliability  ::severity=  Medium / medium  ::status=  REOPENED:: tags  =[INFRASTRUCTURE• bad data•billing dispute]  :: owner= talon_friesen :: opened  =2024-07-28 09:03:09  :: note:  follow-up action pending RCA; impact 2970 sessions
+
+INC-962448:: team=Payments Squad::  severity  =  High::  status=  OPEN  :: tags =[ INTG  • AUTH  • BILLING ] ::owner= lafayette_jast28 :: opened  =  2024-08-21 08:39:47  ::  note:triaged during daily standup; impact 3416 sessions
+
+INC-725306 ::team=Gateway  ::  severity=Low:: status=MONITORING::tags=[billing-error  /  slow-response  /  slow-response]:: owner=  grayce_purdy  ::  opened  =  2024-01-15 18:58:14  ::  note: follow-up action pending RCA; impact 2425 sessions
+
+INC-220179 ::  team=Data-Platform  :: severity = Low ::status=OPEN  :: tags  =[Infrastructure issue  | Timeout]  ::  owner =millie.larkin3 ::  opened = 2024-10-24 16:24:35  ::  note: mitigated by automated rollback; impact 1989 sessions
+
+INC-462672 ::  team=commerce  :: severity = Medium :: status  =MONITORING::tags  =[ API Error  , Data Quality  ,BILLING  ,response lag]::owner=  odessa_schmitt95 ::  opened  =2024-09-05 17:03:55  ::  note:mitigated by automated rollback; impact 1657 sessions
+
+INC-509882  :: team=data platform::  severity = Medium / medium ::  status = CLOSED  :: tags =[Authentication /  INTG ] ::owner = earnest_rodriguez81  ::opened =  2024-07-23 03:51:25 ::  note:follow-up action pending RCA; impact 1163 sessions
+
+INC-375254::team=ML Ops ::  severity  = High  :: status=REOPENED  ::tags =[ApiError  •  LATENCY • time out ] :: owner = claud_abbott  ::  opened  =2024-06-24 08:29:04::note:  requires partner communication; impact 527 sessions
+
+INC-400295:: team=ML Enablement::  severity  = Critical  ::  status= CLOSED ::  tags =[ sign-in issue  ;Release   ; data-quality]  ::  owner=brant1  :: opened  =2024-06-29 21:23:51  :: note:mitigated by automated rollback; impact 1621 sessions
+
+INC-391840  :: team=Site Reliability ::  severity=Medium ::status  = CLOSED  :: tags=[Deployment •AUTH • API Error • timed out ]::owner = ezekiel_erdman74:: opened =  2024-06-16 17:31:16::note:escalated via pager; impact 4335 sessions
+
+INC-338729 ::team=ML Ops  ::  severity  = Medium :: status =  REOPENED :: tags  =[request timeout  •  billing-error ]::owner  =  andre.wiegand67  :: opened=2024-02-24 09:36:25 ::  note: requires partner communication; impact 4355 sessions
+
+INC-800735 ::  team=data platform  ::severity =  Medium /  medium ::  status =OPEN ::  tags=[release-task   |   Billing ] ::  owner  =  palma_fadel  :: opened=2024-05-07 19:30:23:: note:validated against observability dashboard; impact 750 sessions
+
+INC-189092 :: team=Payments-OPS :: severity =  Medium:: status =  OPEN::  tags =[ response lag•data-quality•api-error]:: owner  =  harry.bahringer ::opened=  2024-08-16 13:34:19::  note:requires partner communication; impact 2845 sessions
+
+INC-608061 ::team=commerce :: severity =Critical /  critical ::status = MONITORING  ::  tags  =[Auth failure | Deployment  | Infrastructure issue]::  owner=holly_mcglynn::  opened =2024-08-02 13:54:31::  note:follow-up action pending RCA; impact 4766 sessions
+
+INC-558454 ::team=SRE Team::  severity  =Low:: status=  CLOSED  :: tags=[ApiError  •  slow-response   •  auth-error  •  Partner Integrations  •  auth-error] ::  owner= maynard30 :: opened  =  2024-05-26 03:07:02  :: note:triaged during daily standup; impact 1072 sessions
+
+INC-541412 ::team=Data-Platform  ::severity  =Medium/  medium  ::status= CLOSED  ::tags  =[ INTG   ; request timeout ] ::  owner=clay_oconner ::  opened  = 2024-03-29 06:03:11  :: note:  requires partner communication; impact 546 sessions
+
+INC-882831  :: team=MachineLearning ::severity= Low  :: status  =  OPEN:: tags =[ api failure ;  slow-response;   BILLING] :: owner =  wilmer_hessel-labadie ::opened=2024-08-28 06:20:04:: note:follow-up action pending RCA; impact 4270 sessions
+
+INC-564014 :: team=Gateway  ::severity  =Medium:: status=  CLOSED::tags  =[ billing-error|  LATENCY |  ApiError]  ::  owner=  tatum.kutch  ::opened=  2024-03-21 14:02:49::note: triaged during daily standup; impact 3169 sessions
+
+INC-942097  ::team=Data Platform:: severity =High  ::status= REOPENED ::  tags=[ auth-error  ;billing dispute  ; LATENCY  ;bad data] ::owner=lamar_hodkiewicz27 ::opened = 2024-08-27 14:34:48  ::  note: requires partner communication; impact 1705 sessions
+
+INC-519170::  team=SRE Team  :: severity  =  Low /  low::  status = CLOSED :: tags=[slow-response  , Partner Integrations ]::owner  =vern.johns  ::  opened = 2024-04-04 19:40:31  :: note:  mitigated by automated rollback; impact 1020 sessions
+
+INC-618821:: team=Payments::  severity=  Low /low ::  status =  OPEN::  tags=[AUTH ;  Partner Integrations;  api-error] ::  owner=daryl_kovacek  ::opened  =2024-01-25 19:13:33 ::  note:  triaged during daily standup; impact 1696 sessions
+
+INC-675425 ::team=Site Reliability ::  severity= Low  ::status  = MONITORING  ::  tags =[ API Error •  Data Quality •   TIMEOUT] ::  owner =lelia.luettgen-hartmann77  :: opened = 2024-02-25 07:52:27  :: note: triaged during daily standup; impact 3018 sessions
+
+INC-672797 :: team=Commerce  ::severity = High  :: status  =  REOPENED::tags  =[ integration-failure /  quality issue ] :: owner=  kailyn.bogan-weber::opened=2024-07-02 19:56:23  ::note:  requires partner communication; impact 3222 sessions
+
+INC-673537::  team=S.R.E. ::severity  =Medium :: status=  MONITORING  ::tags  =[Integration   | slow response ] ::owner =river_hammes  ::  opened= 2024-04-03 16:24:33::note:  requires partner communication; impact 1432 sessions
+
+INC-280027 ::  team=Payments Squad:: severity  =  Medium  ::status=  REOPENED::  tags=[ invoice issue | api failure ]::owner  =  hoyt_glover5:: opened  = 2024-06-20 20:39:12 ::note:  follow-up action pending RCA; impact 1797 sessions
+
+INC-501687::  team=commerce ::severity=  Low  ::  status =  CLOSED::  tags  =[ ApiError  ,  integration-failure  ,  time out]::owner =cordie_stroman  :: opened=2024-02-20 14:08:42  ::note:  validated against observability dashboard; impact 267 sessions
+
+INC-612322 ::  team=Commerce Ops ::  severity =  High ::status  =REOPENED:: tags=[Billing /  api err / response lag/ TIMEOUT]::  owner= tania8:: opened = 2024-05-27 19:57:28  ::note: validated against observability dashboard; impact 1440 sessions
+
+INC-244768 ::team=Commerce :: severity=  Medium  / medium ::status  = REOPENED :: tags=[ release-task|   timed out |  ApiError] :: owner= osbaldo16  ::opened=2024-03-18 08:03:15  :: note:  requires partner communication; impact 572 sessions
+
+INC-148834:: team=Retail-IT::severity  = Medium :: status  =OPEN:: tags=[ Release  |billing-error  | infra-fault   |Timeout   | billing-error ] ::owner= althea.legros ::  opened = 2024-01-06 18:14:12  ::note:  mitigated by automated rollback; impact 2433 sessions
+
+INC-237762  ::  team=Commerce  ::severity = High :: status= MONITORING::  tags=[DataQuality |  BILLING]::owner  =  zechariah.schowalter ::opened  =  2024-10-16 19:03:25  ::  note:  follow-up action pending RCA; impact 1329 sessions
+
+INC-825299  ::  team=S.R.E. ::severity =  Low  ::status  =CLOSED:: tags =[invoice issue •  Integration• API Error ]  ::owner  =carmel89 :: opened= 2024-09-18 06:55:51  ::  note:  escalated via pager; impact 4060 sessions
+
+INC-266038 ::  team=ML Enablement:: severity=Medium  ::  status = CLOSED :: tags =[TIMEOUT   ;  AUTH   ;  api failure  ; BILLING] :: owner  =jasper.carroll36 ::  opened  =  2024-10-21 21:10:48:: note:escalated via pager; impact 3394 sessions
+
+INC-959229  :: team=Commerce::severity =Critical  ::  status  =OPEN :: tags  =[integration issue •Auth failure•time out ]  :: owner =  rosamond.mraz  ::  opened  =  2024-02-01 11:35:58  ::  note:triaged during daily standup; impact 466 sessions
+
+INC-210681::  team=MachineLearning ::severity =Low :: status  =OPEN  ::  tags  =[ Auth failure |   api err |   time out ] :: owner =laila.rowe74  ::  opened =  2024-10-16 18:31:35::note:requires partner communication; impact 519 sessions
+
+INC-834337 ::  team=Site Reliability:: severity =Low:: status=MONITORING ::  tags=[time out / quality issue / slow response /  time out] :: owner =  mavis_bednar ::  opened=2024-05-11 03:21:00  ::note:mitigated by automated rollback; impact 613 sessions
+
+INC-415198:: team=DataPlatform::  severity = Medium/  medium ::  status  = CLOSED  ::  tags  =[Integration  /  Billing  /  Authentication  /   quality issue ]::  owner = ignacio_rodriguez:: opened=  2024-07-14 21:10:56 :: note:mitigated by automated rollback; impact 872 sessions
+
+INC-228159  ::  team=Payments Squad  :: severity=  Low ::status= CLOSED:: tags=[Billing  |  INFRASTRUCTURE  | Timeout ]::  owner = vinnie.prohaska  :: opened  =  2024-02-25 09:26:47 :: note:mitigated by automated rollback; impact 1634 sessions
+
+INC-256753 ::  team=Commerce::severity  = Medium /medium  ::  status =  CLOSED:: tags  =[ Billing   ;  Latency ]::  owner =  robert_rogahn:: opened  =2024-07-23 11:43:11  ::  note:  validated against observability dashboard; impact 2832 sessions
+
+INC-700178  :: team=SRE Team:: severity=  Low  ::status =CLOSED:: tags  =[API Error   |  quality issue  | invoice issue]  ::owner = rollin.welch ::opened= 2024-02-12 00:30:31 :: note:mitigated by automated rollback; impact 3629 sessions
+
+INC-927836 ::team=SRE Team :: severity  =Critical  ::status=OPEN ::  tags=[ Latency  , AUTH ]  ::  owner  =  marcos.kunde37 ::opened=2024-06-17 05:02:31 ::  note:mitigated by automated rollback; impact 2063 sessions
+
+INC-704124::  team=data platform  :: severity  =Medium  :: status=  OPEN  ::  tags  =[Partner Integrations , API Error ] ::  owner  = heloise.koepp  :: opened =  2024-03-06 00:43:49:: note: validated against observability dashboard; impact 1620 sessions
+
+INC-467544:: team=ML Enablement:: severity =  High /high  ::  status  =  CLOSED ::  tags=[BILLING; api-error]:: owner=quinn.koelpin21:: opened=  2024-08-20 01:18:11:: note:requires partner communication; impact 4150 sessions
+
+INC-568278:: team=Retail-IT  :: severity  =  Low::  status=  REOPENED::tags=[ request timeout   | response lag   |Deployment ] ::owner  =blair.rogahn64 ::  opened=  2024-01-11 09:51:52::  note:  mitigated by automated rollback; impact 770 sessions
+
+INC-398952  ::  team=payments:: severity=  Medium / medium::status=  OPEN  ::tags=[ infra/   integration-failure/  API Error /   API Error ]  :: owner =  margie.goyette  :: opened=2024-10-02 22:28:33 :: note:escalated via pager; impact 4317 sessions
+
+INC-524641::  team=CommerceIT :: severity  = High::status= CLOSED::  tags=[ AUTH  ;Partner Integrations  ;api-error]  ::owner =mattie_ebert ::opened=  2024-08-02 01:52:49:: note:validated against observability dashboard; impact 2338 sessions
+
+INC-124537  :: team=CommerceIT :: severity  = Low:: status =  REOPENED  ::  tags =[ auth-error , INTG ,  auth-error ]::  owner =  tyson.morissette ::opened= 2024-10-30 20:49:53  ::note:  validated against observability dashboard; impact 274 sessions
+
+INC-362572 ::team=ML Ops:: severity = Medium::status =MONITORING  ::  tags =[Latency   ; Billing   ;  Deployment  ;  Authentication]  ::owner =  deven_gusikowski62 ::opened = 2024-04-14 03:08:28:: note:  validated against observability dashboard; impact 3511 sessions
+
+INC-557136 :: team=sre::severity  = High  :: status=  MONITORING  ::  tags=[ invoice issue•Integration • Infrastructure •Infrastructure] ::  owner=elena.hilpert48  ::  opened  = 2024-04-25 07:53:10:: note: triaged during daily standup; impact 2839 sessions
+
+INC-729249::  team=Retail-IT:: severity =Critical/ critical ::status =  OPEN::tags  =[api-error  ,request timeout]  ::  owner =  norene83 :: opened =2024-02-06 04:37:23  :: note:escalated via pager; impact 4714 sessions
+
+INC-156339 ::  team=Site Reliability  ::severity  =  Low  ::  status =REOPENED ::tags=[integration-failure ,  Deployment ,   api-error] :: owner=  aliyah_effertz14  ::  opened  = 2024-07-05 17:36:39 :: note: triaged during daily standup; impact 1238 sessions
+
+INC-721040:: team=Gateway::  severity  =  Medium  ::status =CLOSED::  tags =[Auth failure ,  bad data , Billing] ::  owner =  jade84  ::opened =  2024-04-04 17:33:14 ::note:validated against observability dashboard; impact 2970 sessions
+
+INC-611628:: team=S.R.E. ::severity  =Critical  ::  status  =  REOPENED  :: tags=[invoice issue   /   Release ]::owner =  vivien.quigley  ::  opened=  2024-10-01 17:49:07  ::  note:  escalated via pager; impact 1344 sessions
+
+INC-482331:: team=DataPlatform::severity =  Low::status= OPEN :: tags =[ release-task  / Billing  /Billing] ::  owner= isabell.heaney68  ::  opened =2024-01-19 19:45:49 ::note:triaged during daily standup; impact 4326 sessions
+
+INC-195027 ::team=S.R.E. ::severity  =  Medium::  status=REOPENED ::tags =[infra  • Auth failure • quality issue ]  ::owner= adrienne_frami11  ::opened = 2024-07-14 02:57:05::  note:  triaged during daily standup; impact 293 sessions
+
+INC-506206 ::team=CommerceIT  :: severity=  Low /  low::status= CLOSED ::tags=[billing dispute ;  bad data ;  billing dispute ] ::  owner =  tracey.spencer ::opened  = 2024-10-27 17:58:50::note:  requires partner communication; impact 4345 sessions
+
+INC-596219:: team=SRE Team::severity =Medium ::  status  =  MONITORING  :: tags=[ INFRASTRUCTURE •  Data Quality  • ApiError  •  INFRASTRUCTURE ]::  owner = treva.langosh78 ::  opened= 2024-01-16 19:37:06  ::note:requires partner communication; impact 3044 sessions
+
+INC-791382 ::team=Commerce Ops ::severity =  Critical:: status  = REOPENED  :: tags =[ Data Quality  • LATENCY   •  Timeout  •  integration-failure ]::  owner=  gayle84  ::  opened=2024-03-14 15:37:08::note:  validated against observability dashboard; impact 1984 sessions
+
+INC-938807::team=payments::severity=High ::  status  = OPEN  :: tags  =[slow-response  ;sign-in issue   ; sign-in issue] :: owner  =  nathan_abbott  :: opened =  2024-03-30 00:45:49 ::  note: requires partner communication; impact 1406 sessions
+
+INC-400233 ::team=Data Platform::  severity= Low  ::  status= CLOSED:: tags =[ api err | deploy|request timeout ]  ::  owner  =florencio.denesik64 ::  opened =2024-03-11 09:59:22::note: validated against observability dashboard; impact 567 sessions
+
+INC-267349  :: team=ml-enablement::  severity  =  Low::status=  CLOSED  :: tags =[ infra-fault  ;  Latency  ;  Release ]  ::owner  =amani11  ::opened = 2024-02-05 17:30:18 ::  note: requires partner communication; impact 4445 sessions
+
+INC-437654  ::  team=ML Ops ::  severity  =  Critical  ::status  =REOPENED :: tags=[ Data Quality|  Authentication] :: owner  = catharine_crooks7  ::  opened  =2024-10-02 16:24:56 ::  note:  requires partner communication; impact 2598 sessions
+
+INC-486945  ::  team=MachineLearning :: severity=  Medium ::status= MONITORING ::tags  =[ api failure ,   infra ,   TIMEOUT]  :: owner  =joany44::  opened =  2024-08-29 20:16:27:: note: triaged during daily standup; impact 3116 sessions
+
+INC-881816  ::  team=ML Enablement::severity  =  Critical  :: status =CLOSED  :: tags  =[ ApiError; billing-error ]  ::owner  =  velva.thiel  :: opened  =  2024-02-26 17:38:39 :: note:  follow-up action pending RCA; impact 2911 sessions
+
+INC-872786  ::team=CommerceIT  ::severity =  High::  status= CLOSED  :: tags =[ LATENCY / ApiError /ApiError]  :: owner=  flo.mckenzie79:: opened  =2024-06-04 09:14:14  :: note: requires partner communication; impact 3809 sessions
+
+INC-190753::  team=ML Ops ::  severity=Medium::status  = REOPENED  :: tags =[Infrastructure issue |  slow-response ]::  owner  =darwin_mosciski ::opened=  2024-09-03 03:44:56  ::  note: mitigated by automated rollback; impact 756 sessions
+
+INC-457280  ::  team=ML Enablement::severity= Medium:: status = CLOSED :: tags=[deploy ment; TIMEOUT ; invoice issue; api err ] ::  owner= nella_kautzer37  ::opened= 2024-06-18 15:49:56::note: validated against observability dashboard; impact 4194 sessions
+
+INC-458454  :: team=SRE Team:: severity=High::  status  =REOPENED::  tags =[INFRASTRUCTURE •  api-error]::owner=  fabian.buckridge  ::  opened= 2024-08-18 01:40:35  :: note: escalated via pager; impact 1914 sessions
+
+INC-892606  ::  team=ML Enablement  :: severity=Medium ::status  =CLOSED  ::  tags =[ deploy•  Infrastructure•  BILLING•  request timeout] ::  owner= jaunita.kling5 ::  opened =2024-03-19 19:16:38  ::note: mitigated by automated rollback; impact 1900 sessions
+
+INC-773228 ::  team=S.R.E.::  severity=Critical/critical ::  status =  CLOSED::tags =[ integration issue  , slow response  , api err   ,Infrastructure issue ]  ::owner = mikayla73 :: opened =  2024-10-02 15:23:23::note:  validated against observability dashboard; impact 4899 sessions
+
+INC-438664 ::  team=Site Reliability ::severity =  High  ::status=  CLOSED ::tags =[ Deployment;BILLING ]::owner = rhoda8 :: opened= 2024-10-17 13:35:04::  note: escalated via pager; impact 2570 sessions
+
+INC-647969  :: team=Payments Squad:: severity =  Critical ::status  =  CLOSED  ::tags=[BILLING   ,  Authentication   ,  TIMEOUT  , API Error ]:: owner=  ethelyn_boyer3::  opened  = 2024-09-19 04:02:27  :: note:  escalated via pager; impact 95 sessions
+
+INC-913098 ::team=data platform:: severity= Low  /low  :: status=  CLOSED  ::tags =[ data-quality/  auth-error ] ::  owner= jakayla92  ::opened =  2024-07-09 18:46:22 ::note:requires partner communication; impact 3637 sessions
+
+INC-221884::team=Site Reliability ::severity  = Medium  :: status = CLOSED::  tags =[AUTH;  api failure ;  response lag ]  ::owner  =cecil51::  opened =  2024-02-26 08:24:54  ::note: triaged during daily standup; impact 1937 sessions
+
+INC-910287:: team=Data-Platform::severity = Medium:: status  = CLOSED  :: tags =[ Infrastructure issue  ;   response lag] :: owner=  bette.mayert :: opened  =  2024-02-16 08:27:20  :: note:  validated against observability dashboard; impact 3937 sessions
+
+INC-185335 :: team=Platform (Data)::severity =High :: status  =REOPENED  ::tags =[billing dispute  • Release  • INTG  •  Release] ::  owner =  magnus81:: opened =  2024-05-30 13:26:04  ::note:  escalated via pager; impact 699 sessions
+
+INC-891211  ::team=Payments Squad ::severity = Low::status=REOPENED  ::tags  =[ TIMEOUT /response lag /Auth failure /api-error]:: owner= daphne92  :: opened = 2024-08-08 19:34:01  ::note:requires partner communication; impact 767 sessions
+
+INC-976179 ::team=ML Enablement :: severity=  Low ::  status =  OPEN::tags=[ Partner Integrations ,  infra-fault ,  timed out ]::owner =  lamar.funk70  ::opened=  2024-08-17 04:51:20 ::  note: requires partner communication; impact 2205 sessions
+
+INC-234932 :: team=MachineLearning  ::severity  =  Critical/critical  :: status=MONITORING :: tags =[ billing-error ;  infra ;  sign-in issue]:: owner=gracie_boyle:: opened= 2024-10-13 15:00:53  ::  note:  escalated via pager; impact 358 sessions
+
+INC-878894  ::team=SRE::  severity  = Low / low  :: status=  MONITORING  ::  tags =[sign-in issue  | time out  |  DataQuality ] ::owner = anahi_goodwin  :: opened=  2024-04-07 13:46:45 :: note:validated against observability dashboard; impact 2384 sessions
+
+INC-153327  ::  team=Commerce:: severity  = Low  ::  status =  OPEN  :: tags =[invoice issue; Timeout ]  ::owner=  vickie4:: opened= 2024-06-21 08:09:57 :: note:  validated against observability dashboard; impact 227 sessions
+
+INC-403860  ::  team=commerce::  severity= High  / high ::status  =  OPEN::  tags  =[infra-fault , api failure,INTG, INTG]::  owner =justus_bosco  ::opened  =2024-10-31 04:15:10 ::  note:  validated against observability dashboard; impact 4548 sessions
+
+INC-565839:: team=DataPlatform :: severity = Critical  :: status  =REOPENED  ::  tags  =[ Authentication  ,   ApiError  ,  Authentication] :: owner =orion_cremin53 :: opened=2024-04-03 21:10:53 ::note:validated against observability dashboard; impact 2494 sessions
+
+INC-681680 :: team=Payments-OPS ::  severity=  Critical  :: status  = CLOSED:: tags=[ INTG  |  time out]  :: owner =fannie_zboncak :: opened =  2024-09-23 10:18:43 ::note:triaged during daily standup; impact 4286 sessions
+
+INC-415761::  team=ML Ops ::severity =High::status  = REOPENED ::  tags=[ deploy /  data-quality ]  ::  owner = annabell_maggio98 :: opened =2024-02-05 00:00:27  :: note: triaged during daily standup; impact 976 sessions
+
+INC-590715  :: team=SRE Team::  severity = Critical ::  status =OPEN:: tags  =[TIMEOUT;  billing dispute;   deploy ment ;  Infrastructure issue ]  ::  owner =  troy87  ::  opened =2024-08-23 01:39:33  :: note:  validated against observability dashboard; impact 353 sessions
+
+INC-902204 ::  team=ml-enablement  ::severity =High  ::  status =  OPEN:: tags=[Data Quality  ,  api failure  ,   INTG]::owner=  al.prosacco68:: opened  =2024-01-25 20:30:58:: note:triaged during daily standup; impact 1743 sessions
+
+INC-766200 :: team=SRE ::severity=  Critical  ::  status =  OPEN  ::tags=[ API Error;Release; infra-fault;slow-response ]  :: owner=emory_bernhard-weimann97 :: opened = 2024-02-01 06:19:53 ::note: escalated via pager; impact 4779 sessions
+
+INC-225293::  team=commerce::severity  = Critical:: status  =  CLOSED:: tags=[AUTH•  infra •  DataQuality]  :: owner  =myron34 :: opened =  2024-04-26 14:10:58:: note:escalated via pager; impact 3029 sessions
+
+INC-758691 ::team=Payments-OPS  ::severity  =  Critical ::status  =  OPEN ::tags =[ billing dispute  | Timeout ] :: owner= neha.beer  :: opened  = 2024-06-14 19:50:28:: note:  follow-up action pending RCA; impact 3802 sessions
+
+INC-192941  :: team=Site Reliability ::severity=  Critical/critical :: status  =REOPENED::  tags=[ Release  ;  billing dispute ]  ::  owner=  harvey.padberg:: opened  =2024-06-14 05:36:03:: note:mitigated by automated rollback; impact 244 sessions
+
+INC-616568  :: team=CommerceIT:: severity  =  Critical:: status=CLOSED ::tags  =[deploy ment   ,slow response   , api-error  ,auth-error]  ::owner  =  tamia.rice55 ::opened  =2024-08-20 13:28:35 :: note: validated against observability dashboard; impact 3162 sessions
+
+INC-242554 ::team=Commerce Ops:: severity  = High  /  high ::  status = OPEN  ::  tags =[ auth-error ;  quality issue ;  infra-fault ] ::  owner  = reuben_okon72 :: opened =2024-08-07 15:13:07 ::  note:  mitigated by automated rollback; impact 4427 sessions
+
+INC-401938:: team=Retail-IT ::  severity =High::  status= CLOSED:: tags  =[request timeout   | billing-error  | request timeout ]  :: owner =  cade_waters:: opened=2024-01-27 05:22:47::note:  mitigated by automated rollback; impact 1863 sessions
+
+INC-364127::  team=Data-Platform:: severity=  Low  ::  status=CLOSED::  tags  =[slow response  •timed out ] ::owner = zachariah29::  opened  = 2024-10-11 12:30:30 ::  note:triaged during daily standup; impact 1428 sessions
+
+INC-389979 ::team=S.R.E.  :: severity= Critical  :: status  =OPEN::  tags=[ invoice issue ;Data Quality  ; invoice issue ]  ::  owner=gunnar_wunsch46 :: opened  =  2024-10-16 17:01:59  ::  note:escalated via pager; impact 3240 sessions
+
+INC-396948  :: team=SRE Team ::  severity=High::status  = MONITORING  :: tags  =[Infrastructure issue   ;  billing dispute]  ::  owner= antonetta45::  opened  =  2024-08-30 21:16:21 :: note: mitigated by automated rollback; impact 3190 sessions
+
+INC-446677  ::  team=ml-enablement::severity =  Medium ::  status  =  MONITORING :: tags  =[ integration-failure  |  bad data  |  api-error ] ::  owner = danyka85 ::  opened  =2024-05-18 19:16:23::  note:  validated against observability dashboard; impact 2214 sessions
+
+INC-887594:: team=Retail-IT ::severity  =  Critical  ::status= MONITORING:: tags=[ quality issue •  sign-in issue  •   infra  •  quality issue ]  ::  owner  = conner35  :: opened =  2024-03-08 19:23:15::  note:  mitigated by automated rollback; impact 4082 sessions
+
+INC-378848 ::  team=Commerce  ::severity =  Critical / critical ::  status  = MONITORING::tags =[ auth-error  ;   Deployment ;  Infrastructure issue]::  owner  =dawson33  ::opened= 2024-09-17 04:40:30  :: note:  follow-up action pending RCA; impact 848 sessions
+
+INC-852685:: team=data platform ::severity  =High  ::status  = CLOSED  ::tags  =[ Deployment /   Billing] ::  owner= foster38:: opened=  2024-04-05 04:11:27::  note:triaged during daily standup; impact 3536 sessions
+
+INC-126743::team=Site Reliability  ::severity  = Critical ::status=  CLOSED::tags =[ Partner Integrations   | timed out ]::owner  =  marilyne59::opened= 2024-04-29 07:10:01  ::  note:  validated against observability dashboard; impact 1611 sessions
+
+INC-329354  ::  team=Data Platform  ::  severity  = Medium ::status =REOPENED :: tags  =[BILLING;time out ] :: owner= friedrich.hansen  :: opened  =  2024-05-24 16:35:00 ::  note:follow-up action pending RCA; impact 686 sessions
+
+INC-950031:: team=CommerceIT  :: severity  =Medium ::  status = OPEN :: tags  =[ INTG  •  api-error   •  slow-response]  :: owner=jannie53  ::opened= 2024-10-31 14:31:34  :: note: validated against observability dashboard; impact 2711 sessions
+
+INC-190781 ::  team=Payments-OPS :: severity=Critical ::status  =  OPEN  :: tags=[ApiError ,  bad data ,  Latency,  timed out ]::owner = patricia.zboncak25 :: opened =2024-01-13 19:46:50:: note:triaged during daily standup; impact 1993 sessions
+
+INC-165881 ::  team=Site Reliability ::severity=  Low :: status = CLOSED  :: tags =[ integration-failure, deploy ment,response lag ]  :: owner=armando.mayer ::opened  =2024-10-19 14:30:07 :: note: validated against observability dashboard; impact 1664 sessions
+
+INC-386818 ::  team=payments:: severity =  Low  ::status = CLOSED ::  tags  =[ Deployment  • LATENCY   •infra-fault   • infra-fault]  ::  owner = emmet_treutel82::opened  = 2024-01-14 08:14:47 :: note:  requires partner communication; impact 3739 sessions
+
+INC-815331 :: team=ML Ops  ::severity =Low::status= CLOSED  ::tags=[billing dispute ;api failure ;DataQuality; api failure ]  :: owner = graciela0::  opened=2024-01-11 07:48:26 ::note:  follow-up action pending RCA; impact 2079 sessions
+
+INC-462417  ::  team=CommerceIT :: severity = High:: status  =CLOSED::  tags  =[ Timeout ,   billing dispute]  ::owner = noemie29 ::  opened  =  2024-08-21 09:21:37 :: note:  mitigated by automated rollback; impact 4936 sessions
+
+INC-928019  :: team=DataPlatform::  severity = Low :: status = MONITORING ::tags =[ Billing;  auth-error ;  INTG ;   Billing ] ::  owner =  layla_schmitt  :: opened  =  2024-03-21 02:11:29::  note: requires partner communication; impact 4803 sessions
+
+INC-393203  :: team=data platform ::severity =  Low/ low::  status  =  OPEN::tags  =[ infra  •   invoice issue  •  infra ]  ::  owner= elizabeth_russel ::  opened =  2024-09-09 23:54:25 :: note: mitigated by automated rollback; impact 710 sessions
+
+INC-522055:: team=DataPlatform  ::severity  = High ::status=  OPEN  ::tags  =[ Integration ;  request timeout;   infra-fault ] :: owner=karelle.nitzsche::  opened =2024-06-15 22:18:24 ::note: validated against observability dashboard; impact 4368 sessions
+
+INC-503720  ::  team=ml-enablement::severity =  Medium  :: status  = REOPENED ::  tags  =[slow-response  | sign-in issue   | DataQuality  | deploy]  :: owner  =  loraine.abernathy70 ::  opened=2024-07-31 10:17:01 ::  note:  mitigated by automated rollback; impact 1822 sessions
+
+INC-297955  ::  team=Commerce Ops ::severity =Critical  ::status  =  CLOSED ::  tags=[ quality issue  /   api failure]  :: owner=layla35  ::  opened= 2024-05-01 04:47:32  :: note: follow-up action pending RCA; impact 1269 sessions
+
+INC-206167  ::  team=ml-enablement ::  severity=Critical /  critical ::  status =OPEN  :: tags=[ deploy ment  , api err  ,  infra-fault , infra-fault ]  :: owner=herminia_sawayn  :: opened=  2024-05-20 17:31:35::note:validated against observability dashboard; impact 2214 sessions
+
+INC-549839 ::  team=Gateway::severity = Critical  :: status  = REOPENED ::  tags=[bad data | Latency | Latency ] ::owner  =  murray93  ::opened= 2024-04-30 01:43:26 ::  note:mitigated by automated rollback; impact 873 sessions
+
+INC-871033::  team=Site Reliability  ::severity=High/  high  :: status =  CLOSED  ::tags  =[Billing  ;  Data Quality  ;  Deployment ]  ::  owner  = murray_kuhn ::opened =2024-07-16 02:25:06:: note:follow-up action pending RCA; impact 1187 sessions
+
+INC-642382:: team=Data-Platform  ::severity=Low  ::  status =OPEN  ::tags=[request timeout  ;  INTG ; Authentication] :: owner= augustine83 ::  opened= 2024-08-07 18:59:12 ::  note: validated against observability dashboard; impact 896 sessions
+
+INC-259280 :: team=commerce ::severity= High ::status =REOPENED  ::tags=[ data-quality   ; API Error ]:: owner  =  rosie.hilll66 ::opened  =  2024-01-20 19:28:40 :: note:  validated against observability dashboard; impact 2390 sessions
+
+INC-397543:: team=CommerceIT ::severity  =Medium :: status  =MONITORING::  tags  =[ infra-fault ;  TIMEOUT] :: owner = chanelle36  :: opened  = 2024-10-22 01:20:08 ::note: follow-up action pending RCA; impact 1967 sessions
+
+INC-494866  ::team=SRE Team  ::  severity =High ::status  = CLOSED  :: tags  =[Timeout  ;  Billing   ;   INFRASTRUCTURE ] :: owner =  guiseppe29::opened =2024-01-01 20:48:10::note:  escalated via pager; impact 2196 sessions
+
+INC-547616 ::team=ml-enablement ::  severity= High /high :: status  = CLOSED ::  tags  =[slow-response  • infra-fault  • slow-response ]  :: owner  =  meggie.hermann ::opened=2024-01-15 16:31:51::  note: requires partner communication; impact 4692 sessions
+
+INC-458651 :: team=Site Reliability:: severity  = Low  ::  status  = OPEN::  tags  =[auth-error   ; slow-response   ; Integration] ::  owner =  samson.anderson-keebler59:: opened =  2024-07-26 05:37:49  ::note:follow-up action pending RCA; impact 3070 sessions
+
+INC-253836  :: team=Data-Platform ::  severity  =Critical::status =MONITORING::tags  =[Billing  ,  bad data  ,  Partner Integrations]::owner= heaven.stokes8 ::  opened = 2024-08-24 18:40:53::note:requires partner communication; impact 1561 sessions
+
+INC-844070::  team=Payments-OPS::  severity  =  Medium ::status= MONITORING  :: tags=[BILLING ;  auth-error  ;   BILLING ] ::  owner=albertha_kutch95::opened  =  2024-07-02 04:58:42::note:follow-up action pending RCA; impact 3639 sessions
+
+INC-825776 :: team=Payments:: severity  = Low  ::  status =  OPEN  ::  tags=[ request timeout ;  Data Quality ;   Partner Integrations ]  :: owner =  fanny_terry  :: opened =2024-03-05 23:40:09 ::note: follow-up action pending RCA; impact 3496 sessions
+
+INC-481006 ::team=Data Platform  :: severity  = Critical  ::  status  =MONITORING  :: tags  =[ infra-fault   ;  deploy   ;  infra-fault ]::  owner  =marcelina26 ::  opened = 2024-07-02 10:41:30  ::note:  mitigated by automated rollback; impact 3916 sessions
+
+INC-367292  :: team=payments::severity = Medium:: status  =  CLOSED:: tags=[Infrastructure•DataQuality • response lag • Billing ]  :: owner  = amparo_ruecker88  ::opened = 2024-08-29 07:13:37 :: note:triaged during daily standup; impact 2594 sessions
+
+INC-165682  ::team=Data-Platform::severity  =  Low  /low:: status =  OPEN::tags  =[ quality issue |   Infrastructure issue |  Integration |  slow response ]  ::  owner  =  brooks_kautzer-thompson43::opened=  2024-03-16 20:41:40 :: note:requires partner communication; impact 4224 sessions
+
+INC-978679  :: team=Data Platform :: severity =Low/ low ::  status  =CLOSED::tags=[integration-failure  / Infrastructure issue  /  integration-failure ] ::  owner  =  giuseppe44  :: opened=  2024-10-25 04:03:25::  note:  mitigated by automated rollback; impact 1619 sessions
+
+INC-486523 ::  team=ml-enablement ::severity=Medium  ::  status  = CLOSED  ::  tags =[ response lag ,   api err ,  auth-error]::owner =  hulda_schinner :: opened  = 2024-01-27 22:07:48::note: mitigated by automated rollback; impact 3009 sessions
+
+INC-287926 ::  team=Payments ::severity= High :: status =REOPENED:: tags =[Timeout •  Release • Billing]  ::owner = marion88  ::opened =  2024-07-10 17:42:25 ::  note:requires partner communication; impact 3749 sessions
+
+INC-192378:: team=S.R.E.::  severity =  Medium / medium::status=  MONITORING::tags=[api err   | release-task] :: owner= robb_waters13::  opened  = 2024-01-25 04:59:44  :: note:  mitigated by automated rollback; impact 283 sessions
+
+INC-946873  ::  team=Payments  ::severity  =High/  high  :: status  =OPEN:: tags=[Timeout•invoice issue ] ::owner =korbin_rau  ::  opened =2024-01-10 05:27:48 ::  note:validated against observability dashboard; impact 1794 sessions
+
+INC-554419 ::team=SRE Team:: severity= High::  status= CLOSED  :: tags  =[api err ,   Timeout]  ::  owner  = lorna.stoltenberg78  ::  opened  = 2024-04-13 12:03:41  ::note:  follow-up action pending RCA; impact 898 sessions
+
+INC-379423 ::team=Data Platform  ::  severity = Critical / critical  ::status =  CLOSED  ::tags=[BILLING   ,  auth-error  ,   LATENCY   ,  Data Quality] ::owner = laurel48 ::opened = 2024-10-12 06:47:19 ::note:  escalated via pager; impact 2076 sessions
+
+INC-772829::  team=data platform  :: severity =  Critical ::  status =OPEN::tags  =[ INTG  •DataQuality  •Latency  • INTG ] ::  owner  =  theron36:: opened  =2024-08-15 08:20:11::note: triaged during daily standup; impact 1817 sessions
+
+INC-214920 :: team=SRE :: severity=  Low::status=OPEN  :: tags=[ integration-failure ; infra-fault ;  quality issue ]::  owner  = jayson.hammes :: opened  =  2024-08-28 18:48:30::  note:  escalated via pager; impact 4930 sessions
+
+INC-703412 ::  team=data platform::severity  = Medium /medium ::  status  =  MONITORING::  tags =[ LATENCY• INTG •Auth failure]:: owner =  billy.bayer ::  opened  = 2024-02-17 22:11:07::note:triaged during daily standup; impact 1347 sessions
+
+INC-515533 ::  team=MachineLearning::  severity=  Critical:: status  = OPEN  :: tags =[ Release  •INTG  •billing-error   •Infrastructure ]  ::owner=terrence.donnelly :: opened  =2024-10-26 15:45:08  ::note:triaged during daily standup; impact 894 sessions
+
+INC-820039 :: team=Payments Squad::severity =High  :: status= CLOSED  :: tags  =[bad data  ,   Integration ,   api failure ]::  owner= ernie17 ::opened  =2024-04-07 05:09:53  :: note:  requires partner communication; impact 3937 sessions
+
+INC-297532 ::  team=Data-Platform ::  severity = Critical /  critical ::status  = MONITORING:: tags=[integration issue  ,  AUTH  ,  api failure] ::owner =gregorio91  ::opened=  2024-06-06 03:32:48 :: note:triaged during daily standup; impact 722 sessions
+
+INC-373196 ::team=commerce :: severity =  Medium  / medium  ::  status = CLOSED::tags=[bad data • deploy ment •time out •integration-failure]::owner=brielle_nikolaus  ::  opened =2024-02-17 04:46:26 ::note:  follow-up action pending RCA; impact 3693 sessions
+
+INC-136784  :: team=Data-Platform :: severity=Critical::  status = MONITORING::  tags=[AUTH   •  timed out  • infra  • slow response ]::owner  = elmore.runolfsdottir  :: opened  =  2024-06-18 11:08:40  :: note: triaged during daily standup; impact 2547 sessions
+
+INC-699516::  team=Commerce Ops :: severity=Low  :: status  =REOPENED::tags=[response lag   •bad data   • release-task]  ::owner  =kade.witting ::  opened = 2024-03-05 08:49:12:: note:  validated against observability dashboard; impact 2329 sessions
+
+INC-676337  :: team=payments  ::  severity =Medium  /medium::status =  OPEN ::tags  =[ AUTH, quality issue] :: owner  = lenny_ankunding8 :: opened  =  2024-04-13 09:20:40  ::note: requires partner communication; impact 724 sessions
+
+INC-703893  ::team=Payments-OPS::  severity= Medium / medium::status=OPEN ::tags=[release-task|   request timeout |  quality issue ]:: owner  = myrna.russel22::  opened  =2024-02-20 21:16:14 ::  note:follow-up action pending RCA; impact 2847 sessions
+
+INC-590671  ::  team=sre:: severity  =Critical ::status  = OPEN ::  tags=[ deploy ment|Timeout|API Error] ::owner =  ressie.oreilly::opened = 2024-02-28 01:25:53 :: note:  triaged during daily standup; impact 2578 sessions
+
+INC-484054  :: team=data platform ::severity  =  Medium::status=OPEN:: tags =[ auth-error/  BILLING]  :: owner =nikita.kassulke ::  opened  = 2024-06-03 01:54:18 ::note:  triaged during daily standup; impact 3234 sessions
+
+INC-510824 ::  team=ML Enablement  :: severity =Low :: status= OPEN ::  tags=[ slow response   ; infra  ; integration issue ] ::owner  =  billie74  :: opened=2024-02-25 12:25:57 ::note:  mitigated by automated rollback; impact 2911 sessions
+
+INC-922819 :: team=Payments Squad  :: severity= Low  ::  status  =  CLOSED::  tags=[ slow-response , ApiError , ApiError]::  owner= eileen_kuhlman  :: opened  =  2024-07-21 01:18:20  ::  note:  requires partner communication; impact 3126 sessions
+
+INC-110784 ::team=Gateway ::severity =Medium::status = CLOSED  ::tags =[Integration   |Latency ]  ::  owner=alisha35 :: opened=2024-03-23 22:47:20 :: note:validated against observability dashboard; impact 50 sessions
+
+INC-422952 ::  team=Data-Platform  ::  severity = Critical::status=  CLOSED  ::tags  =[api-error  , BILLING  , TIMEOUT] ::  owner  =kiara_schinner ::opened  =  2024-02-04 20:31:02::note: triaged during daily standup; impact 3595 sessions
+
+INC-475182  :: team=DataPlatform ::severity  =  Critical / critical  ::  status  = MONITORING::  tags =[ api err ; deploy ; INTG] :: owner  =  cassandre.trantow-wiza ::opened =  2024-07-07 21:33:50::  note:requires partner communication; impact 3901 sessions
+
+INC-386027 :: team=Payments-OPS ::severity= Medium  ::  status  =  CLOSED  ::tags=[Infrastructure |  data-quality]::owner  =  darryl41  ::opened =  2024-09-03 06:01:29  ::note: triaged during daily standup; impact 4001 sessions
+
+INC-709083::team=data platform::severity =High  ::  status =MONITORING ::tags=[ Timeout   / BILLING   / sign-in issue]  :: owner  =eladio.wolf53::opened  =  2024-03-24 11:10:01 :: note:  mitigated by automated rollback; impact 1538 sessions
+
+INC-258480::team=Payments  :: severity= Medium  /  medium :: status  =CLOSED  ::tags =[auth-error   ,  quality issue   ,   response lag ]  ::owner= keyon_ondricka::  opened= 2024-06-23 03:57:10:: note: triaged during daily standup; impact 1230 sessions
+
+INC-524696  :: team=Commerce::  severity  =Critical/ critical ::status = CLOSED:: tags  =[integration-failure /data-quality / sign-in issue]::owner= hulda.medhurst ::opened= 2024-03-19 19:50:13::  note:  requires partner communication; impact 4675 sessions
+
+INC-647839 ::team=ML Enablement::severity= High :: status=  OPEN  ::tags  =[invoice issue  |  API Error]::owner =diamond84 ::opened =2024-07-09 16:44:35  :: note:validated against observability dashboard; impact 4335 sessions
+
+INC-771205:: team=Payments Squad::severity= Critical  ::  status  =  OPEN:: tags=[Partner Integrations  /  timed out  /  bad data ] :: owner =  eve_gislason ::  opened  = 2024-07-30 20:31:01  ::  note:  mitigated by automated rollback; impact 3937 sessions
+
+INC-683641 ::team=ML Enablement :: severity= Critical :: status =REOPENED  :: tags=[Timeout ;  quality issue  ; api failure]  ::owner  = emmett.torp71  ::  opened=  2024-08-04 02:59:16 :: note:triaged during daily standup; impact 591 sessions
+
+INC-857731  ::  team=commerce  :: severity  = High :: status  =REOPENED ::tags  =[ api-error  ;   deploy ment] :: owner=rodrigo.swift17 ::opened=  2024-05-10 17:43:25 ::  note:  mitigated by automated rollback; impact 923 sessions
+
+INC-378802 :: team=ML Enablement:: severity = Critical  :: status= MONITORING:: tags =[Integration  •   ApiError •   sign-in issue ]  ::  owner =  reagan88  :: opened=2024-06-19 02:43:43  ::  note: requires partner communication; impact 4396 sessions
+
+INC-867074::  team=SRE Team  ::severity =Critical  :: status =  MONITORING  ::  tags  =[ api failure   | request timeout  | deploy  |  Infrastructure]  ::  owner  =kamren_hoppe:: opened=2024-10-26 17:20:42  ::note:escalated via pager; impact 2521 sessions
+
+INC-335032 :: team=Payments :: severity=  Critical  :: status= OPEN:: tags  =[time out   /  billing dispute   /  Release ]  :: owner =  dagmar36 :: opened = 2024-09-08 17:45:39 ::note: follow-up action pending RCA; impact 4485 sessions
+
+INC-403192::team=data platform:: severity  =  High ::  status =MONITORING  ::tags  =[ DataQuality ;  release-task;  AUTH ] ::owner  =  deven.thompson19  ::  opened= 2024-09-26 21:08:01::note:mitigated by automated rollback; impact 3198 sessions
+
+INC-407868  ::  team=Data-Platform ::  severity =Medium ::  status  = CLOSED ::  tags  =[LATENCY   • Authentication  •release-task  • BILLING ]  ::owner= emmitt.herman ::  opened=2024-04-02 14:36:53:: note:  triaged during daily standup; impact 4448 sessions
+
+INC-284210::  team=Payments::  severity  =Critical ::  status=  OPEN:: tags=[ request timeout / DataQuality /  invoice issue  / INTG]::owner =  lavada_hegmann74 :: opened=2024-02-12 08:36:13  ::  note: mitigated by automated rollback; impact 929 sessions
+
+INC-696894  :: team=Commerce::severity  =Medium ::status = REOPENED:: tags=[API Error | slow response|release-task |infra ]  ::owner =  stephanie13::  opened  =  2024-07-04 03:47:53  :: note: escalated via pager; impact 1795 sessions
+
+INC-389701::  team=ml-enablement :: severity =  Low ::  status  =CLOSED ::  tags=[ infra-fault ; Latency ;  TIMEOUT ]:: owner  =  violette.lebsack18::opened  =  2024-07-04 02:31:26  :: note:  requires partner communication; impact 4940 sessions
+
+INC-747404  ::team=ml-enablement:: severity  =Medium  ::  status=  REOPENED ::tags=[BILLING ;   deploy ment ;  Infrastructure issue;   quality issue] :: owner =  greta95 ::  opened=2024-03-03 22:52:57  :: note: validated against observability dashboard; impact 1831 sessions
+
+INC-497700  ::team=ML Ops::severity  =  Low  ::status= CLOSED::  tags  =[ Authentication  • Release •bad data  •Authentication] ::owner  =  freddie81  ::  opened = 2024-06-21 04:14:16 :: note:mitigated by automated rollback; impact 1952 sessions
+
+INC-914492 ::  team=Payments Squad  ::severity = Medium/  medium :: status  =CLOSED ::  tags=[Integration| deploy ment| DataQuality] ::owner  =  kathryne80 ::opened  = 2024-06-23 11:38:57::  note: escalated via pager; impact 1697 sessions
+
+INC-671929 :: team=ML Enablement ::severity=Medium/  medium ::status  = MONITORING :: tags =[ timed out  ,  integration issue ]  :: owner  = jamal_cummings::  opened=  2024-07-20 04:45:01  :: note: triaged during daily standup; impact 1372 sessions
+
+INC-891673 ::  team=data platform::severity =  Medium /medium :: status=  MONITORING  :: tags  =[ LATENCY  | billing dispute   | API Error]::owner =  eloisa.mueller::  opened  =2024-10-29 17:15:38::  note:  triaged during daily standup; impact 374 sessions
+
+INC-141105 ::  team=S.R.E. ::severity  =  High  :: status  =  OPEN::tags  =[ DataQuality; request timeout ;  Auth failure ]  ::  owner= rocio.mayert ::opened =2024-03-21 01:42:44 ::note:  escalated via pager; impact 1405 sessions
+
+INC-871630::  team=Commerce Ops  ::  severity=Low::status  =  OPEN:: tags =[ Deployment ,   Data Quality,  billing dispute]  ::owner  =  trent87 ::  opened=  2024-03-22 05:01:39  :: note: mitigated by automated rollback; impact 514 sessions
+
+INC-650838  ::team=Payments Squad::severity= Critical:: status =  MONITORING :: tags  =[auth-error  •deploy]::  owner = garland.botsford4  ::  opened =2024-06-17 18:34:52  ::  note: follow-up action pending RCA; impact 707 sessions
+
+INC-110472:: team=MachineLearning  :: severity = Critical  :: status  = CLOSED::tags=[TIMEOUT  ;  api failure ]:: owner =  kendrick22::opened=2024-04-03 20:49:53 :: note:follow-up action pending RCA; impact 4592 sessions
+
+INC-902756  :: team=MachineLearning::  severity = High  ::status =MONITORING ::tags =[ timed out |   Release  |   quality issue] :: owner  = kody_hand74  ::  opened=  2024-07-12 10:38:23 ::note: escalated via pager; impact 2768 sessions
+
+INC-324233:: team=Payments-OPS::severity=Critical  ::  status =OPEN  :: tags  =[ time out ,  Billing,  sign-in issue, api err ] ::owner=  fatima_runte  ::  opened=2024-03-25 03:08:49  ::  note:  follow-up action pending RCA; impact 1712 sessions
+
+INC-182780 :: team=SRE Team ::  severity  = High ::status=  OPEN  :: tags  =[ slow response /  INTG] :: owner=rocio_oreilly30 ::  opened =  2024-08-28 19:03:56::  note: escalated via pager; impact 3503 sessions
+
+INC-669711::  team=S.R.E.:: severity =  Low ::  status  = MONITORING::  tags=[BILLING|Deployment | data-quality | AUTH ]  ::  owner= myrl_durgan23 ::  opened=  2024-07-26 22:22:02::note: validated against observability dashboard; impact 2534 sessions
+
+INC-181551 ::  team=ML Enablement  :: severity =High  ::  status  =  CLOSED  :: tags =[bad data  /   integration issue ]:: owner =wava_emard38  ::  opened  =  2024-06-18 23:29:15::  note: escalated via pager; impact 3982 sessions
+
+INC-977240:: team=Data Platform ::severity= Low ::status  =CLOSED  :: tags=[api failure |  TIMEOUT|   integration issue|  TIMEOUT ]::owner  = thelma.schowalter :: opened  =  2024-07-17 20:54:03 ::note: triaged during daily standup; impact 3604 sessions
+
+INC-529900::team=MachineLearning::severity  =  Low/ low ::status  = OPEN::  tags =[LATENCY  /  infra-fault /  API Error] ::owner=  cortez_lockman ::opened=2024-02-11 23:20:43 ::note: escalated via pager; impact 1419 sessions
+
+INC-255190  ::  team=Commerce Ops :: severity  = High  ::  status = CLOSED ::  tags  =[bad data/  Authentication/ Timeout ]::owner=carleton_schuster ::  opened =2024-07-22 09:46:24 ::  note:follow-up action pending RCA; impact 1834 sessions
+
+INC-161793::team=Payments ::  severity  =  Critical  :: status=CLOSED::  tags=[ Auth failure • invoice issue •invoice issue] ::owner =jed.goyette  ::  opened  =2024-09-15 00:10:16 ::note: follow-up action pending RCA; impact 452 sessions
+
+INC-699334:: team=Data-Platform  :: severity =Low/  low:: status =REOPENED::tags  =[billing dispute,   sign-in issue ,   Latency ] ::  owner  =  jerrod66  :: opened  =  2024-04-06 11:29:53  :: note:escalated via pager; impact 3197 sessions
+
+INC-434767 :: team=CommerceIT:: severity  =  Low::status  =  MONITORING :: tags=[ LATENCY   ;  ApiError  ;   bad data   ;   release-task] ::  owner=maye28::opened  = 2024-07-18 13:39:01 ::note:follow-up action pending RCA; impact 3176 sessions
+
+INC-913061  ::team=Retail-IT:: severity=  Low /low:: status=  MONITORING  ::  tags  =[ BILLING /api-error /auth-error]  ::owner= hal53:: opened  = 2024-07-29 10:41:15  :: note: triaged during daily standup; impact 65 sessions
+
+INC-590003  ::  team=ML Enablement  ::severity =  Medium  ::  status=CLOSED::tags =[deploy /Data Quality]::  owner  =  drake_lesch60 ::  opened =2024-01-10 18:58:11  :: note:escalated via pager; impact 104 sessions
+
+INC-502572::team=ML Ops::severity=Low::status = MONITORING  ::tags=[ request timeout | release-task] :: owner=isidro_lehner ::opened =2024-06-06 19:49:46  ::  note:  mitigated by automated rollback; impact 4619 sessions
+
+INC-234501  ::team=Payments :: severity  = Critical  /  critical  :: status=  CLOSED::  tags  =[Infrastructure issue ; response lag ] :: owner =conor.pouros11  :: opened=2024-04-26 23:50:24  :: note:  requires partner communication; impact 540 sessions
+
+INC-319032  ::team=Data-Platform::severity  = Critical::status=  OPEN::tags =[api err  |  response lag  |  api err ]  :: owner= allene_abbott53::opened  =2024-03-11 05:24:05 ::note:  follow-up action pending RCA; impact 4166 sessions
+
+INC-762629  ::team=data platform ::  severity =  Medium::  status  =CLOSED :: tags =[ deploy ;  api failure]:: owner  = dell.harber-gusikowski:: opened = 2024-10-25 17:40:18  ::  note: follow-up action pending RCA; impact 711 sessions
+
+INC-206627  :: team=payments  :: severity =Low ::  status=  CLOSED  ::  tags=[ slow response | deploy  | API Error ]  ::owner =  augusta_oconnell43  ::  opened = 2024-08-07 00:44:44::  note: triaged during daily standup; impact 1714 sessions
+
+INC-470569 :: team=Commerce  :: severity =High  /high ::status =MONITORING :: tags=[ infra  , INTG  , ApiError ]  ::  owner =rylan_becker23  :: opened=  2024-03-20 23:59:38::  note:  requires partner communication; impact 457 sessions
+
+INC-363955:: team=ML Enablement::  severity=Low  :: status =MONITORING ::  tags  =[ Authentication  ; quality issue ]::  owner=keara97  ::  opened = 2024-06-11 03:57:52 :: note: requires partner communication; impact 3273 sessions
+
+INC-241409  :: team=Payments-OPS:: severity=  High  ::status  =  CLOSED:: tags=[ Latency  , Auth failure  ,  INTG  ,  quality issue  ,  INTG ] ::  owner = estella15::  opened = 2024-05-03 20:14:53::note: validated against observability dashboard; impact 758 sessions
+
+INC-156104 ::  team=Platform (Data)::  severity  =  Medium::status =OPEN:: tags  =[ slow-response   , invoice issue  , Data Quality   , slow-response] :: owner= elinor11:: opened  = 2024-07-06 18:27:52:: note:  mitigated by automated rollback; impact 1121 sessions
+
+INC-964110 ::  team=Platform (Data)  ::  severity =Low /low ::  status=  MONITORING  :: tags=[integration-failure  /   slow-response]::owner  =  dino.stark37::opened=  2024-04-24 15:32:02  ::  note:  validated against observability dashboard; impact 2065 sessions
+
+INC-559402 :: team=Data Platform::severity  = Low :: status = MONITORING:: tags  =[ sign-in issue;  request timeout;  Integration]  :: owner  = graham.parisian-champlin::opened  = 2024-01-22 06:27:17:: note: validated against observability dashboard; impact 1017 sessions
+
+INC-630131::  team=Payments Squad  :: severity =High::  status= CLOSED:: tags=[Authentication | api failure  | Integration]:: owner  = jaleel_bosco::opened=  2024-08-17 02:48:38 ::  note:  mitigated by automated rollback; impact 3290 sessions
+
+INC-648221  ::team=commerce ::severity  = High::  status  = CLOSED ::tags =[ Billing  | DataQuality | TIMEOUT |  integration issue  | integration issue]::owner  =  jewel_paucek25::opened=  2024-09-04 20:33:11  :: note:mitigated by automated rollback; impact 1077 sessions
+
+INC-567235 ::  team=Data Platform  :: severity=High:: status= CLOSED::  tags =[bad data• infra• slow-response]::  owner  =  alysson2 :: opened  =2024-05-20 06:06:47::  note: follow-up action pending RCA; impact 940 sessions
+
+INC-514881 ::  team=sre  ::  severity  = Critical::  status =  OPEN::tags  =[ billing dispute  |   Authentication  |   api-error]  :: owner=  tony.price::opened= 2024-05-24 15:28:48 :: note:validated against observability dashboard; impact 1681 sessions
+
+INC-653599:: team=DataPlatform ::severity=  Medium  ::status= OPEN::tags =[INTG ;   bad data  ;   infra ;  bad data]  ::owner  =gladys_mosciski ::  opened =  2024-04-27 03:55:33::  note: validated against observability dashboard; impact 2233 sessions
+
+INC-236312 ::  team=ML Enablement::severity= High :: status =  CLOSED  :: tags  =[billing dispute/  Auth failure/ DataQuality ] ::owner=  vivian.stracke34::opened=  2024-08-21 15:58:37 ::note:  escalated via pager; impact 2663 sessions
+
+INC-994480 ::team=Commerce Ops  ::severity= Low  /  low :: status =  CLOSED  ::  tags  =[ Integration | Timeout | ApiError]::owner =javon34  ::  opened  = 2024-01-14 04:20:49 ::note:  follow-up action pending RCA; impact 3280 sessions
+
+INC-321185:: team=data platform:: severity =Medium  :: status  =  CLOSED ::  tags  =[ integration issue   • Authentication  •API Error]  ::  owner=yadira.ledner::opened =  2024-03-18 07:53:38  :: note: triaged during daily standup; impact 2166 sessions
+
+INC-561412:: team=payments  ::  severity =Critical/critical:: status= CLOSED :: tags =[BILLING  |api-error  |quality issue ]:: owner =  yasmeen_kuhn10 ::  opened=2024-01-03 12:42:11 :: note:  requires partner communication; impact 1747 sessions
+
+INC-506239 ::team=SRE::  severity =  Low /  low  ::status=CLOSED  ::tags =[deploy ment |  invoice issue|  deploy ment]:: owner  =weldon70  ::opened  =  2024-03-17 23:00:52  :: note:follow-up action pending RCA; impact 513 sessions
+
+INC-276874::  team=commerce:: severity  =Low::status  =MONITORING :: tags  =[BILLING  •   data-quality  •   LATENCY]::  owner=carlee86  ::  opened=  2024-06-20 21:16:57  ::note:  validated against observability dashboard; impact 3185 sessions
+
+INC-803907 ::team=payments ::  severity =  High ::  status =REOPENED  ::  tags=[integration-failure  /api-error   /time out   / bad data ]:: owner=  elfrieda_oberbrunner66 :: opened=2024-06-08 03:48:58 ::  note: follow-up action pending RCA; impact 2108 sessions
+
+INC-217059  ::  team=ml-enablement ::severity=  Medium ::  status  =  MONITORING  :: tags=[infra ;  Timeout ; LATENCY  ; data-quality ; LATENCY ]  ::  owner  = alfonzo_hagenes94:: opened =  2024-10-04 06:05:39::note:  validated against observability dashboard; impact 2611 sessions
+
+INC-737534::  team=commerce ::severity =  High ::status =OPEN:: tags  =[ billing dispute  |  integration-failure   |   response lag]::owner  = marquise13  ::  opened  =2024-04-29 04:21:44:: note:validated against observability dashboard; impact 864 sessions
+
+INC-494643 ::team=S.R.E.  ::severity =Low::  status =MONITORING::  tags  =[ Billing /   integration-failure ]  :: owner=  jamey.adams ::  opened =2024-09-12 06:25:25::  note:follow-up action pending RCA; impact 2137 sessions
+
+INC-436867:: team=Payments Squad  ::  severity =  Low::status  = CLOSED:: tags  =[ integration issue •  Auth failure •   Auth failure ] ::owner=carolina16  :: opened=  2024-07-08 07:44:27  ::note:  escalated via pager; impact 1470 sessions
+
+INC-470962::team=Data Platform:: severity= Medium  /medium::  status =CLOSED  ::  tags  =[ Infrastructure issue  |  Auth failure |   API Error  |  Latency ] ::owner  =  clementina17  :: opened  = 2024-02-06 03:56:42::note:escalated via pager; impact 938 sessions
+
+INC-903413 ::  team=SRE Team ::  severity  =  Low::status  = REOPENED  ::  tags  =[response lag , Infrastructure , timed out , api err]::  owner =malinda.collier ::  opened  =  2024-09-18 10:01:44  ::  note:mitigated by automated rollback; impact 4033 sessions
+
+INC-895935  :: team=sre::severity= Medium  ::status=  MONITORING  :: tags=[request timeout  / quality issue  /sign-in issue ] ::owner =arjun.bosco ::  opened =2024-02-12 10:28:26  :: note:  requires partner communication; impact 774 sessions
+
+INC-897030::team=Data Platform  ::  severity =Critical  ::  status =MONITORING  ::tags  =[ ApiError ; BILLING ; Auth failure ] ::owner=  jeremie.gorczany  ::  opened =  2024-03-09 03:38:05::  note:  validated against observability dashboard; impact 2898 sessions
+
+INC-866805 :: team=ML Enablement  ::severity  =  Medium  ::status  =  CLOSED  :: tags =[DataQuality/  TIMEOUT/ INFRASTRUCTURE]::  owner= carmine_gorczany ::opened = 2024-04-12 08:02:10 :: note: triaged during daily standup; impact 4543 sessions
+
+INC-513620::team=SRE  ::severity  = High ::  status  =MONITORING ::  tags =[Integration|   sign-in issue |   Deployment]  ::owner  =  arnoldo_russel :: opened =  2024-06-08 14:16:48 ::  note:  escalated via pager; impact 4293 sessions
+
+INC-719695 ::team=ML Enablement::severity = Critical /  critical::  status= OPEN::tags  =[ request timeout  , Auth failure ]  :: owner  = roberta_purdy76 ::opened  = 2024-04-02 14:57:11::note: validated against observability dashboard; impact 2378 sessions
+
+INC-579984  ::  team=Payments Squad ::  severity  = Medium  ::status=CLOSED:: tags=[ data-quality /  Latency/   Integration] :: owner  =elmore.carter ::  opened=2024-08-19 12:50:36  ::note:requires partner communication; impact 868 sessions
+
+INC-191824  ::  team=Payments-OPS :: severity  = High /high  :: status=OPEN ::tags=[ BILLING ;  api err ]  ::  owner=  dannie29  :: opened  = 2024-03-14 02:58:33::note: mitigated by automated rollback; impact 205 sessions
+
+INC-821695  ::team=Gateway  ::  severity  =Medium :: status =  CLOSED  :: tags  =[timed out /   AUTH]::owner= angel2::  opened  =2024-03-15 16:16:26::  note:  triaged during daily standup; impact 448 sessions
+
+INC-295130  ::team=commerce::  severity  =High /  high :: status  =REOPENED ::  tags =[ LATENCY• infra •quality issue• INTG]  ::owner = dewayne_jones53::  opened =  2024-06-06 17:08:10 ::note:escalated via pager; impact 2169 sessions
+
+INC-463237::team=Data Platform :: severity = Medium  ::status = REOPENED  ::tags  =[Timeout ,  integration issue]  ::  owner=  dortha_volkman-ziemann::  opened= 2024-09-29 20:09:07:: note: requires partner communication; impact 2125 sessions
+
+INC-635215  ::team=commerce ::severity  =Medium  /  medium::  status = OPEN  ::  tags=[response lag  |  bad data ]:: owner =  robin.keeling :: opened =2024-09-23 21:41:20::  note:validated against observability dashboard; impact 2095 sessions
+
+INC-939167::team=Payments Squad  :: severity=  Medium ::  status  =OPEN:: tags =[ Infrastructure issue   ,api-error  , Latency ] ::owner =winston.steuber91  :: opened  =  2024-04-08 11:37:34::note:  escalated via pager; impact 1055 sessions
+
+INC-777432  ::  team=DataPlatform ::severity  = Medium::  status=  CLOSED:: tags  =[ response lag ,api failure, Billing] ::  owner =  kiana.stiedemann  ::  opened  =  2024-02-11 21:45:46 :: note:validated against observability dashboard; impact 1626 sessions
+
+INC-888308 ::team=ML Enablement  :: severity  =  Critical ::  status=  OPEN:: tags  =[ Auth failure  ; response lag  ;Infrastructure issue]::owner  =  delbert_hayes ::opened=2024-02-09 21:12:30  :: note: requires partner communication; impact 330 sessions
+
+INC-807041::  team=Retail-IT  ::  severity= Medium :: status  = OPEN  ::tags=[billing dispute  /  api-error  / AUTH ]::owner =  mckayla_dietrich::opened  =  2024-06-19 01:52:11 ::note:mitigated by automated rollback; impact 4841 sessions
+
+INC-948739 ::team=payments ::severity=  Medium  ::status=CLOSED ::  tags =[API Error  •   LATENCY   •  Partner Integrations   •  Infrastructure]::owner =marguerite65  ::  opened= 2024-03-14 09:39:52:: note: triaged during daily standup; impact 4031 sessions
+
+INC-777895::team=ML Ops :: severity  =  High  ::  status =  MONITORING ::tags  =[api-error  • release-task   • LATENCY   • bad data]  :: owner  = candido_braun  ::  opened=  2024-05-19 13:59:03 ::note: requires partner communication; impact 1415 sessions
+
+INC-364213::  team=S.R.E.  ::severity  =  Critical ::  status =  CLOSED:: tags  =[invoice issue/  request timeout/ bad data ]  :: owner=  kolby68 :: opened  = 2024-06-22 07:55:18 ::  note: escalated via pager; impact 1444 sessions
+
+INC-146331  ::  team=Site Reliability::severity= Medium/  medium::  status  =  REOPENED:: tags  =[Infrastructure   •  API Error  •  slow response   • DataQuality]  ::owner=  hadley_prosacco-haag ::opened = 2024-07-13 20:18:52::note:validated against observability dashboard; impact 1145 sessions
+
+INC-175768::team=Data-Platform::severity =Critical  ::status  =  CLOSED :: tags  =[ Infrastructure issue •  slow-response •   Deployment ] ::owner =  burdette_buckridge  ::  opened=  2024-01-01 07:58:56:: note:escalated via pager; impact 2815 sessions
+
+INC-963783::team=ml-enablement  ::  severity =Medium  ::  status = CLOSED :: tags  =[ deploy ment;Data Quality ] :: owner =dustin_franecki::  opened  = 2024-04-20 09:35:21::note: requires partner communication; impact 2128 sessions
+
+INC-472803  :: team=SRE Team:: severity = Low ::  status =CLOSED  ::tags =[AUTH   | DataQuality ] ::owner=  tomasa_hintz95:: opened =2024-05-17 21:51:36 ::  note:  follow-up action pending RCA; impact 198 sessions
+
+INC-285664:: team=SRE Team::  severity=  Medium  :: status = MONITORING::  tags=[Infrastructure issue   /   data-quality   /  BILLING ]  :: owner  = iva_ward33  :: opened =  2024-09-17 16:24:53  :: note:  escalated via pager; impact 489 sessions
+
+INC-184384::  team=payments ::  severity  =  Medium  ::status  =  REOPENED ::tags  =[Integration  •   API Error  •  slow-response  •   Integration ]  :: owner =  jeffry.weber-daniel81  ::  opened =2024-08-26 23:51:58::note:requires partner communication; impact 1748 sessions
+
+INC-612465:: team=S.R.E.  ::  severity =  Medium  :: status  = MONITORING :: tags  =[ TIMEOUT | infra |  slow-response ]  ::  owner =keshaun_mitchell:: opened=2024-03-30 14:59:21 ::  note:escalated via pager; impact 1859 sessions
+
+INC-133008 ::team=Site Reliability:: severity =High :: status=MONITORING  ::tags =[ sign-in issue  |   Data Quality]  ::  owner =  jennings_schmidt14:: opened= 2024-08-30 12:13:35::  note:  triaged during daily standup; impact 4855 sessions
+
+INC-524990 ::  team=sre  :: severity=  Critical  :: status=MONITORING ::  tags=[ api err  • Latency •  Auth failure ]  ::  owner  = annetta.jacobi  ::  opened  =  2024-09-03 11:11:01 :: note:triaged during daily standup; impact 2512 sessions
+
+INC-964097 ::team=Data-Platform ::severity = Critical::status =OPEN  ::  tags=[Partner Integrations /   quality issue] ::  owner=ivory.crooks::  opened=  2024-05-17 04:13:53  ::note: mitigated by automated rollback; impact 4907 sessions
+
+INC-392335:: team=ML Enablement :: severity  = Critical  ::status = CLOSED  ::tags=[ Auth failure;  Deployment] ::  owner  = martine.pfannerstill31:: opened  =  2024-01-24 12:01:15 :: note:  requires partner communication; impact 265 sessions
+
+INC-124317 :: team=Commerce  :: severity =Low  :: status  =  MONITORING :: tags =[ response lag  ;Data Quality  ;sign-in issue] ::owner=  lilly.legros ::opened=  2024-02-07 18:29:47::  note: follow-up action pending RCA; impact 4527 sessions
+
+INC-785658 ::  team=Commerce Ops  ::severity =  Medium  ::  status= MONITORING  ::tags=[ API Error  |  Infrastructure   |  Infrastructure]  ::  owner = athena.bernhard6 ::opened= 2024-01-14 06:36:46:: note:mitigated by automated rollback; impact 2970 sessions
+
+INC-893797::  team=Site Reliability ::severity= Critical  ::status  = OPEN ::  tags =[ Timeout,   bad data,  API Error] :: owner  = shane_schultz :: opened= 2024-05-05 20:09:08:: note: follow-up action pending RCA; impact 3127 sessions
+
+INC-587490  :: team=Payments Squad ::severity=  Critical  ::  status=  CLOSED  :: tags=[Authentication  ;  slow response  ;   Billing  ;   timed out  ;  slow response]  ::owner =  brandt.parker  :: opened  =2024-05-16 00:23:03  ::  note: requires partner communication; impact 1443 sessions
+
+INC-812700  :: team=Platform (Data):: severity=  Medium / medium  ::  status = CLOSED::  tags=[ INTG ; slow response ;Auth failure;INTG ] ::owner= dillon44::  opened  =  2024-05-31 12:43:24 ::note:validated against observability dashboard; impact 4571 sessions
+
+INC-416887::  team=Platform (Data) ::severity= High ::  status=MONITORING::  tags  =[ Billing   ,  Partner Integrations ]::owner  =aimee.harber50:: opened  =  2024-03-27 23:09:08::note: follow-up action pending RCA; impact 4113 sessions
+
+INC-726168  ::team=MachineLearning  ::  severity  =Medium:: status =  MONITORING  ::tags=[ Data Quality; Infrastructure issue;response lag; deploy; Infrastructure issue ]::owner  =caleigh.lang:: opened  =2024-05-28 08:17:34:: note: follow-up action pending RCA; impact 3212 sessions
+
+INC-145697 ::team=Payments:: severity =Medium  ::  status  = CLOSED::tags =[ Release   /  INFRASTRUCTURE  / DataQuality   /  request timeout] ::owner=izabella_goyette48::  opened =  2024-02-21 23:35:48 ::note: validated against observability dashboard; impact 2643 sessions
+
+INC-198674 ::  team=ML Ops :: severity =  Medium ::status= MONITORING::  tags=[ time out   ;  Authentication   ;   infra  ;   LATENCY ]  ::  owner =  maxwell94 ::  opened=  2024-02-28 15:19:32  ::note:triaged during daily standup; impact 609 sessions
+
+INC-924262  ::team=commerce::severity  =  Medium :: status =  REOPENED ::tags=[Integration  , billing dispute   , release-task  ,  Integration ]  ::  owner= dominic_champlin  ::  opened  =  2024-08-02 19:42:46 ::note:  validated against observability dashboard; impact 3313 sessions
+
+INC-355341  :: team=CommerceIT  ::severity = Low/ low :: status =REOPENED ::  tags  =[Billing/  integration issue /  infra ]  :: owner = floy.paucek81:: opened  =2024-07-12 01:48:02 ::note:  triaged during daily standup; impact 1202 sessions
+
+INC-368445 ::  team=Commerce::severity = Critical  :: status=REOPENED ::tags=[Latency  ,  api err ,   Latency ]::owner  =cullen88 :: opened  =2024-06-04 19:32:47::  note:requires partner communication; impact 1517 sessions
+
+INC-691388::  team=S.R.E.  ::severity  =  Low :: status =  CLOSED ::  tags=[DataQuality  ,   deploy ment ]  ::  owner  = freida64  ::opened  =2024-01-17 00:25:35  :: note:mitigated by automated rollback; impact 3529 sessions
+
+INC-502057  ::  team=SRE Team  ::  severity =  Critical ::  status  = MONITORING  ::  tags =[ request timeout  ;  api failure  ;   INFRASTRUCTURE ] ::owner =arturo.walter ::opened = 2024-05-23 05:57:46  ::  note: triaged during daily standup; impact 4263 sessions
+
+INC-378672  :: team=Payments ::  severity  =  Critical  ::  status =CLOSED ::tags  =[api failure| billing dispute |  auth-error ]  ::  owner=albina_torp52  :: opened=  2024-03-04 05:39:51 :: note:  requires partner communication; impact 2476 sessions
+
+INC-582556 :: team=Retail-IT::severity= High  ::  status  =  CLOSED:: tags =[ INTG| Authentication | DataQuality]  ::  owner= triston_wunsch40 ::opened= 2024-05-31 16:35:12::  note: escalated via pager; impact 3934 sessions
+
+INC-724418  ::  team=Payments Squad::  severity  =High  :: status =  OPEN ::tags=[sign-in issue  / quality issue  /  Integration ] ::owner  = katheryn_kunze::opened  =2024-09-07 23:37:34::  note:requires partner communication; impact 3048 sessions
+
+INC-684367  ::team=Platform (Data):: severity=  Medium::status =  CLOSED  :: tags=[ApiError •   Timeout  •  data-quality  •  ApiError ]::owner=elise12  ::  opened= 2024-10-28 09:06:55::  note:mitigated by automated rollback; impact 2527 sessions
+
+INC-855461 ::team=commerce:: severity  = High  /  high ::  status= MONITORING  ::tags=[INTG ;deploy ment ; deploy ment ] ::  owner =marianne.stanton16::opened = 2024-07-22 05:39:16  ::  note:validated against observability dashboard; impact 3306 sessions
+
+INC-136533 ::  team=S.R.E.  ::  severity  =Critical::  status=OPEN ::  tags=[ release-task   •  DataQuality  •   DataQuality]  :: owner=  rogelio37 :: opened =2024-03-17 03:15:15  :: note: triaged during daily standup; impact 4200 sessions
+
+INC-415607  :: team=Data-Platform::severity=High  ::  status  =  CLOSED::  tags  =[ api-error   ;  DataQuality]  ::  owner=karianne_rosenbaum76 ::opened  =  2024-08-01 23:55:53  :: note:  follow-up action pending RCA; impact 1874 sessions
+
+INC-507323  ::team=SRE Team :: severity  =High  /high:: status =  CLOSED::tags  =[infra-fault   •api failure  • response lag  •Release] :: owner =mortimer.morissette35::  opened =2024-05-10 09:24:11 ::note:requires partner communication; impact 1648 sessions
+
+INC-705183:: team=Gateway  ::severity=  Critical /  critical :: status =OPEN  ::tags  =[Infrastructure issue  /  Billing ]::  owner  =alanna.emard46 ::  opened  =  2024-08-12 16:06:22::note: escalated via pager; impact 1373 sessions
+
+INC-290494  ::team=data platform  ::severity =High / high :: status=  MONITORING  :: tags =[ Release •sign-in issue] ::owner =meredith_king19  :: opened = 2024-01-13 22:32:59::note: mitigated by automated rollback; impact 682 sessions
+
+INC-216937  :: team=DataPlatform:: severity =Critical / critical :: status=  MONITORING  ::tags  =[ request timeout  , Deployment ]  ::owner  =myrtice_rippin  ::opened=  2024-05-07 21:45:27  :: note:  triaged during daily standup; impact 1455 sessions
+
+INC-958877:: team=ML Ops::  severity=Critical  ::status =MONITORING  :: tags=[deploy,  TIMEOUT ,   Infrastructure issue]::owner =  herbert_mclaughlin  ::opened=  2024-05-21 17:17:00 ::  note:triaged during daily standup; impact 2081 sessions
+
+INC-569629 :: team=Payments::  severity=  Medium::status=OPEN:: tags =[ApiError   • billing dispute   • infra-fault  •integration issue ]::  owner =kaylin60  ::opened =  2024-10-27 15:41:40 :: note:follow-up action pending RCA; impact 1488 sessions
+
+INC-361997::team=SRE:: severity=  High ::status = CLOSED :: tags =[ Infrastructure  ;   integration issue]  ::owner= alexane4:: opened  = 2024-03-01 10:47:42 ::note:mitigated by automated rollback; impact 735 sessions
+
+INC-933837::team=Payments  ::severity  =Critical:: status  = OPEN  :: tags  =[slow response/ auth-error/billing-error ] ::owner  =belle7  :: opened=2024-09-07 10:04:09::  note: escalated via pager; impact 2118 sessions
+
+INC-551008  ::  team=Site Reliability  :: severity =  Critical::  status  = CLOSED :: tags =[ ApiError ;   Integration ;   Authentication] :: owner=wava0  ::  opened  =2024-05-29 19:24:33::note: validated against observability dashboard; impact 2920 sessions
+
+INC-340706:: team=data platform:: severity  = Critical::status =  MONITORING  :: tags  =[ bad data ; Deployment ]  :: owner  = barney10  :: opened=  2024-02-23 12:49:51 ::  note:triaged during daily standup; impact 618 sessions
+
+INC-657227 ::team=Gateway  ::severity  =  Low::  status=MONITORING  :: tags =[ BILLING | Infrastructure| INTG |  Infrastructure]::owner=  timmothy_medhurst20 ::opened  =2024-09-03 07:35:40 ::note:follow-up action pending RCA; impact 539 sessions
+
+INC-478806 :: team=commerce :: severity =  Low ::status =  REOPENED ::tags  =[DataQuality ,  api-error , timed out ,  infra] ::  owner =osborne.langworth14  ::opened = 2024-02-06 02:45:17:: note: follow-up action pending RCA; impact 3027 sessions
+
+INC-761746  :: team=Site Reliability  ::  severity  = Low ::  status=MONITORING :: tags =[ integration-failure  •   Deployment   •   billing dispute  •  integration-failure] ::  owner  =  loy.funk::opened  =  2024-02-22 22:01:05::  note: triaged during daily standup; impact 924 sessions
+
+INC-257744:: team=ML Ops  ::severity=  Medium :: status  =MONITORING::  tags  =[infra-fault  ,Billing]::owner  =melody.steuber18 :: opened =2024-03-21 20:33:39::  note: mitigated by automated rollback; impact 592 sessions
+
+INC-934483::team=Retail-IT::severity=Medium:: status  =CLOSED  ::tags=[ DataQuality  •  Auth failure] ::owner=stewart26 :: opened =2024-10-01 14:59:01  ::note:  escalated via pager; impact 3622 sessions
+
+INC-399118 :: team=sre ::severity = High ::  status  = CLOSED:: tags  =[infra-fault  ,request timeout   ,API Error   , API Error] :: owner=emmanuelle.wilkinson52  ::  opened=  2024-06-14 21:09:49:: note: mitigated by automated rollback; impact 2807 sessions
+
+INC-265542  ::  team=Payments Squad  ::  severity =  Low:: status= MONITORING ::  tags =[ auth-error  •  deploy  • BILLING • slow-response]:: owner=dallas_haley::  opened=2024-08-23 20:39:14  :: note:  triaged during daily standup; impact 1553 sessions
+
+INC-223095  ::team=DataPlatform:: severity = High  ::status=  OPEN  ::  tags  =[ slow response | deploy ]  :: owner = laurine82  ::  opened= 2024-08-27 23:55:20  ::  note:  triaged during daily standup; impact 1693 sessions
+
+INC-325352  ::  team=MachineLearning ::severity  = High  /high :: status =CLOSED  :: tags  =[ api failure  •  billing dispute   • data-quality]::owner=  kelli.gleason31  ::opened  = 2024-01-13 11:45:11 :: note: requires partner communication; impact 2322 sessions
+
+INC-404623  ::team=sre::  severity  = Medium /medium ::status= REOPENED ::  tags=[ Latency /  DataQuality /   DataQuality]:: owner=jay58  :: opened=2024-01-15 10:08:31 ::note: requires partner communication; impact 4277 sessions
+
+INC-271262  ::team=Commerce ::  severity =Critical:: status  = CLOSED  ::tags =[integration-failure  ; Infrastructure ;Latency] ::  owner  = henriette.schneider ::  opened =2024-02-20 05:25:55 ::  note:follow-up action pending RCA; impact 3994 sessions
+
+INC-350060  ::  team=sre  :: severity=High ::  status= MONITORING ::tags  =[ DataQuality |API Error ]::  owner =  emilio32 ::opened  =2024-10-06 11:35:26  ::note: triaged during daily standup; impact 1575 sessions
+
+INC-874226::  team=Retail-IT::  severity  =Critical:: status  = REOPENED  :: tags =[request timeout  , Deployment  , Billing   , slow response ] ::  owner= lila.zboncak43::opened = 2024-10-18 09:49:43:: note:mitigated by automated rollback; impact 1354 sessions
+
+INC-366258::team=Payments Squad ::  severity  =Medium::  status  =REOPENED  :: tags=[ deploy   , Partner Integrations ]::  owner= carlie.dietrich-stoltenberg:: opened = 2024-08-02 02:52:53:: note:  escalated via pager; impact 293 sessions
+
+INC-610918  ::  team=Commerce Ops  ::  severity= Low/ low  ::status =  REOPENED:: tags =[ BILLING;   response lag]  ::  owner=luigi19::opened  =2024-04-26 10:41:44 :: note:  escalated via pager; impact 3043 sessions
+
+INC-135215  ::  team=Data-Platform :: severity =Medium:: status = REOPENED  ::  tags=[ timed out ,  API Error  ,  auth-error] :: owner  = jess_johnston  :: opened  =  2024-08-19 07:37:44 ::  note: mitigated by automated rollback; impact 3870 sessions
+
+INC-315769  ::  team=Platform (Data)  ::  severity=Low /low ::status =OPEN ::tags =[ integration issue   ; deploy ment  ;  bad data   ; slow response] ::  owner=isobel.shanahan ::opened =2024-09-13 05:29:34 ::  note: escalated via pager; impact 1333 sessions
+
+INC-768273  :: team=S.R.E. ::  severity  =High  ::status = CLOSED::tags=[integration issue  ,   BILLING  ,  api err]:: owner  =shany4:: opened  =  2024-03-26 23:38:36  ::  note:follow-up action pending RCA; impact 433 sessions
+
+INC-718951 ::  team=Data Platform  :: severity=High / high::  status=MONITORING :: tags  =[ Integration • data-quality •deploy ] ::owner =  hans_hickle:: opened =  2024-05-24 14:05:13  ::note:  requires partner communication; impact 1885 sessions
+
+INC-174310 ::  team=ML Enablement:: severity  =Low ::  status = REOPENED  ::  tags=[api failure  |   time out  |   slow response ] ::  owner  = owen_maggio15  ::  opened =2024-03-16 23:44:06::  note:  triaged during daily standup; impact 4422 sessions
+
+INC-365788::team=DataPlatform  ::severity=Low  /  low  ::status= OPEN::tags=[ api failure  ,  infra-fault ,  quality issue] ::  owner =lia.will93 ::  opened  =  2024-05-17 03:33:07::note:  escalated via pager; impact 2775 sessions
+
+INC-819575  ::  team=payments:: severity =  Medium ::status  =  REOPENED  :: tags=[ Deployment|   Authentication |  Integration |  Authentication] :: owner = abigail.schuppe ::  opened =2024-04-14 07:49:53  ::  note:requires partner communication; impact 2906 sessions
+
+INC-107275::  team=CommerceIT::severity =High/high::status=  REOPENED  :: tags =[ integration issue  /  api err   /   integration issue]  ::  owner  =zora16:: opened=  2024-02-23 22:33:27  ::  note:requires partner communication; impact 476 sessions
+
+INC-353712:: team=DataPlatform ::  severity =  Low::  status  =  MONITORING ::tags=[ Billing |  Deployment|  Deployment] ::owner= arjun_rau:: opened=2024-06-15 00:07:13:: note:follow-up action pending RCA; impact 3427 sessions
+
+INC-385821  :: team=SRE::severity =  Medium  / medium ::  status=  MONITORING::tags  =[INFRASTRUCTURE   •   auth-error  •   invoice issue]  :: owner  = elmo.king:: opened  =2024-07-28 10:35:00:: note:validated against observability dashboard; impact 472 sessions
+
+INC-465592 ::  team=ml-enablement ::severity=  Critical:: status=REOPENED ::  tags =[ API Error  ,deploy ment , INTG ]::  owner= jevon.pfeffer  ::  opened = 2024-02-23 13:36:28::note:validated against observability dashboard; impact 850 sessions
+
+INC-352384::  team=commerce :: severity  =Low :: status=OPEN :: tags  =[billing-error  |  integration-failure] :: owner=cindy.jerde97  :: opened =2024-01-25 13:16:29::  note:  mitigated by automated rollback; impact 4764 sessions
+
+INC-176324::team=Payments Squad ::  severity  =Low ::  status  =MONITORING:: tags=[Infrastructure| INTG]::owner =  charles_bernier::  opened  =  2024-05-15 04:05:12::note:  requires partner communication; impact 936 sessions
+
+INC-678314 :: team=SRE ::severity  =  Critical  :: status  =CLOSED  ::tags  =[Partner Integrations   |   slow response ]  ::  owner=  joesph.tromp-trantow37 ::  opened  = 2024-05-08 13:52:10  :: note:  triaged during daily standup; impact 1229 sessions
+
+INC-979885  :: team=Payments Squad :: severity  =Medium  :: status=CLOSED ::tags  =[request timeout  |   Billing  |   Release  |   Integration] ::owner=  kameron56 ::opened  =  2024-09-23 02:43:28 ::  note:escalated via pager; impact 3550 sessions
+
+INC-845844 ::  team=Gateway ::severity = High::status =REOPENED  :: tags =[release-task /  INTG  /   release-task ]::  owner =carlotta.wyman ::  opened  =  2024-09-23 09:43:41  :: note:  validated against observability dashboard; impact 4353 sessions
+
+INC-387072 ::team=sre  ::  severity=  Critical ::status  = CLOSED  ::  tags  =[ AUTH  ; infra-fault  ; Data Quality ]::owner  =  devonte.turner37 :: opened =2024-09-17 06:35:19  ::  note:  validated against observability dashboard; impact 2579 sessions
+
+INC-628660 ::  team=CommerceIT::  severity= Critical /critical  :: status =OPEN:: tags =[billing-error , Partner Integrations  ,  billing-error] ::owner  = darrell_mante25 ::opened=  2024-03-14 15:40:33 ::  note:requires partner communication; impact 2369 sessions
+
+INC-840842  ::team=Data Platform::severity  = Medium  ::  status= OPEN::  tags=[ infra   /  TIMEOUT]  ::  owner  =  davon38::  opened =2024-03-02 01:46:26:: note:validated against observability dashboard; impact 465 sessions
+
+INC-992787  ::  team=Platform (Data)::severity=  High  ::status=REOPENED  ::tags =[LATENCY ; deploy ; api failure]  ::  owner= june79 ::opened=  2024-02-05 10:37:40  ::note:triaged during daily standup; impact 801 sessions
+
+INC-164313 ::  team=DataPlatform ::  severity =  Low/ low  :: status=  CLOSED:: tags =[INTG   ; data-quality   ; request timeout  ;data-quality]::owner = celestine_hand32  ::opened  = 2024-07-26 12:29:17::  note:requires partner communication; impact 3882 sessions
+
+INC-922108  ::  team=ML Ops:: severity =  High:: status=OPEN::  tags=[ api-error ,  slow response] ::owner =alisa.trantow  ::opened=2024-06-02 02:43:12 :: note:  triaged during daily standup; impact 4614 sessions
+
+INC-749478 :: team=ML Ops ::  severity = High  ::status = OPEN  ::  tags  =[quality issue• billing dispute •  integration issue ]  ::owner= xander84  :: opened  =2024-09-26 04:47:37 :: note:  validated against observability dashboard; impact 350 sessions
+
+INC-533733::  team=ML Enablement ::  severity  =  Critical  ::  status =OPEN  :: tags =[api err  • DataQuality  •  deploy  • DataQuality ]  ::owner=lavinia43 ::opened= 2024-06-07 15:12:44::note:triaged during daily standup; impact 112 sessions
+
+INC-416861 ::  team=sre ::severity =Critical  ::  status= MONITORING :: tags =[ Partner Integrations  •Infrastructure  • data-quality ]:: owner  = don_stokes ::opened= 2024-09-23 18:35:17::  note: mitigated by automated rollback; impact 4433 sessions
+
+INC-167425  ::team=Platform (Data)  ::severity  =  Critical  ::status=REOPENED:: tags =[infra-fault  •  bad data   • infra-fault ]:: owner =  jed29 ::  opened  =2024-06-16 11:00:39 ::note:  requires partner communication; impact 2152 sessions
+
+INC-528491 ::team=Site Reliability::  severity  =  Critical::  status= MONITORING::  tags  =[auth-error  /  integration issue  /  Latency  / invoice issue]:: owner = hellen_glover68  ::  opened=  2024-10-28 03:39:31::note: requires partner communication; impact 1224 sessions
+
+INC-976715::team=ML Enablement ::severity  =High/  high::  status=REOPENED::  tags =[ Billing |infra | Release ]  ::owner=  ellsworth12  ::opened=  2024-06-24 09:20:58 :: note:  escalated via pager; impact 2024 sessions
+
+INC-551140::  team=Retail-IT:: severity = Critical / critical::  status = CLOSED  ::  tags =[ Auth failure ; LATENCY ;  request timeout]  ::owner= leopold_rau ::opened= 2024-03-29 04:09:34  ::  note:  escalated via pager; impact 1869 sessions
+
+INC-828023 :: team=Site Reliability :: severity = Low/low::  status =  MONITORING:: tags  =[AUTH/request timeout/ quality issue /quality issue] ::owner  =  beau28  ::  opened  =2024-04-29 23:04:22:: note:  escalated via pager; impact 155 sessions
+
+INC-407353 ::team=DataPlatform  ::severity =Medium/ medium::status=  CLOSED:: tags  =[ Partner Integrations  ;Data Quality   ; invoice issue   ; TIMEOUT]  ::owner  =  kaylah37  ::opened = 2024-04-15 08:06:19 ::note:validated against observability dashboard; impact 4769 sessions
+
+INC-272201::team=Retail-IT ::  severity=Critical / critical ::status=  MONITORING::tags=[API Error |   Infrastructure ] ::owner = dahlia_gusikowski ::  opened  = 2024-09-13 18:50:53 ::note:  requires partner communication; impact 4111 sessions
+
+INC-697104 ::team=DataPlatform  ::severity  =  Medium::status  = REOPENED  ::tags=[ Integration   |   Latency  |  infra ] ::owner  =lawson49::  opened  =2024-01-24 17:59:55::  note:  escalated via pager; impact 4693 sessions
+
+INC-318151  :: team=MachineLearning:: severity = Medium::  status=  MONITORING:: tags=[Billing  •infra-fault  • Authentication  • Billing ] ::owner  = devyn36:: opened  = 2024-10-27 20:37:14  :: note: requires partner communication; impact 409 sessions
+
+INC-876143::team=MachineLearning  :: severity= Low  ::status=CLOSED :: tags=[billing-error  / infra-fault / infra-fault ]::  owner= vella.walter78  ::opened=2024-07-15 12:51:44 ::note: escalated via pager; impact 3924 sessions
+
+INC-740856 ::team=ML Ops::severity =Medium  ::status =  OPEN::tags=[Integration   ;  AUTH  ;  Infrastructure issue   ;  Infrastructure issue ]  ::  owner = christ_gerhold97 :: opened  =2024-01-20 10:20:54 ::  note:  escalated via pager; impact 893 sessions
+
+INC-335352::team=Data Platform  ::  severity=Low/  low:: status=CLOSED  ::  tags  =[Partner Integrations; AUTH]:: owner=  breana17  :: opened= 2024-09-05 19:06:19 ::  note:mitigated by automated rollback; impact 4527 sessions
+
+INC-420746  ::team=Payments Squad  ::  severity =Medium ::status=CLOSED::  tags  =[ integration-failure •  billing-error •  Release]  ::  owner  =  sammie.schoen::  opened=  2024-08-01 00:24:27  ::  note:  validated against observability dashboard; impact 148 sessions
+
+INC-733331  ::team=Payments-OPS :: severity=Critical::  status =  OPEN ::  tags=[ LATENCY /   INTG]::owner =lucile.dickens ::  opened  =2024-04-12 23:11:08::note: follow-up action pending RCA; impact 800 sessions
+
+INC-292859 ::  team=Site Reliability  :: severity  = Low ::status  =REOPENED  ::  tags =[integration-failure   ;Deployment  ;response lag ]  ::owner =felix.hayes33  ::opened  =  2024-10-30 03:59:09:: note:  requires partner communication; impact 606 sessions
+
+INC-542600 ::team=Retail-IT::  severity = Low/low ::status  = CLOSED ::tags =[ INFRASTRUCTURE   |  Latency   |  Partner Integrations   |  api err  |  api err ]::  owner  =nicolette_osinski23  ::opened = 2024-08-06 02:50:20 :: note: validated against observability dashboard; impact 760 sessions
+
+INC-261997  ::team=sre ::severity =  Low ::status = MONITORING ::  tags  =[ INFRASTRUCTURE,  time out, INFRASTRUCTURE ]::  owner  =  laurine_blanda66  :: opened =2024-02-08 11:25:56  :: note: validated against observability dashboard; impact 4097 sessions
+
+INC-713740 ::  team=Platform (Data)::severity=High::  status=  CLOSED ::tags =[LATENCY   /   sign-in issue]  ::  owner =emiliano.kihn ::  opened  = 2024-07-11 13:35:01 :: note: requires partner communication; impact 1850 sessions
+
+INC-354362:: team=data platform  ::  severity=  Medium ::  status=  REOPENED:: tags=[api failure ,  Infrastructure ]  ::owner =oma.emmerich31 ::  opened  =2024-07-11 21:00:31:: note:validated against observability dashboard; impact 2696 sessions
+
+INC-532860 :: team=MachineLearning ::severity =Critical / critical::  status  =REOPENED ::  tags  =[auth-error , Data Quality ,  BILLING]  ::owner =  thurman81 ::  opened=  2024-09-14 21:44:36 ::  note:triaged during daily standup; impact 2694 sessions
+
+INC-457724::  team=MachineLearning:: severity = High::  status=  MONITORING  ::  tags  =[ Data Quality  |release-task  | INTG   |INTG]  ::  owner =micaela.reilly::opened =  2024-03-12 19:59:18 ::note:  validated against observability dashboard; impact 951 sessions
+
+INC-655777  ::team=Data-Platform ::  severity= Medium  /medium  ::  status  =REOPENED  :: tags =[ INFRASTRUCTURE ; DataQuality ;invoice issue ; DataQuality ]:: owner =  maya.mann:: opened =2024-09-08 21:04:42 ::  note: validated against observability dashboard; impact 1948 sessions
+
+INC-762782::team=Commerce ::severity= High:: status=  OPEN  :: tags =[deploy   • integration-failure   • billing dispute ]::owner=valentin_wisoky31 ::  opened=  2024-02-27 05:30:26  :: note: mitigated by automated rollback; impact 4162 sessions
+
+INC-661739::  team=ml-enablement:: severity  =High /  high ::  status=  REOPENED  ::tags=[billing-error•  integration-failure •   bad data ]:: owner=  haylee_kirlin::opened =2024-06-17 13:31:45 ::  note:requires partner communication; impact 4404 sessions
+
+INC-653329 ::team=ml-enablement :: severity  =  Medium ::  status  = CLOSED ::  tags  =[ TIMEOUT • api err•  BILLING•  api err]::  owner=zane_morar55::  opened=2024-08-21 07:25:03 :: note:  triaged during daily standup; impact 1031 sessions
+
+INC-752458 ::team=Platform (Data)::  severity=Medium  / medium ::status=  OPEN ::  tags=[ integration-failure | auth-error |release-task | quality issue | auth-error ]:: owner = hermann_gleason98 :: opened =2024-08-04 06:57:18 ::  note: triaged during daily standup; impact 4500 sessions
+
+INC-264179::team=ML Ops::  severity  =High::status =OPEN  ::tags=[Partner Integrations  / BILLING  / DataQuality ]  ::  owner= alta96  ::opened= 2024-08-18 22:29:03:: note: follow-up action pending RCA; impact 189 sessions
+
+INC-233104:: team=payments::severity  = Critical  ::  status = OPEN  ::tags =[auth-error   /LATENCY] ::  owner=maureen.wolf  ::  opened  = 2024-05-01 11:36:22  :: note:escalated via pager; impact 4211 sessions
+
+INC-155924 :: team=Data Platform::  severity  =Low:: status  = REOPENED:: tags  =[Billing ,  TIMEOUT,  Billing]  ::owner=brook.yundt85::opened  =  2024-06-09 14:21:48  ::  note:triaged during daily standup; impact 3204 sessions
+
+INC-245033 ::team=ml-enablement:: severity =Critical::  status  =CLOSED :: tags=[ API Error | Release|  integration issue|  Billing ]  :: owner =  adriel26  ::  opened= 2024-07-28 05:42:12  ::  note: validated against observability dashboard; impact 2671 sessions
+
+INC-809821 ::  team=Gateway  ::severity =  Medium ::  status  =OPEN :: tags=[API Error|  BILLING | Deployment]  ::  owner  =cordie98 :: opened  =  2024-06-22 16:19:41 ::  note:validated against observability dashboard; impact 523 sessions
+
+INC-116931  :: team=Retail-IT  ::severity= Medium:: status  =  OPEN::  tags=[Auth failure |  slow-response] ::  owner =  keven.koepp80  ::  opened=  2024-06-14 22:20:28 :: note: validated against observability dashboard; impact 1066 sessions
+
+INC-411204  ::team=CommerceIT:: severity  = High  ::status  =  CLOSED  ::  tags  =[Partner Integrations ,  infra-fault ,   billing-error ]::  owner  =ben32  ::opened  =2024-05-21 03:19:39::note: validated against observability dashboard; impact 4335 sessions
+
+INC-903416 ::team=Commerce Ops:: severity= Critical:: status  =  MONITORING  :: tags  =[Infrastructure issue ; api err ]  :: owner= estrella_hoppe ::opened= 2024-02-01 13:01:42::note:escalated via pager; impact 3718 sessions
+
+INC-711576  :: team=CommerceIT ::severity=  High :: status=  MONITORING::  tags  =[auth-error,bad data ] ::  owner =  guido.fisher  :: opened = 2024-04-20 01:23:01::note: validated against observability dashboard; impact 689 sessions
+
+INC-459207 :: team=SRE Team  ::  severity=Medium ::  status= CLOSED  :: tags  =[ Timeout ;  billing dispute;  bad data ]  :: owner  = valentina.mcclure ::  opened =2024-07-18 00:57:50::note: requires partner communication; impact 1358 sessions
+
+INC-535169  ::  team=Commerce :: severity  =  Low::status=  MONITORING :: tags=[ billing-error  ;   infra   ;  ApiError ]  ::owner  =nikita91:: opened =  2024-01-05 16:54:03  ::note:mitigated by automated rollback; impact 2760 sessions
+
+INC-355772  ::  team=Data-Platform ::severity= Low::  status= MONITORING:: tags =[ request timeout •Authentication ] ::owner  =josefina_barton  :: opened =2024-07-23 19:34:18::note:triaged during daily standup; impact 1148 sessions
+
+INC-362960::team=Platform (Data)::severity =High ::status =  REOPENED  ::tags =[ auth-error | Billing |api failure | integration issue ]  ::owner= daphnee_treutel  :: opened=2024-01-23 08:24:50  ::note: triaged during daily standup; impact 514 sessions
+
+INC-849873::  team=sre ::severity =  Critical  ::  status =OPEN ::  tags =[slow response / Infrastructure] ::owner  =xzavier_herzog :: opened  =2024-08-03 18:34:16 :: note:  mitigated by automated rollback; impact 3810 sessions
+
+INC-713507:: team=Commerce:: severity=  Critical / critical :: status  =  MONITORING  ::  tags=[ Timeout   / infra-fault ]::  owner =  leonor_stiedemann21 :: opened =2024-07-04 18:17:44  ::note:mitigated by automated rollback; impact 2878 sessions
+
+INC-879992 ::team=Payments Squad ::severity  =Low / low ::  status=CLOSED  ::tags =[api-error  | AUTH ]:: owner = dayton_homenick72::  opened =2024-05-12 09:34:48 :: note:  triaged during daily standup; impact 828 sessions
+
+INC-526883:: team=CommerceIT::  severity= Low  :: status  = MONITORING  ::  tags  =[deploy ment   ;Infrastructure   ;api-error   ;Billing  ; Infrastructure ] :: owner=  dawson.schinner-reichel42  :: opened = 2024-09-22 14:04:55 ::note:  follow-up action pending RCA; impact 4761 sessions
+
+INC-716619  :: team=Payments Squad ::  severity=  High::  status=OPEN  :: tags =[ Partner Integrations /  INFRASTRUCTURE/ data-quality/  Release/  Release]::  owner = leone_waters ::  opened =  2024-03-29 04:31:27  ::  note: follow-up action pending RCA; impact 711 sessions
+
+INC-326286 ::  team=DataPlatform::severity  =High :: status =  OPEN::tags =[Data Quality  /sign-in issue / api-error] ::owner  = jeanette_spinka-walker  ::opened =  2024-08-14 01:30:46 ::note:triaged during daily standup; impact 4098 sessions
+
+INC-451526  :: team=Data-Platform::  severity =Critical  /critical :: status = MONITORING::  tags=[ Latency  ,  BILLING   ,  quality issue  ,  Infrastructure issue   ,  Latency]:: owner  =  thurman.schiller89:: opened=  2024-04-29 13:11:46 :: note:follow-up action pending RCA; impact 3138 sessions
+
+INC-710061  :: team=payments:: severity  =Medium ::status  = OPEN  ::  tags  =[Data Quality  / Timeout / infra-fault /Data Quality]  :: owner =  jessika_sporer48  :: opened =  2024-10-09 05:14:31::  note:  triaged during daily standup; impact 1939 sessions
+
+INC-246195  :: team=sre  :: severity =Critical  :: status=REOPENED ::tags=[ sign-in issue• api-error•  api-error]::owner =  era.toy::opened= 2024-04-13 13:25:28 ::note:triaged during daily standup; impact 1683 sessions
+
+INC-724564 ::  team=Payments-OPS ::severity  =Low ::status= CLOSED ::tags=[Billing / TIMEOUT / ApiError/slow-response/ Billing ]:: owner =hassan.okuneva16:: opened = 2024-06-28 15:45:09  :: note:mitigated by automated rollback; impact 3937 sessions
+
+INC-486874  :: team=Payments Squad ::  severity  =Medium /  medium::  status= CLOSED::tags=[release-task   ,  Billing  ,   data-quality ]  ::owner  = myrna_auer::  opened  =2024-05-03 23:11:32 ::  note:triaged during daily standup; impact 1102 sessions
+
+INC-151415::  team=Data-Platform :: severity  =Critical :: status=REOPENED ::tags  =[BILLING   •  data-quality ] :: owner  = luciano81::  opened=2024-10-08 21:23:59 :: note: follow-up action pending RCA; impact 841 sessions
+
+INC-553203::team=Commerce::severity  = High /high  ::status= REOPENED ::  tags=[ Deployment| auth-error ]::owner  =chelsie81:: opened=  2024-05-26 03:06:53  :: note: requires partner communication; impact 3954 sessions
+
+INC-580099 ::team=Site Reliability ::  severity=  Low :: status =  CLOSED :: tags =[ LATENCY• billing dispute • Data Quality• billing dispute]  :: owner= violet5  ::  opened = 2024-09-20 03:49:59 ::  note: follow-up action pending RCA; impact 4655 sessions
+
+INC-374902 ::  team=data platform :: severity  =  Medium::  status= OPEN::  tags =[TIMEOUT  •api failure   • slow response  •Auth failure  •api failure]:: owner  =  nadia_larson93  ::  opened=2024-02-21 03:40:05 :: note:requires partner communication; impact 2909 sessions
+
+INC-525294 ::team=Payments  ::severity =  High  /high :: status =  OPEN  ::tags  =[Billing |API Error | integration-failure] :: owner = macey.schinner90  ::opened =  2024-02-21 17:56:58::  note:  follow-up action pending RCA; impact 4427 sessions
+
+INC-221682::  team=ML Enablement::  severity=Critical  / critical :: status=  OPEN::  tags =[ AUTH ;  LATENCY ] ::owner= khalid39::opened = 2024-07-15 19:16:38::note: escalated via pager; impact 4738 sessions
+
+INC-189468:: team=Commerce Ops  ::  severity =High :: status  =MONITORING  ::tags=[ Data Quality |request timeout|Data Quality ] ::  owner  =constantin_balistreri:: opened =2024-03-27 19:30:15  ::note: validated against observability dashboard; impact 1805 sessions
+
+INC-620197  ::team=Gateway ::  severity =High ::  status  =  REOPENED::  tags=[Billing  •bad data]:: owner= prudence.schimmel::  opened  = 2024-10-25 13:55:52  ::  note:escalated via pager; impact 4512 sessions
+
+INC-655806  ::team=Payments Squad :: severity = Medium :: status =CLOSED  ::  tags=[Release  /  api failure   /  Release] ::owner  = casandra93  ::opened=2024-03-10 20:16:18 :: note:follow-up action pending RCA; impact 3492 sessions
+
+INC-491838:: team=ml-enablement:: severity=High  /high  ::  status  =CLOSED  ::  tags =[invoice issue  •   data-quality ] ::  owner  =  demario.welch87::  opened  =  2024-03-09 03:42:02:: note:mitigated by automated rollback; impact 4642 sessions
+
+INC-972753 ::team=Data-Platform  :: severity  = Critical::status =  OPEN ::tags  =[ Infrastructure issue• timed out• Infrastructure issue ] ::owner=  jaiden26  :: opened  = 2024-07-07 18:26:32::  note:validated against observability dashboard; impact 1954 sessions
+
+INC-516584 ::  team=Site Reliability  ::  severity =  High::  status = MONITORING  ::tags=[timed out  ;  Data Quality ;   timed out]  :: owner  =  bertha_langworth34  :: opened  =2024-01-11 01:15:20 :: note: escalated via pager; impact 3109 sessions
+
+INC-552189  :: team=Data-Platform ::  severity  =  Medium :: status=REOPENED :: tags=[api failure   ,  TIMEOUT   ,   BILLING]  :: owner =hershel.oconnell30  ::opened=  2024-02-28 20:52:37:: note:triaged during daily standup; impact 2451 sessions
+
+INC-825721 ::team=ML Enablement ::severity=Critical::status =  REOPENED ::tags=[ slow-response |quality issue]:: owner  =  ladarius63  ::opened  =  2024-03-25 12:05:54::  note:  requires partner communication; impact 1032 sessions
+
+INC-533669 ::  team=Data Platform:: severity  =  Medium  /medium :: status  =  CLOSED  :: tags  =[ Infrastructure •   api err ]  ::owner=  aliya40:: opened  = 2024-10-23 11:27:43::  note: mitigated by automated rollback; impact 2576 sessions
+
+INC-745611 :: team=data platform:: severity =  Medium  /medium  ::status =  REOPENED ::tags =[billing-error   |  Timeout  | Timeout ]  ::owner= colton_dach  :: opened  =  2024-05-13 14:09:08 ::note:mitigated by automated rollback; impact 1326 sessions
+
+INC-160189 :: team=ml-enablement  ::severity  =High:: status= OPEN:: tags  =[ response lag  ,  ApiError   ,  AUTH  ,   infra ] ::owner  = christophe60::  opened = 2024-03-08 22:24:14::note:requires partner communication; impact 3955 sessions
+
+INC-565290:: team=S.R.E. ::  severity=  High  /high :: status =REOPENED  :: tags =[ api-error   •invoice issue   • integration-failure ]::owner  =  emie76 :: opened = 2024-09-05 18:54:41  ::  note:triaged during daily standup; impact 618 sessions
+
+INC-185124 ::team=Data-Platform :: severity=Critical  ::status  =  CLOSED:: tags  =[ LATENCY ; Billing  ;api err] ::owner =  laurence.volkman-beier:: opened  = 2024-02-18 15:35:24:: note:triaged during daily standup; impact 666 sessions
+
+INC-734949:: team=ML Ops :: severity =High  ::  status=MONITORING :: tags  =[ infra-fault   •   Partner Integrations ]  ::owner =daisha.ritchie75::  opened= 2024-07-04 21:05:12::  note:  mitigated by automated rollback; impact 3024 sessions
+
+INC-627761 ::  team=payments::severity =  Low /  low:: status = CLOSED ::  tags  =[ timed out  , Authentication   ,Deployment ] ::  owner =vaughn14::opened  = 2024-01-14 00:50:29  :: note:triaged during daily standup; impact 1359 sessions
+
+INC-235284 ::team=sre  ::severity= Medium ::  status =  REOPENED ::tags  =[Deployment •   time out  •  sign-in issue  •   sign-in issue] ::owner = reagan_hessel71:: opened =  2024-01-25 19:39:00  ::note:  follow-up action pending RCA; impact 4146 sessions
+
+INC-468185 :: team=ml-enablement ::  severity  = Low  ::status =CLOSED:: tags  =[ BILLING •  release-task•  integration issue ] :: owner =  jamil.hamill87  :: opened=  2024-05-06 22:36:49 :: note:mitigated by automated rollback; impact 1648 sessions
+
+INC-826774:: team=SRE ::severity =  Critical:: status=  MONITORING::tags =[Data Quality /  deploy ment / Integration]::  owner  = elvera12::  opened  = 2024-08-04 16:43:19 :: note:  validated against observability dashboard; impact 1663 sessions
+
+INC-645087 :: team=DataPlatform :: severity=  Critical  / critical  :: status= CLOSED :: tags=[ invoice issue;  deploy ;   INFRASTRUCTURE]::owner  = gudrun.smitham:: opened  =  2024-03-03 01:32:15  ::note:mitigated by automated rollback; impact 2768 sessions
+
+INC-712794::  team=MachineLearning  ::  severity= Critical  :: status=REOPENED  ::tags =[Partner Integrations  ;   slow-response   ;   invoice issue]  ::  owner  =rosalee_medhurst  :: opened  =  2024-10-09 01:57:05::  note: validated against observability dashboard; impact 993 sessions
+
+INC-897563  :: team=ML Enablement:: severity=Medium::  status= OPEN  ::  tags =[ Auth failure/DataQuality]::owner = oscar.kovacek89::  opened =  2024-09-20 12:45:07  ::note:  follow-up action pending RCA; impact 2502 sessions
+
+INC-162016 ::  team=ML Enablement :: severity  = High  ::status= REOPENED ::  tags =[TIMEOUT  | DataQuality |  invoice issue ]:: owner  = sidney.leannon13:: opened  = 2024-06-24 13:38:26::note:  escalated via pager; impact 3589 sessions
+
+INC-393927  ::team=ml-enablement ::severity = High::  status= OPEN ::tags  =[infra-fault|slow response | timed out ]:: owner=  brandy.conn68:: opened  =  2024-10-29 22:46:15::  note:triaged during daily standup; impact 4181 sessions
+
+INC-959568::  team=SRE ::  severity=Critical  :: status  = OPEN::  tags  =[ deploy ment   / Integration   /  auth-error] ::  owner  =  orlando_hermiston1 ::opened= 2024-03-30 00:33:24::note:validated against observability dashboard; impact 3512 sessions
+
+INC-984027:: team=ml-enablement::severity = Critical ::status  =  OPEN::tags=[invoice issue • deploy  • bad data ]  :: owner = fritz69 ::opened = 2024-03-26 05:07:50 :: note:  follow-up action pending RCA; impact 4496 sessions
+
+INC-904900 ::  team=Data-Platform ::severity =Low  /low:: status=  OPEN  ::tags=[auth-error/  Infrastructure/  Latency /   Infrastructure] :: owner  =terrill_hammes84 ::  opened= 2024-09-16 05:45:01 ::  note:requires partner communication; impact 3228 sessions
+
+INC-113096  :: team=SRE::severity= Critical::  status = CLOSED::  tags =[deploy |quality issue| Timeout| Partner Integrations]::  owner=alexzander53  ::opened=2024-08-31 19:09:47  :: note:  triaged during daily standup; impact 3450 sessions
+
+INC-521865::team=MachineLearning ::severity = Critical / critical:: status= OPEN  ::  tags=[billing dispute, slow response,  AUTH, slow response ] ::owner=  lonie_reynolds ::opened = 2024-04-17 00:03:35 ::  note:requires partner communication; impact 3800 sessions
+
+INC-567589:: team=Payments-OPS  :: severity=  High  / high::status=  OPEN:: tags =[ Data Quality   /  invoice issue]::owner  =nyasia_ohara63  ::  opened =2024-04-20 10:08:36::  note: follow-up action pending RCA; impact 3551 sessions
+
+INC-295670::team=Site Reliability::severity =  Critical ::status=CLOSED::tags =[INFRASTRUCTURE  |Release  | integration issue]::owner=  enid.harvey57  :: opened  = 2024-10-03 15:02:40:: note:  requires partner communication; impact 3724 sessions
+
+INC-450973:: team=Commerce ::severity=Low ::status  =  REOPENED:: tags  =[Authentication  / billing-error]  ::owner  =russel.bins26 :: opened =  2024-07-14 18:48:02 ::note: escalated via pager; impact 1966 sessions
+
+INC-528545  :: team=MachineLearning  ::  severity=  High  ::status =CLOSED  ::tags =[ Deployment ;Partner Integrations ; DataQuality ]::  owner=collin_schulist ::  opened=2024-05-27 04:58:21  :: note:  escalated via pager; impact 1437 sessions
+
+INC-673406::  team=SRE  ::severity =  High  ::  status  =  CLOSED  ::tags =[ api failure  / Infrastructure issue /  Authentication ] ::owner=gregoria55:: opened  =2024-03-29 21:10:50::  note: follow-up action pending RCA; impact 3818 sessions
+
+INC-813706 :: team=payments ::severity=  Critical::status  = CLOSED::  tags =[Release  •  billing dispute]  ::  owner= margie_ohara  :: opened  =2024-04-08 00:54:06:: note: escalated via pager; impact 2623 sessions
+
+INC-848483 :: team=Payments ::  severity =Low ::  status=  CLOSED  :: tags=[ slow response/ Data Quality /Billing /integration-failure ]  ::owner =mertie67::  opened  =2024-05-03 20:20:18 :: note: validated against observability dashboard; impact 1548 sessions
+
+INC-953586 ::  team=ML Enablement ::  severity =  High  :: status =REOPENED::  tags  =[ invoice issue  •   timed out ]  ::  owner = angel.kshlerin37  ::  opened  = 2024-06-03 09:12:47 ::  note:mitigated by automated rollback; impact 3685 sessions
+
+INC-346833 ::team=MachineLearning  :: severity =Critical::status=CLOSED ::tags  =[billing-error ,quality issue]:: owner =  ottilie_windler98::opened =2024-10-23 09:04:20  ::note: triaged during daily standup; impact 677 sessions
+
+INC-198498 ::team=ML Enablement ::severity  =High::status =REOPENED  ::  tags  =[ Partner Integrations   •  time out ]  ::  owner =cassidy99 :: opened=2024-06-18 08:02:57::  note:  mitigated by automated rollback; impact 3925 sessions
+
+INC-528237 ::  team=Commerce Ops:: severity = High  /  high ::  status  = CLOSED  :: tags =[ invoice issue ; Timeout;  Data Quality]  :: owner  =bettie64::  opened= 2024-02-13 06:58:14:: note:  follow-up action pending RCA; impact 3898 sessions
+
+INC-164260::team=SRE Team  ::severity=Medium  ::status  =  CLOSED ::tags=[ Auth failure  /   request timeout  /   infra /   request timeout ]::  owner=felicia.huels:: opened=  2024-09-09 08:22:44  ::note:mitigated by automated rollback; impact 3130 sessions
+
+INC-668975::  team=DataPlatform  :: severity  =  Medium  / medium:: status =  OPEN  :: tags=[ bad data |   INFRASTRUCTURE|   api err|  INFRASTRUCTURE]::owner =letitia_kub::  opened=2024-04-15 12:47:10  ::note:mitigated by automated rollback; impact 863 sessions
+
+INC-819379 ::  team=SRE Team ::  severity= Medium  /medium:: status=  CLOSED ::  tags=[ Partner Integrations • deploy •TIMEOUT]  ::  owner= carson74 ::  opened=2024-06-29 13:58:34  :: note:  escalated via pager; impact 316 sessions
+
+INC-765728 ::  team=ML Enablement::severity  = Critical :: status=  REOPENED  ::tags  =[ sign-in issue   ,  Deployment   ,   infra  ,   slow-response   ,  slow-response]::owner =troy19  :: opened  = 2024-05-28 18:39:15 ::  note:escalated via pager; impact 2437 sessions
+
+INC-826733 ::  team=Site Reliability ::  severity =Critical :: status = MONITORING ::tags =[ Authentication • quality issue •  deploy]::owner= isom.damore53  :: opened =2024-06-04 07:48:25 :: note:  escalated via pager; impact 3159 sessions
+
+INC-435050  ::team=ML Enablement::severity=  Critical:: status  =MONITORING::tags  =[timed out;  deploy ;   BILLING]  ::  owner = enid_corwin96 ::opened = 2024-03-31 05:44:57::  note:  triaged during daily standup; impact 4643 sessions
+
+INC-186938  ::  team=data platform  :: severity = Medium  / medium ::status =OPEN  ::  tags =[ data-quality  |   invoice issue |   deploy ment ]:: owner  = kade20::opened=  2024-10-21 00:35:41  ::note: requires partner communication; impact 4634 sessions
+
+INC-771480  :: team=Site Reliability  ::  severity = Critical/critical  ::  status  = CLOSED ::  tags  =[ api err   |Infrastructure  | timed out]  :: owner=xavier.von:: opened=  2024-10-05 21:33:26  ::note:  mitigated by automated rollback; impact 180 sessions
+
+INC-698144  ::  team=SRE::  severity=Critical ::status  =MONITORING :: tags=[ Integration •  Latency • Billing ] :: owner =  allan7  ::opened = 2024-04-26 22:13:38 ::  note:mitigated by automated rollback; impact 3447 sessions
+
+INC-910092::team=Platform (Data)::  severity  =Low  :: status=REOPENED  ::tags =[Latency, invoice issue ,integration issue]  :: owner =olga.frami13  ::  opened  = 2024-06-29 22:26:28 ::note: triaged during daily standup; impact 85 sessions
+
+INC-746800  :: team=Retail-IT::  severity=  Medium ::  status  =CLOSED ::tags =[ INTG •  api failure•  release-task• Infrastructure • api failure]  :: owner = mathew.corkery :: opened = 2024-08-01 12:29:14  ::  note: triaged during daily standup; impact 2568 sessions
+
+INC-871687::  team=ML Ops:: severity  =Critical  /critical :: status  =  REOPENED::tags =[infra  •sign-in issue • data-quality • TIMEOUT]  ::  owner  = lucile.hayes9  :: opened  = 2024-03-02 05:04:55  ::  note:mitigated by automated rollback; impact 269 sessions
+
+INC-522731:: team=Data Platform  ::severity=  High  :: status  = OPEN:: tags  =[release-task/  timed out/   Data Quality]::owner  =  august0::opened= 2024-09-19 05:08:14  ::note:requires partner communication; impact 877 sessions
+
+INC-145561::team=Commerce:: severity= Medium ::status=OPEN :: tags  =[time out  /  integration issue   /  data-quality ] ::  owner  =  brandy_hirthe84  ::opened  =  2024-01-17 05:45:28 ::note:escalated via pager; impact 2226 sessions
+
+INC-599454:: team=SRE Team  ::  severity  =Critical/  critical::  status  =CLOSED:: tags =[bad data  | api-error  |slow-response ] ::owner  =kody55::  opened= 2024-01-28 11:15:29  ::note: follow-up action pending RCA; impact 2145 sessions
+
+INC-699764  ::  team=data platform  ::severity =  Low ::status=CLOSED  ::  tags =[ infra •  TIMEOUT •   bad data •  Latency]::owner =  claire0::opened=2024-04-16 18:33:45:: note:validated against observability dashboard; impact 1569 sessions
+
+INC-296121  ::team=ML Enablement ::  severity=Critical :: status=MONITORING :: tags =[billing dispute   •  sign-in issue   • INTG] ::owner =rosetta.kreiger82 :: opened  =2024-03-23 02:04:00 :: note:requires partner communication; impact 2209 sessions
+
+INC-189374:: team=ML Enablement ::  severity  =  Medium::  status  =CLOSED :: tags=[ Deployment  •  response lag •  BILLING]  ::owner  =  sunny.borer77 ::  opened =2024-03-21 19:35:21  ::note:requires partner communication; impact 3579 sessions
+
+INC-533425 ::team=SRE  :: severity =  Critical:: status=  MONITORING::tags  =[ sign-in issue  |infra-fault | Release]::owner=  queen_abernathy  ::  opened=2024-08-08 14:03:47  :: note:  mitigated by automated rollback; impact 2884 sessions
+
+INC-453170 :: team=Data-Platform::  severity  = Medium::  status  = OPEN:: tags=[API Error;Infrastructure issue ; BILLING ; API Error ] :: owner =chesley.damore32 ::  opened= 2024-03-08 22:14:29 ::  note:  mitigated by automated rollback; impact 2513 sessions
+
+INC-973990 ::team=Platform (Data):: severity  =  Medium:: status = MONITORING::tags  =[sign-in issue •   Billing  •   LATENCY  •   Billing ] :: owner=chandler_shanahan58 ::  opened =  2024-01-12 18:46:08::note:  triaged during daily standup; impact 3671 sessions
+
+INC-913271  ::  team=ML Ops ::  severity=High  ::  status =REOPENED  ::tags =[ time out  •  Deployment  •  ApiError  •  auth-error] :: owner =delfina.armstrong71 ::  opened  = 2024-06-20 15:10:37 ::note:  validated against observability dashboard; impact 888 sessions
+
+INC-330422 ::team=Commerce Ops::severity =Medium  /  medium::  status =MONITORING:: tags =[ invoice issue   ,   Timeout   ,  INFRASTRUCTURE  ,   Auth failure ] ::  owner  =  emiliano.bradtke  :: opened  =  2024-09-28 22:09:18  :: note:escalated via pager; impact 4176 sessions
+
+INC-468725 ::team=payments  ::severity = High :: status= MONITORING :: tags=[auth-error  ; billing-error ;quality issue ; deploy ment]:: owner = bertram26 ::  opened=  2024-02-07 20:29:06:: note:  escalated via pager; impact 4899 sessions
+
+INC-707134  :: team=sre::  severity =  Critical/ critical  ::status  =  MONITORING :: tags=[response lag  / DataQuality /  integration issue ]:: owner =  jarrett30 ::  opened  = 2024-05-06 08:10:18 ::  note: requires partner communication; impact 2861 sessions
+
+INC-521802::team=ML Enablement::  severity  = High  ::status =  REOPENED  :: tags =[ billing dispute   /  Partner Integrations  /  Infrastructure issue]:: owner  =sofia.hudson ::opened  =2024-04-04 02:19:17::  note:follow-up action pending RCA; impact 1759 sessions
+
+INC-989466  ::team=Gateway  :: severity  = Medium  :: status  =  MONITORING :: tags=[api err |   Partner Integrations ]::owner =  savanah.hoeger18 ::  opened  =  2024-02-23 16:06:21  :: note: validated against observability dashboard; impact 927 sessions
+
+INC-737580 ::team=data platform ::  severity=Critical /  critical  ::status =MONITORING  ::  tags=[AUTH  ,   infra  ,   integration-failure]::  owner=barton.sauer63 ::opened= 2024-10-17 13:30:05:: note:  triaged during daily standup; impact 1795 sessions
+
+INC-941758::team=S.R.E. :: severity = High::status = CLOSED  ::  tags  =[ api-error   /  data-quality]::  owner=  mazie.gleason12 ::  opened =2024-09-21 22:18:55 ::  note:  mitigated by automated rollback; impact 4585 sessions
+
+INC-738043 ::  team=Site Reliability ::severity=Medium /  medium  :: status  =MONITORING::tags=[billing-error • LATENCY ] ::  owner  =  lizeth.king ::  opened=2024-10-31 22:38:15  ::note: escalated via pager; impact 2019 sessions
+
+INC-691160::team=Payments Squad::  severity =  Medium :: status=CLOSED::  tags  =[ deploy ment   / Data Quality  /sign-in issue  / deploy ment ] ::owner= eriberto16 ::  opened  =  2024-05-12 10:57:42::note:triaged during daily standup; impact 1406 sessions
+
+INC-671013  :: team=Commerce Ops::  severity =  Critical :: status  =  REOPENED  ::tags =[deploy , Integration  , Timeout , Integration ] :: owner  = pearlie.towne99 :: opened = 2024-08-20 06:26:32 :: note:  mitigated by automated rollback; impact 1695 sessions
+
+INC-731154:: team=CommerceIT::severity =  Critical ::  status  =  CLOSED :: tags =[BILLING;  Deployment ;  auth-error ] ::  owner  = deion11:: opened  =  2024-05-06 16:03:19  :: note:escalated via pager; impact 1613 sessions
+
+INC-603235 ::  team=Data-Platform:: severity  = High  :: status =  MONITORING  ::tags  =[ api err •  quality issue ]  :: owner=  jovan.kerluke ::opened=2024-07-25 07:25:43 :: note:requires partner communication; impact 4139 sessions
+
+INC-335605  ::team=Commerce  ::severity  =  High  :: status  =CLOSED  ::  tags  =[Data Quality;  ApiError;   release-task ;   Billing ] ::  owner  =desiree71 ::  opened=  2024-06-17 08:09:42:: note:  mitigated by automated rollback; impact 1760 sessions
+
+INC-169261::team=ML Ops::  severity  =  Low ::status  =OPEN::  tags =[ Auth failure  ;  INFRASTRUCTURE   ; Deployment] ::  owner=  trey.price1::opened =2024-09-18 06:32:51 ::  note: mitigated by automated rollback; impact 4763 sessions
+
+INC-479858  ::team=Gateway  ::severity  = High  :: status  =OPEN  ::tags =[integration-failure /   TIMEOUT/  AUTH/  integration-failure] :: owner =  joel_lakin::  opened=2024-01-24 00:21:35  ::note:mitigated by automated rollback; impact 4140 sessions
+
+INC-432022  :: team=Commerce::  severity=  Low ::status  =  REOPENED ::  tags =[ infra-fault   ,Integration   , Timeout]  ::  owner  =  frankie.wiza  :: opened = 2024-02-17 19:49:14  ::note:  follow-up action pending RCA; impact 4037 sessions
+
+INC-916678 ::team=ML Enablement  ::  severity = Critical  :: status  = OPEN  :: tags=[sign-in issue  ,   Release ,   integration-failure ] ::owner =  lewis8::opened  = 2024-07-21 22:10:39::note:  triaged during daily standup; impact 1827 sessions
+
+INC-427249::  team=Payments:: severity =Critical::status =CLOSED  ::tags=[LATENCY  • AUTH ]  ::owner=wilson.grady41 :: opened=2024-08-12 05:21:20 :: note:  mitigated by automated rollback; impact 4552 sessions
+
+INC-887800:: team=data platform::severity  = Low ::status  = MONITORING  ::tags =[INTG ;  ApiError  ; Release  ; infra-fault  ;  infra-fault]  :: owner= alejandrin.effertz72  ::opened= 2024-07-23 05:30:31 ::note:follow-up action pending RCA; impact 4481 sessions
+
+INC-377989  :: team=ML Ops  ::  severity=  High / high  :: status = CLOSED  ::  tags=[billing-error ,  integration issue]  :: owner  =amalia1 ::opened  = 2024-06-20 18:21:37 :: note: follow-up action pending RCA; impact 1022 sessions
+
+INC-696203::team=ML Ops  ::  severity=  Medium  /medium::status =OPEN ::  tags=[Billing |release-task  | request timeout]::  owner= lillian_haag15::  opened  = 2024-07-01 02:03:35  ::  note:triaged during daily standup; impact 1732 sessions
+
+INC-446180  ::team=Commerce Ops:: severity=  Low  :: status= REOPENED ::  tags =[ Latency •  bad data] :: owner = gregoria_kris:: opened =2024-07-06 22:14:25  ::note:  mitigated by automated rollback; impact 2220 sessions
+
+INC-175383:: team=Payments-OPS:: severity=High  /  high :: status =OPEN:: tags=[ deploy ment ,  Integration]  :: owner  =  bessie.borer  :: opened=  2024-06-15 23:18:34 :: note:follow-up action pending RCA; impact 1503 sessions
+
+INC-987159::  team=Commerce  :: severity=  Critical / critical  :: status =  CLOSED::tags =[ AUTH  /BILLING / release-task] :: owner  =  sabrina.heaney70:: opened  =  2024-08-04 12:47:07  ::note:  mitigated by automated rollback; impact 1882 sessions
+
+INC-696814 ::  team=CommerceIT ::severity=  Low::  status  =OPEN::  tags =[ deploy ment /  INFRASTRUCTURE ] :: owner=  rylee98 ::  opened = 2024-03-07 17:30:55 ::note:escalated via pager; impact 3434 sessions
+
+INC-938884::team=SRE ::  severity =Critical  ::  status= CLOSED  ::tags=[ Integration   ; slow-response ]::owner =ramona_kozey  ::opened  = 2024-05-14 03:17:48  ::  note:mitigated by automated rollback; impact 2888 sessions
+
+INC-374546::  team=MachineLearning  :: severity  =  Low  :: status  = CLOSED ::tags  =[Partner Integrations  ;   slow response]  :: owner = benedict.langworth8::opened  =2024-06-14 09:01:00 :: note:  escalated via pager; impact 2981 sessions
+
+INC-738051  ::  team=Retail-IT:: severity =Medium ::status=  REOPENED ::  tags  =[INFRASTRUCTURE  ; slow-response ]::owner= odell.ruecker:: opened  =  2024-03-27 06:41:56:: note: mitigated by automated rollback; impact 4729 sessions
+
+INC-854701 ::team=CommerceIT  ::severity  =Low:: status  =  OPEN  ::  tags  =[ timed out  ;sign-in issue]:: owner=  justyn84 ::  opened =  2024-06-05 18:10:44 :: note:validated against observability dashboard; impact 4525 sessions
+
+INC-193372:: team=MachineLearning  ::severity  = High/high ::  status  =OPEN  ::tags =[quality issue  /Infrastructure ] ::owner  =ewell97 ::opened= 2024-08-19 12:54:31::  note:requires partner communication; impact 3363 sessions
+
+INC-439865  ::team=Payments Squad::severity  = Low ::status= OPEN:: tags  =[API Error • Partner Integrations ]::owner = jamarcus.bosco  ::opened =2024-03-15 04:31:52::note:  triaged during daily standup; impact 2478 sessions
+
+INC-277238::team=Platform (Data) ::severity=  High  ::status  =  OPEN::tags  =[Billing  ;Integration ; Billing] ::  owner  =  ramona0::opened  =2024-01-19 16:05:43  :: note:mitigated by automated rollback; impact 2995 sessions
+
+INC-350157 :: team=MachineLearning  ::  severity=  Medium  ::  status=MONITORING  :: tags  =[ApiError • release-task ] ::owner  =  tiara89  ::opened=2024-10-20 09:13:00  :: note:  requires partner communication; impact 2303 sessions
+
+INC-864184  ::team=Data-Platform :: severity  =  Critical/ critical::  status =  MONITORING  ::  tags =[data-quality  • billing-error   • API Error  • Partner Integrations   •billing-error ]::owner =  danial40::  opened  =  2024-10-03 02:44:08  :: note:  escalated via pager; impact 2319 sessions
+
+INC-494354::  team=SRE Team ::  severity=Low::status=  REOPENED  :: tags =[deploy ment,  quality issue]  :: owner  = collin_gutmann27::  opened  =2024-09-23 10:14:22  :: note:  triaged during daily standup; impact 756 sessions
+
+INC-239995  :: team=Platform (Data) ::severity =  High  ::  status=CLOSED:: tags =[ api failure  /  slow response  / invoice issue]::  owner  = leslie_anderson48:: opened  = 2024-07-08 20:00:46 ::note:escalated via pager; impact 2560 sessions
+
+INC-433364  ::team=Payments-OPS  ::  severity=  High  ::status =  OPEN  :: tags  =[release-task  /Timeout   /Infrastructure ] ::owner=  dianna_wuckert-runolfsdottir75  :: opened =  2024-09-17 12:49:42  ::  note:  validated against observability dashboard; impact 3939 sessions
+
+INC-705745:: team=ML Enablement:: severity  = Medium::status=CLOSED ::tags  =[api-error;  Partner Integrations;  deploy ment ] ::  owner =  sienna65 ::  opened =  2024-09-22 20:02:09::  note: mitigated by automated rollback; impact 1344 sessions
+
+INC-837609::  team=DataPlatform ::severity  =Critical ::status= OPEN  ::  tags =[auth-error |  Integration|   deploy ment]  ::owner  =murl80 ::opened  =2024-06-15 08:52:47  ::note:triaged during daily standup; impact 4684 sessions
+
+INC-356532:: team=Commerce Ops::  severity= Medium / medium  ::status  = REOPENED  :: tags  =[api failure  ,  slow response] ::owner= brando.tremblay88 ::  opened  =2024-02-23 22:59:57::  note:triaged during daily standup; impact 3985 sessions
+
+INC-549489::  team=Commerce Ops  :: severity=Low ::  status=  REOPENED  ::  tags  =[ AUTH   • release-task  •  INFRASTRUCTURE   • billing dispute] ::owner= terrill.ward  ::  opened =2024-04-15 17:36:31  ::  note:  escalated via pager; impact 2153 sessions
+
+INC-607899  ::  team=SRE  ::  severity  =Medium ::status = OPEN  ::  tags  =[ Auth failure ;   LATENCY  ;  infra] ::owner  = anthony_damore  ::  opened =2024-10-30 10:03:24::note:escalated via pager; impact 1246 sessions
+
+INC-871242::  team=Payments ::severity= Low ::status =  OPEN ::  tags  =[Deployment ,  billing dispute ] ::  owner=  randy_larson48:: opened  =2024-09-12 22:03:39  :: note: validated against observability dashboard; impact 1020 sessions
+
+INC-658631  ::team=MachineLearning ::  severity= Critical::  status =  REOPENED  ::tags =[ Deployment |  timed out | Billing] ::  owner =mateo8  :: opened  =2024-07-04 13:00:58  ::note: validated against observability dashboard; impact 1771 sessions
+
+INC-691443 ::team=Retail-IT::severity=High  /  high ::status  =  MONITORING ::tags =[ infra-fault •Authentication ]::owner =aletha.weissnat94 ::  opened= 2024-04-18 03:55:37 ::note: follow-up action pending RCA; impact 4826 sessions
+
+INC-757843:: team=Payments-OPS::  severity =  Critical  ::status = REOPENED::  tags=[time out   ,  slow response  ,  sign-in issue  ,  slow response ]  :: owner = rodolfo8::opened=  2024-01-16 17:14:21:: note: triaged during daily standup; impact 4713 sessions
+
+INC-247239  :: team=sre ::  severity=  Medium::  status= REOPENED:: tags =[ auth-error  /  response lag /  DataQuality ]::owner =orrin_grant::opened  =  2024-10-07 15:19:02  ::  note:  follow-up action pending RCA; impact 2179 sessions
+
+INC-758456:: team=Commerce Ops :: severity= High::status  =  MONITORING:: tags=[bad data •  timed out •  Release ]  ::owner  =  sterling_osinski29  ::  opened =2024-06-21 05:20:01  :: note:  follow-up action pending RCA; impact 2434 sessions
+
+INC-741914  ::  team=Data-Platform:: severity = Low  ::status =  MONITORING::tags=[ billing-error •  Infrastructure issue• Infrastructure issue ] ::owner  = luisa.goodwin :: opened = 2024-09-20 08:34:46 ::  note: validated against observability dashboard; impact 4770 sessions
+
+INC-381881::team=Payments::  severity  = Medium/  medium :: status=MONITORING::  tags =[ auth-error | TIMEOUT |  api-error ] ::  owner= arjun30  ::opened =2024-01-05 04:44:17 ::note:follow-up action pending RCA; impact 3815 sessions
+
+INC-956549::team=Platform (Data) :: severity= Medium :: status  = OPEN :: tags=[ Data Quality  ,  deploy ment  , Data Quality ]::  owner=kevon.schamberger93  :: opened  =2024-10-30 05:56:58  ::note:requires partner communication; impact 2812 sessions
+
+INC-244877 ::team=ml-enablement :: severity=High /high::  status = REOPENED  ::tags  =[ timed out • Partner Integrations•Partner Integrations ]  ::  owner=terrence38 ::opened=2024-08-28 05:37:26 ::note: follow-up action pending RCA; impact 4151 sessions
+
+INC-492871  :: team=Gateway  :: severity=  Medium ::status  =REOPENED  :: tags  =[billing-error  |   Data Quality  |  api-error ] ::  owner=  russell25  ::  opened= 2024-09-06 21:14:39  ::  note:  follow-up action pending RCA; impact 4909 sessions
+
+INC-121183 ::  team=Gateway::severity  =Critical  ::status=MONITORING::tags =[ billing-error| Auth failure|  Release ]:: owner = randi.kris73::  opened =2024-07-12 03:41:10::  note:escalated via pager; impact 2603 sessions
+
+INC-153078::  team=Commerce Ops::severity=  Critical  ::  status= MONITORING  ::  tags=[ slow response , API Error ,  billing dispute , API Error ] :: owner =  salvatore33  ::opened= 2024-09-05 16:02:04  :: note:  validated against observability dashboard; impact 4900 sessions
+
+INC-791169  ::team=data platform::severity=  High::status  =REOPENED  :: tags=[ integration issue| DataQuality| TIMEOUT] :: owner= alf9:: opened  =2024-01-01 01:07:46 ::  note:  validated against observability dashboard; impact 296 sessions
+
+INC-727860 ::team=DataPlatform  ::  severity  = Low /  low::  status  =  OPEN  ::  tags  =[ INFRASTRUCTURE  • API Error   •  auth-error   • timed out   • INFRASTRUCTURE] ::owner = dennis_stamm76  :: opened  =  2024-06-23 02:25:03::  note: escalated via pager; impact 4526 sessions
+
+INC-990308 :: team=CommerceIT ::  severity  =  High  :: status=  MONITORING  ::  tags  =[ DataQuality  ; Timeout  ; Deployment] ::owner =nathan25 ::  opened  = 2024-03-14 23:04:49  ::note:  triaged during daily standup; impact 1922 sessions
+
+INC-394410:: team=ml-enablement ::severity  =Medium ::status  = CLOSED  :: tags  =[ api failure;  time out ;  infra-fault ] ::owner=evan30::  opened =2024-10-20 22:43:37::note:  mitigated by automated rollback; impact 4945 sessions
+
+INC-249683 :: team=DataPlatform:: severity  =High::  status = REOPENED::tags  =[slow response  • DataQuality • integration issue •invoice issue]  :: owner =  maybelle84  :: opened  = 2024-09-24 15:26:37  ::  note: triaged during daily standup; impact 407 sessions
+
+INC-421374::team=commerce ::  severity  =  Critical  ::  status =OPEN  ::tags  =[ infra-fault • response lag ] ::  owner=aubree86::opened  =2024-08-13 07:08:25::  note: validated against observability dashboard; impact 1178 sessions
+
+INC-875186::  team=Site Reliability ::severity=  Low  ::  status=MONITORING:: tags =[bad data , Release , AUTH] ::  owner  =  ole64 :: opened  =  2024-09-27 18:53:14::  note:  mitigated by automated rollback; impact 4428 sessions
+
+INC-589113 ::  team=Payments :: severity=Critical  ::status  = REOPENED::tags =[ApiError  ;  release-task  ; billing dispute ]  ::owner = fleta_kuhn91 ::opened =2024-10-01 03:18:00  :: note:requires partner communication; impact 3959 sessions
+
+INC-167026  :: team=DataPlatform::  severity = High  /high  ::status= MONITORING:: tags =[ TIMEOUT  / integration issue  /LATENCY  / Data Quality / TIMEOUT ]:: owner  =russ_dach  :: opened =  2024-07-18 14:51:12  ::note:  triaged during daily standup; impact 3797 sessions
+
+INC-876409  ::  team=ML Enablement ::severity=Medium /medium::  status = OPEN:: tags  =[ deploy / AUTH / LATENCY ]  ::owner =  elna_rowe  ::opened  =2024-03-02 15:06:22  :: note:validated against observability dashboard; impact 1377 sessions
+
+INC-262306 ::team=payments ::severity = Low :: status = MONITORING:: tags=[invoice issue;  time out;  quality issue]  :: owner= sydney.senger45  ::  opened=2024-04-24 13:04:57  ::note: triaged during daily standup; impact 3716 sessions
+
+INC-247886  ::team=ML Enablement :: severity= High  :: status  =  MONITORING::  tags  =[ Deployment;  Partner Integrations ]  ::owner  = gudrun10:: opened  =2024-09-26 09:47:44 ::  note:  follow-up action pending RCA; impact 2284 sessions
+
+INC-478927 ::team=Payments-OPS::severity = Medium ::status= OPEN ::  tags=[ApiError /   Integration /   quality issue  /  ApiError ]  ::owner= janet12::  opened=  2024-06-23 23:27:25  ::note: mitigated by automated rollback; impact 297 sessions
+
+INC-543935 ::  team=ML Enablement::  severity=High /high  ::status= CLOSED ::tags=[BILLING / Integration /BILLING] :: owner  =lucy.wisoky2::opened  =2024-10-01 05:28:54:: note: escalated via pager; impact 4432 sessions
+
+INC-814667  ::  team=Gateway  ::  severity = Medium  /medium ::status =  OPEN::tags =[ Deployment  /  sign-in issue   / LATENCY]:: owner  = adalberto.kuhn::  opened =  2024-10-30 01:58:13::  note: requires partner communication; impact 2397 sessions
+
+INC-223621:: team=Payments  ::  severity  =High/ high ::status= REOPENED :: tags =[ Data Quality   •  infra  •  INTG   •   INTG ]  ::  owner = roxane40  :: opened= 2024-04-30 14:34:46 ::  note: follow-up action pending RCA; impact 387 sessions
+
+INC-171640 ::  team=ML Ops::severity= Low/ low  :: status  =  REOPENED  ::tags  =[ Authentication  |  api failure ]::owner  = easter.king  ::opened =  2024-02-16 19:57:05  :: note:validated against observability dashboard; impact 409 sessions
+
+INC-770671  :: team=payments  ::severity=Low :: status =  OPEN::tags =[infra-fault ,invoice issue] ::owner=astrid46 :: opened  =2024-01-27 05:07:14  :: note:triaged during daily standup; impact 1123 sessions
+
+INC-536222:: team=Commerce  ::severity = Medium:: status  =OPEN::  tags  =[ Release  , Infrastructure issue   , timed out  , invoice issue ]::  owner  =ewald_wintheiser::opened=2024-09-23 06:06:11 ::note: validated against observability dashboard; impact 417 sessions
+
+INC-283527 :: team=Retail-IT  ::  severity=Low  :: status =  REOPENED  ::tags=[INFRASTRUCTURE,billing-error ,billing-error ]:: owner= arielle.nikolaus62  ::  opened = 2024-07-21 11:29:57::note: mitigated by automated rollback; impact 4961 sessions
+
+INC-897386 ::team=Commerce :: severity=Low  ::status = CLOSED:: tags  =[auth-error  |  Data Quality  |   api-error] :: owner= tierra_pagac ::  opened  =2024-04-19 14:40:39 :: note:follow-up action pending RCA; impact 2919 sessions
+
+INC-829702::  team=ML Ops::  severity =  Medium  / medium  :: status  =  OPEN ::tags  =[timed out |   infra-fault|   timed out ]  ::  owner  =danyka.schulist:: opened =  2024-02-01 05:59:41 ::  note:  mitigated by automated rollback; impact 2216 sessions
+
+INC-307506 :: team=Platform (Data)::severity  = Critical::  status = REOPENED ::tags=[timed out ;  integration issue ;   api failure ]::owner = jonas60  ::opened=2024-03-21 21:38:31 ::note:  validated against observability dashboard; impact 3907 sessions
+
+INC-642646  :: team=Site Reliability::  severity  =  Medium::  status  =MONITORING :: tags  =[ bad data   |  Latency ]::owner  = bailey.thompson ::  opened=2024-10-24 22:45:45::  note:  requires partner communication; impact 457 sessions
+
+INC-826913  ::  team=Payments ::  severity= Medium /medium ::status  =  REOPENED::tags =[ Infrastructure•  Partner Integrations• data-quality ]:: owner= jamey_oberbrunner::opened= 2024-06-30 08:43:57  ::  note:  escalated via pager; impact 3674 sessions
+
+INC-186151  :: team=Platform (Data) :: severity = High  ::status =OPEN :: tags  =[integration-failure • TIMEOUT  • integration-failure]  ::owner =  nels.friesen78 ::  opened =2024-04-10 23:58:28  :: note:follow-up action pending RCA; impact 221 sessions
+
+INC-251838:: team=sre :: severity=Low ::  status=OPEN  :: tags =[ data-quality , auth-error ]  ::owner  =  german.mccullough  ::opened  =  2024-06-25 02:41:47  ::  note:escalated via pager; impact 2445 sessions
+
+INC-912918  ::team=Site Reliability:: severity = Critical ::  status=  OPEN ::tags  =[ sign-in issue  /  slow-response  /  integration-failure] ::  owner = narciso97  ::opened  =2024-04-15 23:54:39  ::note:  triaged during daily standup; impact 4251 sessions
+
+INC-266119::  team=Retail-IT ::severity =  Medium / medium :: status=  REOPENED :: tags  =[ infra-fault ,Billing, sign-in issue ] ::  owner= natalia.denesik17 ::  opened=2024-08-06 14:12:36  :: note: requires partner communication; impact 316 sessions
+
+INC-176399 ::  team=SRE  ::  severity=Critical ::status  = OPEN ::tags  =[INTG  •  data-quality   •  billing-error  • infra]  :: owner  = pierre14  :: opened = 2024-03-13 10:06:39 ::note: mitigated by automated rollback; impact 2080 sessions
+
+INC-669860::  team=Payments::  severity=High ::status  =  OPEN :: tags=[ INTG • data-quality•  AUTH ]::  owner  =  mariana23  :: opened =2024-04-19 06:34:28::note: triaged during daily standup; impact 4603 sessions
+
+INC-653424 ::  team=Site Reliability  :: severity = Low :: status  = REOPENED  ::  tags=[ billing dispute  | response lag |Timeout  | billing dispute ]::  owner  = liam_goodwin32:: opened= 2024-04-17 02:05:34 :: note: triaged during daily standup; impact 4403 sessions
+
+INC-366378  :: team=payments :: severity =Low ::  status=  MONITORING:: tags  =[ ApiError;   sign-in issue ]  ::  owner=  rosendo_quigley::  opened=2024-09-27 06:44:06 :: note:  escalated via pager; impact 202 sessions
+
+INC-843982 ::  team=Platform (Data)::  severity  =High::  status= MONITORING  ::  tags =[ timed out ,  Billing, Integration ,  Billing ] :: owner=  bria95 ::  opened=  2024-09-07 08:34:41::  note:validated against observability dashboard; impact 2653 sessions
+
+INC-802465::team=Data-Platform  ::severity =  Medium::  status  =OPEN  :: tags =[Infrastructure issue ;Latency  ; DataQuality  ;BILLING ]  ::  owner=  santina85  ::  opened =2024-07-27 19:25:34 ::note: requires partner communication; impact 3371 sessions
+
+INC-649682 ::team=Site Reliability::  severity  =  Critical::  status = CLOSED  ::tags =[ Timeout  ; INTG ;  Infrastructure issue ]::  owner=  retha74  :: opened  =  2024-08-25 02:10:47::  note:triaged during daily standup; impact 486 sessions
+
+INC-511801::team=data platform::severity= Critical ::status  =REOPENED  ::tags=[ release-task ,   API Error ]  ::owner  =  tobin72 :: opened=2024-09-17 23:46:28 ::note:  requires partner communication; impact 4658 sessions
+
+INC-337515 ::team=Payments Squad::severity= Medium::status  = MONITORING:: tags =[ billing dispute  ;   Timeout  ;  LATENCY  ;   Release ]:: owner=  alfred_schultz :: opened =2024-06-22 08:09:49  ::note: follow-up action pending RCA; impact 55 sessions
+
+INC-934184  ::  team=SRE Team ::  severity =  Medium  :: status  =OPEN  ::  tags=[ data-quality  ; auth-error ; invoice issue  ;  API Error ] ::  owner=susan7::  opened=  2024-10-03 11:12:46::  note:validated against observability dashboard; impact 862 sessions
+
+INC-858580:: team=Commerce Ops ::  severity=Medium /medium::  status=CLOSED :: tags=[ time out /  auth-error]  ::  owner = kiera58::  opened=2024-02-26 03:52:49  ::  note: escalated via pager; impact 871 sessions
+
+INC-645928 ::team=S.R.E. ::severity=  Medium  ::status=  MONITORING  ::  tags=[ INFRASTRUCTURE / Billing  /TIMEOUT ]::  owner =lonzo55:: opened  = 2024-06-19 10:57:19  ::note:mitigated by automated rollback; impact 3036 sessions
+
+INC-912229  :: team=Platform (Data):: severity=  Critical::  status = CLOSED  ::tags =[integration issue •BILLING  •Infrastructure  • timed out]  ::  owner=jaunita_windler:: opened  =2024-04-13 09:58:22::note:  requires partner communication; impact 2209 sessions
+
+INC-626797::  team=Payments Squad  :: severity= Low :: status  = OPEN ::  tags  =[release-task   |  time out   |   time out ] ::owner = mallory65  ::opened = 2024-09-01 17:27:29  ::  note: triaged during daily standup; impact 3518 sessions
+
+INC-290539  ::  team=S.R.E. ::severity= Critical  ::  status  =REOPENED::tags =[Auth failure  ,  INTG ]  ::  owner =  lora55 ::opened=2024-09-20 05:04:04:: note:  follow-up action pending RCA; impact 2098 sessions
+
+INC-926608::team=Payments::severity =  Low  ::status  =MONITORING  ::tags=[ infra  ,  time out] ::  owner=  lizeth_bauch:: opened  = 2024-05-13 21:29:23::  note: validated against observability dashboard; impact 3312 sessions
+
+INC-567032  ::  team=DataPlatform:: severity = Medium::status  =MONITORING::  tags=[BILLING  ; api failure]  ::  owner  = vella65 ::  opened  =  2024-08-15 03:35:44  ::note: mitigated by automated rollback; impact 448 sessions
+
+INC-108650::team=Site Reliability:: severity =  Low ::  status= OPEN::tags=[ API Error  ,  Infrastructure issue  , INTG]:: owner  =keyon22:: opened  =  2024-04-01 13:41:51  :: note: follow-up action pending RCA; impact 1544 sessions
+
+INC-216961  ::  team=Data Platform::severity  = Low  ::  status=  OPEN ::  tags  =[ billing dispute ; deploy ment; bad data]  ::owner  =marjory_rau ::opened  =2024-03-24 05:07:11:: note:  triaged during daily standup; impact 150 sessions
+
+INC-364756 ::team=MachineLearning ::severity  =Low  ::  status=  OPEN:: tags=[ Partner Integrations•   DataQuality] :: owner=libbie_skiles  :: opened  =2024-09-10 18:57:32 ::  note: requires partner communication; impact 3588 sessions
+
+INC-844876  ::team=Gateway::  severity= High/high ::status  = MONITORING:: tags=[Timeout /   ApiError /  integration-failure/   slow-response]:: owner=  baby19 ::  opened=  2024-05-25 06:14:53  ::  note: escalated via pager; impact 4129 sessions
+
+INC-934817 ::team=SRE Team  :: severity = Critical:: status =  REOPENED:: tags  =[api failure   | Infrastructure   | Infrastructure ]::owner= maureen6::  opened  =2024-05-05 22:37:40::  note:  escalated via pager; impact 1702 sessions
+
+INC-157053  ::team=Payments-OPS  ::  severity =Low  ::status =OPEN ::tags =[slow response  /  TIMEOUT ]::owner=  joanne24  ::opened  = 2024-04-20 02:39:24  :: note:escalated via pager; impact 198 sessions
+
+INC-417902:: team=ml-enablement  ::  severity =Low ::status =  OPEN  ::tags=[Billing •quality issue ]  ::owner= dax76  ::  opened=  2024-07-17 11:13:57 ::  note: follow-up action pending RCA; impact 588 sessions
+
+INC-884051 ::  team=Gateway ::severity =  Low/low :: status  =  OPEN ::  tags =[Authentication •integration-failure ]::  owner  =audreanne58 ::opened  = 2024-03-09 03:02:44  ::  note:  escalated via pager; impact 1132 sessions
+
+INC-191527  ::  team=payments  ::severity  = Critical  /  critical::status =  REOPENED  ::  tags  =[ timed out  |   Billing  |  INFRASTRUCTURE] :: owner=  alvah.schowalter39  ::opened  = 2024-05-02 23:53:09  ::note:  requires partner communication; impact 895 sessions
+
+INC-411510::  team=Commerce Ops::  severity=  High / high::  status  = MONITORING :: tags =[data-quality  • response lag  • Auth failure ]  ::  owner =  emiliano_brown69:: opened=2024-09-18 18:57:31  ::  note: follow-up action pending RCA; impact 2521 sessions
+
+INC-485922 ::  team=Commerce Ops  ::severity =  Critical  ::status=MONITORING :: tags=[ auth-error   ; LATENCY  ; api failure ]  ::owner = hazel.stracke39::  opened= 2024-04-14 01:43:18  ::  note: mitigated by automated rollback; impact 2364 sessions
+
+INC-891171 ::team=ML Enablement ::severity=  High ::  status=  CLOSED  :: tags=[ infra  ,  Timeout ,  slow response] ::  owner = theresa4 :: opened=  2024-08-22 19:19:40  ::  note:  triaged during daily standup; impact 1570 sessions
+
+INC-342373 ::team=Retail-IT :: severity  = Critical:: status=  CLOSED::  tags  =[ release-task ;  timed out; INFRASTRUCTURE ]  ::  owner =collin.keebler ::  opened = 2024-05-08 15:04:47 ::note: validated against observability dashboard; impact 3670 sessions
+
+INC-566706  :: team=ML Ops  ::  severity=Medium  /medium:: status= OPEN  :: tags=[ integration issue  ;  sign-in issue  ;  time out] ::  owner = keira97 :: opened  =2024-07-14 14:29:32::note:  mitigated by automated rollback; impact 3163 sessions
+
+INC-647360  ::team=Gateway  :: severity= Low::status =  REOPENED::tags =[ Data Quality ,Infrastructure issue] ::owner= shirley.lemke-dietrich51 :: opened=2024-04-18 07:56:06 :: note: mitigated by automated rollback; impact 4696 sessions
+
+INC-989609  :: team=SRE Team  ::severity= Medium  ::status  = CLOSED ::  tags  =[request timeout   |  data-quality ]  ::  owner =  connor64::opened =2024-07-22 06:33:14::  note:  requires partner communication; impact 4179 sessions
+
+INC-649494::team=sre :: severity  = Medium::  status = OPEN ::tags =[ LATENCY  , AUTH  , Partner Integrations , AUTH ] ::  owner=silas_kuhn ::opened = 2024-05-17 08:08:41::  note:requires partner communication; impact 3270 sessions
+
+INC-335824  ::  team=MachineLearning  ::  severity = Critical::  status  =  CLOSED ::  tags =[integration-failure  ,  api err ,  auth-error ,   Latency]  ::  owner=  leila12:: opened  =  2024-09-20 13:27:30::note:  follow-up action pending RCA; impact 4400 sessions
+
+INC-795944:: team=Gateway::  severity =  Critical:: status  = CLOSED ::  tags=[ response lag  |infra-fault   | request timeout] ::  owner = angel.christiansen48:: opened =  2024-01-14 03:32:22  :: note:requires partner communication; impact 3059 sessions
+
+INC-447289::team=Data Platform  ::  severity=Critical::status = OPEN ::tags  =[ Infrastructure/ Integration/ auth-error ]  :: owner=matilda80::opened=  2024-06-01 03:27:23 ::  note:  triaged during daily standup; impact 2099 sessions
+
+INC-764279 ::team=Retail-IT::  severity= Low  ::  status =OPEN  ::  tags =[ Auth failure| LATENCY ]  ::  owner  = antone.hegmann51:: opened  =2024-04-03 10:05:47  ::  note: requires partner communication; impact 1930 sessions
+
+INC-510310::team=data platform :: severity =Critical /critical  ::status  =REOPENED  ::tags =[Auth failure| Data Quality| Auth failure]:: owner =hannah27:: opened  = 2024-08-23 13:39:00 :: note:  mitigated by automated rollback; impact 3574 sessions
+
+INC-629477  ::  team=Commerce Ops ::severity= Critical::status =CLOSED ::tags=[ Latency / integration-failure] :: owner  = henderson_zemlak76 ::opened =2024-05-14 13:32:29 ::  note:validated against observability dashboard; impact 3783 sessions
+
+INC-576718  :: team=commerce ::severity  = Low  / low :: status =  MONITORING  :: tags =[invoice issue; infra; slow-response ; integration-failure; slow-response ]:: owner =  zion10 :: opened  =  2024-01-08 23:37:45:: note: triaged during daily standup; impact 2620 sessions
+
+INC-656031::  team=Payments-OPS::  severity =Medium::status  = CLOSED:: tags =[ invoice issue   ; response lag   ;  response lag ]  ::owner  = casey_steuber ::  opened  =  2024-02-19 14:42:45::  note:escalated via pager; impact 2728 sessions
+
+INC-780082  :: team=CommerceIT::  severity = Low ::  status= MONITORING  :: tags=[ request timeout;  ApiError;  Latency;  Deployment ]::  owner =kieran60  ::  opened= 2024-06-11 23:08:27::note: follow-up action pending RCA; impact 4897 sessions
+
+INC-236491  ::  team=sre  :: severity  = Low::status = CLOSED  :: tags =[Authentication ;api failure]::owner=  barney.marks31::opened =2024-03-30 14:10:48  ::  note: validated against observability dashboard; impact 3766 sessions
+
+INC-818586 ::team=payments::  severity =  Low  :: status  = REOPENED  ::tags=[ Partner Integrations  /   bad data   /  ApiError]::  owner  = luther.rau53 ::  opened=  2024-04-12 13:43:01  ::note:mitigated by automated rollback; impact 1632 sessions
+
+INC-818466  :: team=Payments-OPS ::  severity  =Critical  / critical  ::status=  CLOSED ::tags =[slow response  • Infrastructure • Infrastructure] :: owner =  aaron_balistreri ::opened = 2024-09-08 16:27:33 ::note:  follow-up action pending RCA; impact 1203 sessions
+
+INC-238651:: team=Data-Platform :: severity = Critical  /critical :: status =MONITORING  ::tags =[ Partner Integrations  ; Authentication  ; time out ;  release-task] ::  owner  =  shanny.smitham  ::opened =  2024-06-25 18:49:48:: note:  escalated via pager; impact 4706 sessions
+
+INC-674515  ::  team=Gateway  :: severity=Low ::status= OPEN :: tags=[Timeout  | deploy  | BILLING ]  :: owner=everett_ebert:: opened=  2024-02-22 13:50:36 :: note:  escalated via pager; impact 3712 sessions
+
+INC-975220  ::  team=CommerceIT::  severity =Low /low:: status =CLOSED::  tags=[ Timeout |Auth failure|Release]::  owner  = jaydon_blanda::opened =2024-01-05 15:33:29  ::note: validated against observability dashboard; impact 4692 sessions
+
+INC-948164  :: team=MachineLearning:: severity = Low::status=REOPENED::  tags  =[ infra-fault  |   api failure  |  LATENCY  |   infra-fault ]::  owner  =tommie.heidenreich:: opened  =2024-09-08 12:53:50 ::note:  follow-up action pending RCA; impact 4704 sessions
+
+INC-808879  ::team=Payments-OPS::  severity= Low  :: status= MONITORING  :: tags  =[deploy ment   ,   Latency]  ::owner= harold.senger :: opened = 2024-02-10 01:15:54::note: mitigated by automated rollback; impact 1871 sessions
+
+INC-442595:: team=sre  :: severity=  Critical ::  status =MONITORING  ::tags=[time out |  API Error | integration-failure] :: owner=justus.becker6:: opened=2024-03-29 04:14:39  :: note: triaged during daily standup; impact 4729 sessions
+
+INC-428132  ::team=Payments Squad:: severity=High  :: status = MONITORING::tags=[slow-response   ,  timed out   ,  billing-error   , Infrastructure  , timed out] :: owner = braxton3  ::  opened= 2024-03-03 03:12:59  ::  note:  escalated via pager; impact 1812 sessions
+
+INC-332359::  team=ml-enablement :: severity  = Critical / critical::status  =OPEN::tags =[api-error  • DataQuality • Deployment  • INTG]  :: owner=destin_toy  :: opened  =  2024-10-26 06:13:59  :: note:requires partner communication; impact 2157 sessions
+
+INC-866801  ::  team=SRE::severity=Critical :: status=  CLOSED :: tags  =[deploy  /  INFRASTRUCTURE  /  billing dispute ]::owner  =crystel.sauer  ::opened  = 2024-08-25 12:49:48 ::  note:validated against observability dashboard; impact 1105 sessions
+
+INC-761845::team=SRE::  severity =  High  ::  status  = MONITORING:: tags=[ api failure   ,   quality issue  ,   request timeout   ,  deploy] ::owner= cristal_purdy  ::  opened=  2024-01-21 10:07:17  ::  note:mitigated by automated rollback; impact 2717 sessions
+
+INC-965415 :: team=Commerce Ops::severity= High :: status = MONITORING:: tags =[ sign-in issue   ; Timeout  ;INFRASTRUCTURE]:: owner =magnolia.jerde ::opened =  2024-01-23 12:57:27  ::  note: mitigated by automated rollback; impact 1953 sessions
+
+INC-713485:: team=Commerce::severity= Medium::  status= OPEN  :: tags =[Billing   /  slow response  /  quality issue   /   slow response ] ::owner=adan_roberts  :: opened =2024-02-29 11:05:13::  note:  escalated via pager; impact 4634 sessions
+
+INC-418813  ::team=Retail-IT:: severity  =  High::  status =  MONITORING:: tags =[invoice issue  ,  quality issue ,  deploy ] ::  owner =  korbin.kuhic70  ::opened  = 2024-04-09 04:26:01:: note: requires partner communication; impact 4084 sessions
+
+INC-432291::  team=Payments-OPS :: severity=  High::status=OPEN  ::tags  =[infra-fault   ,  Latency   ,   Latency]  ::owner =  genesis.champlin  ::  opened=  2024-03-12 17:23:43 ::note:  mitigated by automated rollback; impact 1005 sessions
+
+INC-953648::  team=MachineLearning  :: severity= Medium :: status  = CLOSED::  tags  =[API Error • auth-error •  quality issue]::owner=albertha3  ::opened =  2024-08-25 10:18:31  ::  note:requires partner communication; impact 3828 sessions
+
+INC-207805  ::  team=Payments Squad :: severity= Critical  ::  status = CLOSED  :: tags  =[infra-fault  ;request timeout   ; Deployment ]::  owner =  noemie.kozey ::opened  = 2024-06-28 06:58:08 ::  note: mitigated by automated rollback; impact 4447 sessions
+
+INC-488013::  team=DataPlatform ::severity = Critical ::status  =CLOSED::tags =[DataQuality |   AUTH |  Integration  |   DataQuality]  :: owner= eloise88  :: opened =2024-01-31 13:48:08  :: note:  mitigated by automated rollback; impact 2015 sessions
+
+INC-981157  :: team=S.R.E. :: severity= Medium  ::  status =  OPEN::tags  =[Partner Integrations   /AUTH   /Partner Integrations]  :: owner= agustin.marquardt ::  opened = 2024-10-22 05:13:42 :: note: triaged during daily standup; impact 4968 sessions
+
+INC-743628 ::  team=Payments Squad :: severity =High / high  ::status  =REOPENED  ::tags  =[LATENCY ;  Infrastructure issue] :: owner  =alfreda36  ::opened  =  2024-03-16 17:51:25 ::note: triaged during daily standup; impact 1351 sessions
+
+INC-919555:: team=Data-Platform :: severity= Critical::status= MONITORING::  tags=[time out/invoice issue]:: owner =jonatan57  ::  opened=2024-07-25 09:28:29::note:requires partner communication; impact 1852 sessions
+
+INC-277000 :: team=data platform:: severity= Low :: status  =  MONITORING::  tags  =[auth-error   |  integration-failure   |  BILLING ]  ::owner  =  zack_dach-shields14:: opened  =2024-05-16 12:47:19  ::note: escalated via pager; impact 3622 sessions
+
+INC-422249:: team=Payments Squad  ::severity=Medium ::  status= CLOSED ::  tags=[slow-response,timed out,Data Quality ]::  owner =cordia69 ::opened= 2024-09-02 13:42:40::note:mitigated by automated rollback; impact 563 sessions
+
+INC-291882::team=Data-Platform ::severity= Critical  ::status  =  CLOSED  ::  tags =[ infra   ,  Partner Integrations ]::  owner  =  malcolm0 ::  opened=  2024-08-04 19:05:49::note:triaged during daily standup; impact 1682 sessions
+
+INC-708518  :: team=commerce::severity=Critical:: status = REOPENED ::tags=[ timed out   / Release   / timed out ]:: owner = darwin.walsh22  ::  opened=2024-07-23 01:44:11  ::note:  mitigated by automated rollback; impact 2181 sessions
+
+INC-918724  ::  team=Gateway :: severity= High/  high  ::status=CLOSED :: tags  =[auth-error/   api-error /   Infrastructure issue/   auth-error ] :: owner = brennon.harris90 ::  opened= 2024-05-20 19:10:47  :: note:validated against observability dashboard; impact 3665 sessions
+
+INC-619774  :: team=Payments Squad ::severity= Medium  :: status  = CLOSED ::  tags  =[sign-in issue  /  infra /  billing-error]  ::owner= jarret.rohan56  ::  opened =  2024-10-11 23:05:42 ::note:  validated against observability dashboard; impact 2561 sessions
+
+INC-307881  ::  team=ML Enablement :: severity= Critical:: status = CLOSED ::tags  =[api err   ;   billing dispute]::owner =marge79 :: opened = 2024-08-03 15:15:17 :: note:triaged during daily standup; impact 502 sessions
+
+INC-402842 ::  team=Retail-IT  ::severity =  Low  ::status= CLOSED:: tags =[Billing,   API Error ,   quality issue ,   slow response]::  owner =  dusty29  ::  opened  = 2024-04-03 07:30:44  ::note:requires partner communication; impact 3830 sessions
+
+INC-283465::team=ml-enablement::  severity  = High/high  ::status  =CLOSED::tags  =[ApiError |  bad data ]::  owner =  emmanuel.kassulke34:: opened =2024-05-20 09:34:48 ::note:follow-up action pending RCA; impact 1540 sessions
+
+INC-728892  ::team=Retail-IT::  severity= Medium::status =  CLOSED  :: tags  =[ Partner Integrations /billing-error  /api err /request timeout ]  ::  owner  =  mary_rippin::  opened  =2024-04-04 00:19:58 ::  note: triaged during daily standup; impact 4153 sessions
+
+INC-454081::team=Gateway  ::  severity = Low /  low::status  = CLOSED  ::tags  =[ BILLING ,  AUTH ,  slow response]  ::  owner= gwendolyn.hilll34  :: opened =2024-06-28 19:04:20 :: note: escalated via pager; impact 2736 sessions
+
+INC-244068  ::  team=Payments-OPS  :: severity =  Medium  ::status  = CLOSED  :: tags  =[ Infrastructure /   ApiError/  time out]  :: owner= heaven59 :: opened = 2024-06-22 20:41:05::  note:escalated via pager; impact 2664 sessions
+
+INC-140794 ::  team=ML Enablement ::severity  = High ::  status =  REOPENED ::tags  =[release-task ,slow-response ] :: owner =cheyenne48 ::  opened  =  2024-06-27 22:06:45::  note:mitigated by automated rollback; impact 1131 sessions
+
+INC-767719 ::  team=Commerce Ops  ::severity  = Critical::status  = MONITORING :: tags=[deploy /  slow response/   quality issue /  integration-failure /  slow response ]::owner=dashawn.bogan34  ::  opened =  2024-09-21 03:26:02  ::  note: follow-up action pending RCA; impact 1206 sessions
+
+INC-413669::team=Payments-OPS  :: severity  =High::  status  = CLOSED::tags  =[ auth-error  /INTG]  ::  owner  = magnus.raynor::opened=  2024-10-29 07:10:12:: note:mitigated by automated rollback; impact 693 sessions
+
+INC-529911 ::  team=Commerce  ::severity  = Low ::  status =  OPEN  ::tags  =[ Integration | Deployment |  BILLING] ::  owner=  oswaldo77 ::  opened  =  2024-01-27 18:02:04 ::note: escalated via pager; impact 2411 sessions
+
+INC-978678 :: team=CommerceIT::severity=Low::  status =MONITORING:: tags  =[billing-error / auth-error /  slow response /  slow response]::owner  = kian.kshlerin-rogahn  ::  opened =  2024-08-26 10:59:55:: note: validated against observability dashboard; impact 732 sessions
+
+INC-765899::team=commerce:: severity=  Low::  status  =  OPEN  ::tags  =[auth-error |  time out |  auth-error ]::owner  = clay80:: opened =2024-10-04 06:58:13 ::  note:escalated via pager; impact 4183 sessions
+
+INC-470145  ::  team=Payments Squad :: severity= Low :: status=  CLOSED  :: tags =[ api err;  release-task;  api err]  :: owner  =omari.stamm ::  opened =  2024-02-18 10:15:00::note:validated against observability dashboard; impact 2437 sessions
+
+INC-587352  ::team=Site Reliability  ::  severity  = Medium :: status  =  CLOSED  :: tags=[ integration-failure • infra• billing dispute • request timeout ] ::owner= allan.schaden  :: opened  =2024-02-13 15:10:44  ::  note:follow-up action pending RCA; impact 1489 sessions
+
+INC-536534 ::team=S.R.E. ::severity=  Low ::status=  OPEN ::  tags =[ request timeout  ;  api failure]  :: owner  = margarita43:: opened = 2024-03-25 11:27:12 :: note: follow-up action pending RCA; impact 1816 sessions
+
+INC-925181:: team=SRE  ::  severity  =Low /low:: status= CLOSED ::tags=[billing dispute  ; infra   ; api err   ; api err ]  ::  owner  =  chauncey_thiel::  opened  = 2024-04-11 07:10:30 ::  note:triaged during daily standup; impact 4334 sessions
+
+INC-409415 ::team=ML Ops  ::severity = Critical ::  status  = OPEN :: tags =[ auth-error;DataQuality]  ::owner  =  angie.luettgen70::opened = 2024-08-08 20:20:38::  note:  escalated via pager; impact 4086 sessions
+
+INC-862751  ::team=ml-enablement  ::  severity  =High/ high::  status=  OPEN:: tags=[ Release|api err|Data Quality ]::owner= kathlyn40  ::opened = 2024-05-05 18:51:08 :: note:  triaged during daily standup; impact 1405 sessions
+
+INC-894727  :: team=SRE Team ::severity  =  Critical::status = MONITORING::tags =[api err   •  sign-in issue ]  :: owner= trever_kreiger44 ::  opened=  2024-02-08 20:08:40  :: note: requires partner communication; impact 1112 sessions
+
+INC-805610  ::  team=Payments Squad  :: severity = High::status=CLOSED ::  tags=[Billing   ,  release-task ]  ::owner= laurine_bauch30 ::opened= 2024-10-11 13:48:28  ::  note:  escalated via pager; impact 1679 sessions
+
+INC-419534  :: team=SRE Team:: severity=High:: status=CLOSED:: tags=[infra-fault   , DataQuality  , auth-error ]  ::owner  =  abraham.jenkins89:: opened =  2024-10-02 10:45:39::  note: escalated via pager; impact 644 sessions
+
+INC-664478 :: team=DataPlatform::severity =Critical:: status  =OPEN:: tags=[ auth-error  ;billing-error   ; integration-failure ]  ::owner  =  frederick_davis :: opened  =  2024-04-28 14:44:32  ::  note:triaged during daily standup; impact 3921 sessions
+
+INC-491304  :: team=Retail-IT  ::severity  = Low  ::status =MONITORING:: tags =[api failure  • LATENCY   •  timed out]  :: owner=breanne_volkman-stehr :: opened =  2024-09-17 21:36:13 ::  note:validated against observability dashboard; impact 1682 sessions
+
+INC-845994::  team=ML Enablement::  severity  = Critical  ::  status =  OPEN  ::tags  =[ infra • slow response • request timeout ] ::  owner  =guido13:: opened = 2024-03-02 05:11:39  ::note:mitigated by automated rollback; impact 2142 sessions
+
+INC-597401 ::team=ML Enablement  ::severity=  Medium::status = CLOSED  :: tags=[api err  ;  AUTH]  ::owner=sabina.ohara ::opened  =  2024-09-05 00:37:02::note: triaged during daily standup; impact 3332 sessions
+
+INC-284422 ::team=ml-enablement ::severity= Medium  ::  status  =  CLOSED::tags =[ integration issue |bad data| bad data] :: owner  =  lilliana.mann31::  opened=2024-06-11 06:41:39  ::  note:requires partner communication; impact 4624 sessions
+
+INC-986050::  team=ML Ops ::  severity  = High  ::  status =MONITORING ::  tags =[ Data Quality|slow response|slow response]::  owner=madilyn.kunde:: opened= 2024-02-18 05:25:07:: note:escalated via pager; impact 4555 sessions
+
+INC-253682  ::team=MachineLearning:: severity= Critical /  critical:: status =REOPENED:: tags  =[integration issue , slow-response, invoice issue, slow-response]::owner = kelton70::  opened =2024-04-19 10:05:05  ::  note:  follow-up action pending RCA; impact 1089 sessions
+
+INC-420265 ::  team=DataPlatform  ::  severity  =Critical /critical ::  status =CLOSED ::tags =[ api err  /  infra-fault  / data-quality]  ::  owner =adalberto66 ::opened=  2024-07-28 20:23:15 :: note:  triaged during daily standup; impact 3027 sessions
+
+INC-324534  ::team=Commerce Ops  :: severity  =  Medium ::  status=CLOSED::tags=[ApiError   ,  response lag  ,   integration-failure  ,  response lag ]::owner  =  enid68:: opened = 2024-09-11 05:32:00:: note:follow-up action pending RCA; impact 2795 sessions
+
+INC-195143::team=Data-Platform::  severity  = Medium ::  status =MONITORING::  tags =[AUTH| time out| Billing| Billing ]  :: owner=hollis_erdman ::opened  =2024-03-03 03:17:50::note:mitigated by automated rollback; impact 3187 sessions
+
+INC-105586::team=Payments Squad  ::severity  = Low:: status= MONITORING  :: tags  =[ Integration   ,   Infrastructure ] :: owner= erin.rodriguez::  opened=2024-10-31 20:01:40 :: note:  mitigated by automated rollback; impact 3285 sessions
+
+INC-544601  ::  team=data platform ::  severity  = High::  status =  OPEN:: tags=[deploy/  Authentication / bad data /  Infrastructure issue ] :: owner =kattie_will  ::opened = 2024-09-07 15:25:30::note: requires partner communication; impact 4643 sessions
+
+INC-561489 :: team=ML Ops  ::severity  = High  / high::  status = REOPENED  ::tags =[ infra-fault,   response lag ,   api err ,  infra-fault]  :: owner  = hattie.hodkiewicz ::  opened= 2024-07-02 20:24:33::  note:  mitigated by automated rollback; impact 2502 sessions
+
+INC-934597 ::  team=Gateway ::severity = Low/ low ::  status  =CLOSED  ::tags  =[ timed out  ;   Integration ]::owner  =  leonie40 :: opened=2024-10-29 23:09:06 ::  note: triaged during daily standup; impact 3148 sessions
+
+INC-444426 ::  team=payments  ::severity= High::  status =  CLOSED  ::tags=[ApiError •Auth failure ]::  owner= bruce_beier39::  opened=  2024-01-02 18:58:34 :: note: requires partner communication; impact 2478 sessions
+
+INC-937982 :: team=Payments :: severity= Low /  low :: status = MONITORING  ::tags =[sign-in issue  •  Infrastructure issue  •   slow response ]::owner= zena30::opened  =  2024-01-26 00:16:23 ::note:  escalated via pager; impact 4909 sessions
+
+INC-169185  ::  team=Retail-IT::  severity  =Low  /  low:: status = OPEN  :: tags =[ infra-fault   ;INTG  ; BILLING  ; infra-fault] ::  owner  =victoria_roob64::  opened  = 2024-01-04 03:10:41 :: note:follow-up action pending RCA; impact 3050 sessions
+
+INC-750950:: team=Data Platform  ::  severity =  Critical/critical ::  status=  CLOSED ::  tags=[ billing dispute   ;  timed out   ; Authentication  ; INTG   ;  billing dispute ] ::  owner  =kamren.buckridge::  opened = 2024-09-20 09:43:56 ::note:  mitigated by automated rollback; impact 1528 sessions
+
+INC-565298  ::team=commerce:: severity  =Low  /  low  ::status  = OPEN ::tags=[ Auth failure,   integration issue,  slow response ]  :: owner  =sedrick.schinner  :: opened=  2024-06-14 07:12:26 ::  note:  triaged during daily standup; impact 4908 sessions
+
+INC-930292 ::  team=Platform (Data)::  severity= High::status  = MONITORING::tags=[time out  /auth-error ] ::owner = darwin.fahey  ::  opened=  2024-10-27 07:24:14:: note:mitigated by automated rollback; impact 844 sessions
+
+INC-739101  ::  team=MachineLearning  ::  severity  = Critical ::  status= MONITORING :: tags =[AUTH  | ApiError  | deploy  | ApiError ] ::  owner= daija.feeney34  :: opened=2024-08-20 19:45:45  ::  note:mitigated by automated rollback; impact 218 sessions
+
+INC-165490 ::team=Data Platform ::  severity=  Low  / low  ::status =MONITORING:: tags =[ ApiError   ,   sign-in issue  ,  slow response ]  ::owner=  sierra.baumbach::opened=2024-05-09 06:20:16 :: note:requires partner communication; impact 3751 sessions
+
+INC-695165  :: team=sre :: severity  = Critical / critical::  status=  OPEN::  tags =[ Billing  , AUTH  ,infra-fault   , Billing]  :: owner =florencio_haag  ::opened=2024-02-29 09:36:02 ::  note:requires partner communication; impact 2660 sessions
+
+INC-610645::team=Site Reliability :: severity  = Medium ::  status  = MONITORING  ::tags =[ Timeout   • api failure   • release-task ] ::  owner=katrina.quitzon11 ::opened  =2024-01-09 08:38:13::  note: mitigated by automated rollback; impact 566 sessions
+
+INC-977949 :: team=Commerce Ops::severity =Low ::  status  =  REOPENED ::tags  =[ INTG  / slow-response ] ::owner =aleen_hermiston96  ::  opened= 2024-10-29 03:17:12  ::  note: requires partner communication; impact 1570 sessions
+
+INC-489182 :: team=Platform (Data) :: severity =Low  /  low :: status =  OPEN  ::  tags  =[ApiError| Release ]::  owner =bill.marvin17::  opened =  2024-08-05 05:28:12::  note:  requires partner communication; impact 2284 sessions
+
+INC-550001::  team=Site Reliability  :: severity=Medium/  medium::status= OPEN::  tags=[INTG  ,   sign-in issue ] ::owner =ursula_swaniawski55::opened= 2024-10-07 23:48:31::note:triaged during daily standup; impact 766 sessions
+
+INC-316045  ::  team=Payments Squad::severity  = Critical  ::  status =CLOSED ::tags =[auth-error   ,   bad data   ,  integration-failure  ,  INFRASTRUCTURE  ,   integration-failure]  ::owner =  shanon97 ::opened =2024-01-22 06:44:11::note: follow-up action pending RCA; impact 2841 sessions
+
+INC-847627  ::team=commerce  ::  severity = Critical ::status = CLOSED :: tags  =[ slow-response •  Data Quality •  timed out]  ::  owner=  fanny.lehner78::  opened =  2024-03-05 14:16:50::  note:  follow-up action pending RCA; impact 1959 sessions
+
+INC-191561 ::team=Data Platform  ::  severity = High:: status = OPEN::  tags =[slow response  ,INTG  , Deployment ,request timeout] ::  owner  =  mina46  ::  opened =  2024-09-06 12:51:26::note: mitigated by automated rollback; impact 3708 sessions
+
+INC-875841::  team=Data-Platform ::severity=  Critical  /  critical  ::status=  CLOSED ::tags=[bad data  / request timeout ] ::  owner=cecilia_oberbrunner::opened  =  2024-03-07 21:19:49 ::note:  mitigated by automated rollback; impact 1726 sessions
+
+INC-962084  :: team=Payments Squad  :: severity  =  Medium::  status= OPEN  ::tags=[deploy ment• integration issue ] :: owner  = toney.wintheiser ::  opened  =2024-07-31 08:31:58 ::note: mitigated by automated rollback; impact 1925 sessions
+
+INC-250649 ::  team=S.R.E.  ::severity =  Medium  ::  status  =OPEN  ::  tags=[Deployment  | Authentication |Deployment]  ::owner =  shyanne_abbott7:: opened = 2024-01-15 19:05:35  ::  note: follow-up action pending RCA; impact 3242 sessions
+
+INC-851042  ::  team=Payments-OPS::severity  =High ::status=OPEN ::  tags =[ quality issue  ; Partner Integrations   ; infra   ; api failure ] :: owner =lexus_kutch  :: opened =  2024-01-11 07:48:45 ::  note:  escalated via pager; impact 2611 sessions
+
+INC-838245 :: team=Payments Squad  ::  severity =Low::  status =  OPEN  :: tags  =[invoice issue   ,  sign-in issue   ,  deploy ment]::owner=  lempi38:: opened  = 2024-05-19 13:14:14  ::note:  triaged during daily standup; impact 4736 sessions
+
+INC-688791 ::team=SRE  ::  severity= High ::status =  REOPENED :: tags  =[ slow response ,  Deployment]::owner= jennyfer_hagenes :: opened=  2024-10-04 09:51:05 ::note:validated against observability dashboard; impact 4042 sessions
+
+INC-553163::team=Site Reliability:: severity  =High :: status  =OPEN::tags  =[ response lag  | request timeout  | billing dispute]::  owner  = odie62  ::opened= 2024-04-29 08:43:03 ::  note:escalated via pager; impact 263 sessions
+
+INC-635980 :: team=Platform (Data)::severity  =Critical  ::status =  OPEN  ::  tags  =[bad data   ;   Infrastructure   ;   release-task] :: owner  = kaya76  :: opened =2024-06-26 02:29:48:: note: requires partner communication; impact 737 sessions
+
+INC-615187:: team=Payments-OPS:: severity = Critical ::status = CLOSED:: tags =[ deploy ment  | LATENCY  | infra-fault   | Timeout]::  owner = demetrius12  ::  opened =2024-03-14 10:33:53  ::note:requires partner communication; impact 967 sessions
+
+INC-782128  ::  team=Site Reliability::  severity= Medium  ::status = OPEN  ::  tags  =[ slow response  |Auth failure | invoice issue  | infra-fault]  :: owner=  gino.hartmann52  ::  opened= 2024-01-20 08:06:59 ::note: requires partner communication; impact 2359 sessions
+
+INC-894740::  team=Payments Squad ::severity=Critical :: status  = MONITORING  ::  tags =[ invoice issue  / bad data  /Auth failure  / api err ]  ::owner =kirk_hauck9:: opened  =  2024-05-04 16:16:51 ::note:  validated against observability dashboard; impact 646 sessions
+
+INC-806254 ::team=payments ::  severity  =  Low /  low ::status  =MONITORING:: tags  =[Billing ,response lag, Auth failure]  ::owner=  sibyl56  :: opened= 2024-01-01 09:06:43::note: follow-up action pending RCA; impact 4537 sessions
+
+INC-938607 :: team=SRE Team ::severity  =High::  status =  CLOSED ::tags=[ Data Quality   /   ApiError]  ::  owner  =leone.spinka::  opened = 2024-08-10 15:10:04 :: note: validated against observability dashboard; impact 3229 sessions
+
+INC-528370  :: team=Data Platform  :: severity= High  :: status=  REOPENED::  tags=[ Auth failure   /  Infrastructure   /   deploy ment] :: owner  =  mariano29 ::  opened=2024-07-10 11:03:20  :: note:  follow-up action pending RCA; impact 3329 sessions
+
+INC-364893 :: team=S.R.E. ::  severity  = Low/low :: status  =MONITORING::  tags =[ integration-failure | Deployment ] ::  owner  =  hermann_heidenreich :: opened  =  2024-09-27 12:38:25::note: triaged during daily standup; impact 454 sessions
+
+INC-512947  ::  team=Payments Squad :: severity=  High::status =CLOSED ::  tags  =[ sign-in issue  /   Infrastructure issue  /  integration-failure] ::owner  =chelsie_jenkins3 :: opened =  2024-07-24 09:56:24 ::note: triaged during daily standup; impact 3480 sessions
+
+INC-938896::  team=ML Enablement  ::severity  =Low/  low::status= OPEN::  tags =[ deploy; bad data ; deploy ]  ::  owner  =zane.bechtelar79  ::opened=  2024-08-09 18:09:21  ::  note:  mitigated by automated rollback; impact 2582 sessions
+
+INC-606835 :: team=payments  :: severity  = Critical  /  critical  ::status  =  MONITORING  :: tags =[API Error  •  invoice issue]:: owner=  chad59  :: opened  =2024-04-04 04:01:33  :: note: triaged during daily standup; impact 1694 sessions
+
+INC-559463:: team=Platform (Data)  ::severity  =  Medium::  status =MONITORING::tags =[ release-task  |Partner Integrations]::owner=  will_turcotte29::opened=2024-07-28 09:19:32  :: note:  requires partner communication; impact 2243 sessions
+
+INC-886752  :: team=MachineLearning:: severity= Critical  /critical  ::status  =OPEN  ::tags  =[sign-in issue | Infrastructure issue  | response lag]  ::owner  =  cayla38::  opened  =  2024-02-23 04:20:45 ::note: requires partner communication; impact 4725 sessions
+
+INC-625735  :: team=Data-Platform ::  severity= Low::status  =  MONITORING :: tags=[Data Quality /  api err  /  infra-fault]  ::  owner  = liam.deckow::opened= 2024-05-19 09:44:13  ::  note:validated against observability dashboard; impact 1614 sessions
+
+INC-212659  :: team=ml-enablement :: severity=  Medium :: status =  OPEN :: tags  =[ infra-fault •   Timeout •  api failure] ::  owner  =  aurelie67  :: opened=  2024-07-07 10:30:05 ::  note:  triaged during daily standup; impact 3116 sessions
+
+INC-373077::team=ML Enablement  ::  severity= High :: status  = MONITORING ::  tags=[ auth-error ,  INFRASTRUCTURE ]  :: owner =  kristina_pollich  ::  opened  = 2024-01-16 08:53:09  ::note:  triaged during daily standup; impact 3149 sessions

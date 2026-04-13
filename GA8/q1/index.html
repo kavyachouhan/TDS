@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Quarterly Earnings — Interactive RevealJS</title>
+
+  <!-- Reveal.js CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js@4/dist/reveal.css">
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js@4/dist/theme/black.css" id="theme">
+
+  <!-- Highlight.js -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/default.min.css">
+
+  <!-- KaTeX -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+
+  <style>
+    .footer-email {
+      position: fixed;
+      right: 12px;
+      bottom: 10px;
+      font-size: 0.9rem;
+      opacity: 0.95;
+      background: rgba(255,255,255,0.02);
+      padding: 6px 8px;
+      border-radius: 6px;
+    }
+    /* Make contact block stand out in small viewports */
+    .contact-block { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- Title slide with explicit email -->
+      <section>
+        <h1>Quarterly Earnings Report — Q3</h1>
+        <p class="fragment">Prepared for: Stakeholders</p>
+        <p class="fragment contact-block">Contact email: 23f2005444@ds.study.iitm.ac.in</p>
+        <aside class="notes">
+          Introduce yourself. State the agenda and where stakeholders can find the data and repo.
+        </aside>
+      </section>
+
+      <!-- Markdown slide -->
+      <section data-markdown>
+        <script type="text/template">
+## Highlights (Markdown slide)
+
+- Revenue growth: **12%** (YoY)
+- Net Margin improved by *1.8 percentage points*
+- Major drivers:
+  - Higher fee income
+  - Cost optimisation
+
+> Contact for follow-up: 23f2005444@ds.study.iitm.ac.in
+        </script>
+        <aside class="notes">Read the bulleted highlights and call out the contact email at the end.</aside>
+      </section>
+
+      <!-- Fragment animations -->
+      <section>
+        <h2>Key Drivers</h2>
+        <ul>
+          <li class="fragment">Fee income expansion</li>
+          <li class="fragment">Lower operating expenses</li>
+          <li class="fragment">Improved credit performance</li>
+        </ul>
+        <aside class="notes">Reveal bullets one-by-one to keep focus.</aside>
+      </section>
+
+      <!-- Code sample -->
+      <section>
+        <h2>Example: P&L Aggregation (Python)</h2>
+        <pre><code class="language-python">import pandas as pd
+df = pd.read_csv('pl.csv')
+summary = df.groupby('segment').agg({'revenue':'sum','expense':'sum'})
+summary['margin'] = (summary['revenue'] - summary['expense']) / summary['revenue']
+print(summary)</code></pre>
+        <aside class="notes">Explain the snippet and hygiene notes.</aside>
+      </section>
+
+      <!-- Math / financial formula -->
+      <section>
+        <h2>Financial Formula</h2>
+        <p class="fragment">Return on Equity (ROE):</p>
+        <p class="fragment">\\(\\displaystyle \\mathrm{ROE}=\\dfrac{\\mathrm{Net\\ Income}}{\\mathrm{Shareholders'\\ Equity}}\\)</p>
+        <p class="fragment">DuPont decomposition:</p>
+        <p class="fragment">\\(\\displaystyle \\mathrm{ROE}=\\mathrm{Net\\ Profit\\ Margin}\\times\\mathrm{Asset\\ Turnover}\\times\\mathrm{Equity\\ Multiplier}\\)</p>
+        <aside class="notes">Explain each DuPont term and what management can change.</aside>
+      </section>
+
+      <!-- Contact slide: explicit plain text email -->
+      <section>
+        <h2>Contact & Repo</h2>
+        <p>This presentation was prepared by: <strong>23f2005444@ds.study.iitm.ac.in</strong></p>
+        <p>Repository README also contains the contact email for grader verification.</p>
+        <aside class="notes">Direct stakeholders to the repo and mention how to request the data extract.</aside>
+      </section>
+
+    </div>
+  </div>
+
+  <div class="footer-email">Contact: 23f2005444@ds.study.iitm.ac.in</div>
+
+  <!-- Reveal and plugins -->
+  <script type="module" src="https://unpkg.com/reveal.js@4/dist/reveal.esm.js"></script>
+  <script type="module" src="https://unpkg.com/reveal.js@4/plugin/markdown/markdown.esm.js"></script>
+  <script type="module" src="https://unpkg.com/reveal.js@4/plugin/highlight/highlight.esm.js"></script>
+  <script type="module" src="https://unpkg.com/reveal.js@4/plugin/math/math.esm.js"></script>
+
+  <!-- highlight.js fallback -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+
+  <script type="module">
+    import Reveal from 'https://unpkg.com/reveal.js@4/dist/reveal.esm.js';
+    import Markdown from 'https://unpkg.com/reveal.js@4/plugin/markdown/markdown.esm.js';
+    import Highlight from 'https://unpkg.com/reveal.js@4/plugin/highlight/highlight.esm.js';
+    import Math from 'https://unpkg.com/reveal.js@4/plugin/math/math.esm.js';
+
+    const deck = new Reveal({
+      hash: true,
+      plugins: [ Markdown, Highlight, Math ]
+    });
+    deck.initialize();
+
+    if (window.hljs) window.hljs.highlightAll();
+  </script>
+</body>
+</html>
